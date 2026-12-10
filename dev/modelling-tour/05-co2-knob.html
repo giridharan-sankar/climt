@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>The CO₂ knob – climt</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-40cd9bb16e81c53a65da4d2a95e5b683.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-292375ed67d780c217b0233d165e2a8c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../climt_logo.jpg" alt="climt logo" class="navbar-logo light-content">
+    <img src="../climt_logo.jpg" alt="climt logo" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">climt</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../get-started/installation.html"> 
+<span class="menu-text">Get Started</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../user-guide/introduction.html"> 
+<span class="menu-text">User Guide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../radiative-transfer/index.html"> 
+<span class="menu-text">Radiative Transfer</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../modelling-tour/index.html" aria-current="page"> 
+<span class="menu-text">Modelling Tour</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../experiments/index.html"> 
+<span class="menu-text">Experiments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../api/index.html"> 
+<span class="menu-text">API</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/CliMT/climt"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../modelling-tour/05-co2-knob.html">The CO₂ knob</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A Modelling Tour of the Climate System</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/01-emissivity-spectrum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">ε is not a number</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/02-window-measured.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The window, measured</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/03-radiating-level.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Where photons come from</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/04-gray-equilibrium-tested.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Gray equilibrium, tested</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/05-co2-knob.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">The CO₂ knob</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/06-water-vapour-limit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Water vapour, and the limit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/07-stepping-a-column.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Stepping a column</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/08-turbulent-heat-exchange.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Turbulent heat exchange</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/09-moisture-and-buoyancy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Moisture changes the buoyancy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/10-dry-convection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Dry convection</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/11-dry-rce.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Dry RCE</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/12-moist-rce.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Moist RCE</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-sweep" id="toc-the-sweep" class="nav-link active" data-scroll-target="#the-sweep">The sweep</a></li>
+  <li><a href="#a-straight-line-on-a-log-axis" id="toc-a-straight-line-on-a-log-axis" class="nav-link" data-scroll-target="#a-straight-line-on-a-log-axis">A straight line, on a log axis</a></li>
+  <li><a href="#which-part-of-the-spectrum-pays-for-it" id="toc-which-part-of-the-spectrum-pays-for-it" class="nav-link" data-scroll-target="#which-part-of-the-spectrum-pays-for-it">Which part of the spectrum pays for it?</a></li>
+  <li><a href="#a-thousandfold-absorber-buying-a-fixed-step" id="toc-a-thousandfold-absorber-buying-a-fixed-step" class="nav-link" data-scroll-target="#a-thousandfold-absorber-buying-a-fixed-step">A thousandfold absorber buying a fixed step</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises">Exercises</a>
+  <ul class="collapse">
+  <li><a href="#physics" id="toc-physics" class="nav-link" data-scroll-target="#physics">Physics</a></li>
+  <li><a href="#code" id="toc-code" class="nav-link" data-scroll-target="#code">Code</a></li>
+  </ul></li>
+  <li><a href="#going-deeper" id="toc-going-deeper" class="nav-link" data-scroll-target="#going-deeper">Going deeper</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<div class="quarto-title-block"><div><h1 class="title">The CO₂ knob</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!--
+The site's single quarto-live boot include. Every `format: live-html` page
+includes it once, near the top, with a Quarto include shortcode pointing here
+(see modelling-tour/01-emissivity-spectrum.qmd for the exact line). Do NOT
+repeat the literal include shortcode in this comment: Quarto resolves include
+shortcodes at the text level, before HTML comments are stripped, so a literal
+one here would make this file include itself.
+
+This include is deliberately minimal: imports and nothing else. The time
+loops and figures the RCE pages need live in `modelling-tour/_tour/stepping.py`
+and arrive by the `resources:` mechanism, declared only by the pages that use
+them — so pages 01-06 download nothing they do not call. An earlier design put
+those ~200 lines in a second include, whose cell carried `#| edit: false`,
+which quarto-live renders **read-only, not hidden**: every page including it
+opened with four screens of code it never ran.
+
+The climt wheel itself is installed by micropip at document setup via the
+including page's `pyodide: packages:` front-matter block — resolved from PyPI,
+pinned to a released version.
+
+PREVIEWING UNRELEASED CHANGES. To run a page against your working copy rather
+than the released wheel, build the pure wheel and serve it *with CORS headers*
+(plain `python -m http.server` will NOT work, and GitHub release assets do not
+send CORS either), then point the page's front matter at the local URL:
+
+    python -m pip wheel . --no-deps -w /tmp/climt_wh
+    python scripts/serve_wheel.py /tmp/climt_wh 8912
+-->
+<div>
+<div id="pyodide-1" class="exercise-cell">
+
+</div>
+<script type="pyodide-1-contents">
+eyJhdHRyIjp7ImF1dG9ydW4iOnRydWUsImVkaXQiOmZhbHNlLCJldmFsIjp0cnVlfSwiY29kZSI6IiMgVGhlIGNsaW10IHdoZWVsIGlzIGluc3RhbGxlZCBieSBtaWNyb3BpcCBhdCBkb2N1bWVudCBzZXR1cCAoYmVmb3JlIGFueSBjZWxsXG4jIHJ1bnMpIHZpYSB0aGUgYHB5b2RpZGU6IHBhY2thZ2VzOmAgYmxvY2sgaW4gdGhlIHBhZ2UgZnJvbnQgbWF0dGVyLiBJbnN0YWxsaW5nXG4jIGhlcmUgd2l0aCBgYXdhaXQgbWljcm9waXAuaW5zdGFsbCguLi4pYCBpbnN0ZWFkIHdvdWxkIHJhY2U6IHF1YXJ0by1saXZlIGRvZXNcbiMgbm90IGF3YWl0IG9uZSBhdXRvcnVuIGNlbGwncyBhc3luYyB3b3JrIGJlZm9yZSBzdGFydGluZyB0aGUgbmV4dCwgc28gYVxuIyBkb3duc3RyZWFtIGNlbGwgY2FuIHJ1biBiZWZvcmUgdGhlIHdoZWVsIGZpbmlzaGVzIGluc3RhbGxpbmcuIFNvIHRoaXMgY2VsbCBpc1xuIyBzeW5jaHJvbm91cy5cbmltcG9ydCBudW1weSBhcyBucFxuaW1wb3J0IG1hdHBsb3RsaWIucHlwbG90IGFzIHBsdFxuaW1wb3J0IGNsaW10XG5pbXBvcnQgc3ltcGxcblxuIyBFbmQgb24gYSBwbGFpbiBzdGF0ZW1lbnQgKG5vdCBhIGRlZik6IHF1YXJ0by1saXZlIGNhcHR1cmVzIGVhY2ggY2VsbCdzIGZpbmFsXG4jIHZhbHVlIGZvciBkaXNwbGF5LCBhbmQgbWFyc2hhbGxpbmcgYSBiYXJlIGZ1bmN0aW9uIG9iamVjdCB0aHJvdWdoIEpTIGludGVyb3BcbiMgeWllbGRzIGFuIHVuaGFzaGFibGUgSnNQcm94eSB0aGF0IGFib3J0cyB0aGUgY2VsbC5cbnByaW50KFwiY2xpbXRcIiwgY2xpbXQuX192ZXJzaW9uX18sIFwicmVhZHkg4oCUIGhhc19mb3J0cmFuOlwiLCBjbGltdC5oYXNfZm9ydHJhbl9leHRlbnNpb25zKCkpIn0=
+</script>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Where this fits
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Chapter 4 builds the zero-dimensional model into something that can answer a policy question. It defines <strong>radiative forcing</strong> — the change in the top-of-atmosphere energy budget when you change something, holding temperature fixed — pairs it with the Planck response <code>λ ≈ −3.3 W m⁻² K⁻¹</code>, and divides one by the other to get a climate sensitivity.</p>
+<p>For the numerator it quotes a number: about 3.7 W m⁻² for a doubling of CO₂. It has to quote it. You cannot get that number from the zero-dimensional model, because the zero-dimensional model has no CO₂ in it — it has an ε, and nothing in it tells you what ε does when the concentration changes.</p>
+<p>You have had a spectrally resolved radiation code for four pages now. So don’t quote it. Measure it.</p>
+</div>
+</div>
+<section id="the-sweep" class="level2">
+<h2 class="anchored" data-anchor-id="the-sweep">The sweep</h2>
+<p>The column is the one pages 1 to 3 used: a 288 K surface, 80% relative humidity, a 6.5 K km⁻¹ troposphere under an isothermal stratosphere. The only thing that changes from call to call is the CO₂ mole fraction.</p>
+<div>
+<div id="pyodide-2" class="exercise-cell">
+
+</div>
+<script type="pyodide-2-contents">
+eyJhdHRyIjp7ImF1dG9ydW4iOnRydWUsImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiaW1wb3J0IHN5c1xuc3lzLnBhdGguaW5zZXJ0KDAsIFwiX3RvdXJcIikgICAjIGhlbHBlciBtb2R1bGVzLCBzZXJ2ZWQgYWxvbmdzaWRlIHRoaXMgcGFnZVxuXG5pbXBvcnQgbnVtcHkgYXMgbnBcbmltcG9ydCBtYXRwbG90bGliLnB5cGxvdCBhcyBwbHRcbmltcG9ydCBzeW1wbCwgY2xpbXRcbmZyb20gY2xpbXQgaW1wb3J0IENvcmtMb25nd2F2ZVJhZGlhdGlvbiwgZ2V0X2RlZmF1bHRfc3RhdGUsIGdldF9ncmlkXG5cbmZyb20gc291bmRpbmdzIGltcG9ydCBsYXBzZV9yYXRlX3NvdW5kaW5nLCBhcHBseV9zb3VuZGluZ1xuZnJvbSBzcGVjdHJhIGltcG9ydCAoYmFuZF9jZW50cmVzLCBiYW5kX2xpbWl0c19vZiwgYnJpZ2h0bmVzc190ZW1wZXJhdHVyZSxcbiAgICAgICAgICAgICAgICAgICAgIHNwZWN0cmFsX29scilcblxuc3ltcGwuc2V0X2JhY2tlbmQoY2xpbXQuVW55dEJhY2tlbmQoKSlcblxuVF9TVVJGLCBSSCA9IDI4OC4wLCAwLjhcblxubHcgPSBDb3JrTG9uZ3dhdmVSYWRpYXRpb24ob3B0aWNzPVwiY29ycmVsYXRlZF9rXCIsIHRhYmxlPVwiZWFydGhfbG93X3Jlc19sd1wiKVxuc3RhdGUgPSBnZXRfZGVmYXVsdF9zdGF0ZShbbHddLCBncmlkX3N0YXRlPWdldF9ncmlkKG54PTEsIG55PTEsIG56PTQwKSlcbnAgPSBzdGF0ZVtcImFpcl9wcmVzc3VyZVwiXS52YWx1ZXNbOiwgMCwgMF1cbnBzID0gZmxvYXQoc3RhdGVbXCJzdXJmYWNlX2Fpcl9wcmVzc3VyZVwiXS52YWx1ZXMucmF2ZWwoKVswXSlcblQsIHEgPSBsYXBzZV9yYXRlX3NvdW5kaW5nKHAsIHBzLCBUX3N1cmY9VF9TVVJGLCByaD1SSClcblxubGltaXRzID0gYmFuZF9saW1pdHNfb2YobHcpXG5udSA9IGJhbmRfY2VudHJlcyhsaW1pdHMpXG5cblxuZGVmIG9scl9hdChjbzJfcHBtLCBodW1pZGl0eT1xKTpcbiAgICBcIlwiXCJPTFIgaW4gVy9tMiBmb3IgdGhpcyBjb2x1bW4gYXQgYSBnaXZlbiBDTzIgY29uY2VudHJhdGlvbi5cIlwiXCJcbiAgICBhcHBseV9zb3VuZGluZyhzdGF0ZSwgVCwgaHVtaWRpdHksIFRfc3VyZj1UX1NVUkYpICAgICAjIHJlc2V0IGV2ZXJ5IHRpbWVcbiAgICBzdGF0ZVtcIm1vbGVfZnJhY3Rpb25fb2ZfY2FyYm9uX2Rpb3hpZGVfaW5fYWlyXCJdLnZhbHVlc1s6XSA9IGNvMl9wcG0gKiAxZS02XG4gICAgXywgZGlhZ25vc3RpY3MgPSBsdyhzdGF0ZSlcbiAgICByZXR1cm4gZmxvYXQoZGlhZ25vc3RpY3NbXCJ1cHdlbGxpbmdfbG9uZ3dhdmVfZmx1eF9pbl9haXJcIl0udmFsdWVzWy0xLCAwLCAwXSlcblxuXG5wcmludChmXCJ7VF9TVVJGOi4wZn0gSyBzdXJmYWNlLCBSSCA9IHtSSDouMCV9LCB7bGVuKHApfSBsZXZlbHNcIilcbnByaW50KGZcIk9MUiBhdCAyODAgcHBtID0ge29scl9hdCgyODApOi4yZn0gVy9tMlwiKSJ9
+</script>
+</div>
+<p>Twelve points, logarithmically spaced across three decades — from the table’s 10 ppm floor to 10 000 ppm, which is roughly the Eocene.</p>
+<p>Twelve, and not two hundred, for a reason worth stating out loud: each call costs about 70 ms in the browser, so this sweep takes under a second and a 200-point version would take fifteen. Everything on this page is a single call to <code>lw</code> repeated; the only quantity you are ever spending is calls.</p>
+<div>
+<div id="pyodide-3" class="exercise-cell">
+
+</div>
+<script type="pyodide-3-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiY28yID0gbnAubG9nc3BhY2UobnAubG9nMTAoMTApLCBucC5sb2cxMCgxMDAwMCksIDEyKVxub2xyID0gbnAuYXJyYXkoW29scl9hdChjKSBmb3IgYyBpbiBjbzJdKVxuXG4jIFRoZSBmb3JjaW5nIGJldHdlZW4gdHdvIGNvbmNlbnRyYXRpb25zIGlzIHRoZSBPTFIgdGhleSBkaWZmZXIgYnksIHdpdGggdGhlXG4jIHRlbXBlcmF0dXJlIHByb2ZpbGUgaGVsZCBmaXhlZCAtLSB3aGljaCBpcyBleGFjdGx5IHdoYXQgdGhpcyBzd2VlcCBkb2VzLlxuRjEgPSBvbHJfYXQoMjgwKSAtIG9scl9hdCg1NjApXG5GMiA9IG9scl9hdCg1NjApIC0gb2xyX2F0KDExMjApXG5cbmZpZywgYXggPSBwbHQuc3VicGxvdHMoZmlnc2l6ZT0oNywgNSkpXG5heC5wbG90KGNvMiwgb2xyLCBcIm8tXCIsIGNvbG9yPVwidGFiOnJlZFwiLCBsdz0yLCBtcz01KVxuYXguc2V0X3hzY2FsZShcImxvZ1wiKVxuYXguc2V0KHhsYWJlbD1cIkNPJF8yJCAocHBtKVwiLCB5bGFiZWw9XCJPTFIgKFcgbSReey0yfSQpXCIpXG5heC5zZXRfdGl0bGUoXCJUaGUgdG9wLW9mLWF0bW9zcGhlcmUgYnVkZ2V0LCBhcyB5b3UgdHVybiBvbmUga25vYlwiKVxuYXguZ3JpZChhbHBoYT0wLjMsIHdoaWNoPVwiYm90aFwiKVxuXG5mb3IgbG8sIGhpLCBGLCB5IGluIFsoMjgwLCA1NjAsIEYxLCAwLjYyKSwgKDU2MCwgMTEyMCwgRjIsIDAuNDIpXTpcbiAgICBheC5hbm5vdGF0ZShcIlwiLCB4eT0oaGksIG9scl9hdChoaSkpLCB4eXRleHQ9KGxvLCBvbHJfYXQobG8pKSxcbiAgICAgICAgICAgICAgICBhcnJvd3Byb3BzPWRpY3QoYXJyb3dzdHlsZT1cIjwtPlwiLCBjb2xvcj1cIjAuM1wiKSlcbiAgICBheC5hbm5vdGF0ZShmXCJ7bG994oaSe2hpfSBwcG1cXG4kLSR7RjouMmZ9IFcgbSRee3stMn19JFwiLFxuICAgICAgICAgICAgICAgIHh5PShucC5zcXJ0KGxvICogaGkpLCB5KSwgeHljb29yZHM9KFwiZGF0YVwiLCBcImF4ZXMgZnJhY3Rpb25cIiksXG4gICAgICAgICAgICAgICAgZm9udHNpemU9OSwgaGE9XCJjZW50ZXJcIilcblxuZmlnLnRpZ2h0X2xheW91dCgpXG5wbHQuc2hvdygpXG5cbnByaW50KGZcImZvcmNpbmcsIDI4MCAtPiA1NjAgcHBtIDoge0YxOi4zZn0gVy9tMlwiKVxucHJpbnQoZlwiZm9yY2luZywgNTYwIC0+IDExMjAgcHBtOiB7RjI6LjNmfSBXL20yXCIpIn0=
+</script>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>If the live cell did not run
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="_artifacts/05-co2-knob.png" class="img-fluid figure-img"></p>
+<figcaption>OLR against CO₂ concentration on a logarithmic axis: a straight line, one forcing per doubling.</figcaption>
+</figure>
+</div>
+<p>This is the figure the cell above produces. Live cells need WebAssembly; if your browser blocks it, the static version is here.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="a-straight-line-on-a-log-axis" class="level2">
+<h2 class="anchored" data-anchor-id="a-straight-line-on-a-log-axis">A straight line, on a log axis</h2>
+<p>The x axis is logarithmic and the curve is a straight line down it. That is the whole of the famous result: <strong>each doubling of CO₂ costs the planet about the same few watts per square metre</strong>, whether you are going from 280 to 560 or from 2240 to 4480.</p>
+<p>The measured value here is <strong>3.58 W m⁻²</strong> for the first doubling and 3.86 for the second, against the canonical 3.7 W m⁻². You just derived one of the most consequential numbers in climate science from an absorption table, on a laptop or a phone, in under a second — and if you carry it into chapter 4’s arithmetic, <code>ΔT = F/|λ| = 3.58/3.3 = 1.09 K</code>, you land on the notes’ no-feedback sensitivity of about 1.2 K without having been told either number.</p>
+<p>Take the “straight line” claim seriously enough to check how straight, though, because it is a good habit and because the answer is interesting.</p>
+<div>
+<div id="pyodide-4" class="exercise-cell">
+
+</div>
+<script type="pyodide-4-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoibGFkZGVyID0gWzE0MCwgMjgwLCA1NjAsIDExMjAsIDIyNDAsIDQ0ODBdXG5idWRnZXQgPSB7Yzogb2xyX2F0KGMpIGZvciBjIGluIGxhZGRlcn1cbnByaW50KFwiZm9yY2luZyBwZXIgZG91Ymxpbmc6XCIpXG5mb3IgYSwgYiBpbiB6aXAobGFkZGVyLCBsYWRkZXJbMTpdKTpcbiAgICBwcmludChmXCIgIHthOjVkfSAtPiB7Yjo1ZH0gcHBtICAge2J1ZGdldFthXSAtIGJ1ZGdldFtiXTouM2Z9IFcvbTJcIilcblxuc2xvcGUsIGludGVyY2VwdCA9IG5wLnBvbHlmaXQobnAubG9nMTAoY28yKSwgb2xyLCAxKVxucmVzaWR1YWwgPSBvbHIgLSAoc2xvcGUgKiBucC5sb2cxMChjbzIpICsgaW50ZXJjZXB0KVxucHJpbnQoZlwiXFxuc3RyYWlnaHQtbGluZSBmaXQgb3ZlciAxMC0xMDAwMCBwcG06IFwiXG4gICAgICBmXCJ7LXNsb3BlICogbnAubG9nMTAoMik6LjNmfSBXL20yIHBlciBkb3VibGluZ1wiKVxucHJpbnQoZlwiICB3b3JzdCBkZXBhcnR1cmUgZnJvbSB0aGUgbGluZToge25wLmFicyhyZXNpZHVhbCkubWF4KCk6LjJmfSBXL20yXCIpXG5pbm5lciA9IChjbzIgPj0gMTAwKSAmIChjbzIgPD0gMjAwMClcbnMyLCBpMiA9IG5wLnBvbHlmaXQobnAubG9nMTAoY28yW2lubmVyXSksIG9scltpbm5lcl0sIDEpXG5wcmludChmXCJvdmVyIDEwMC0yMDAwIHBwbSBvbmx5OiB7LXMyICogbnAubG9nMTAoMik6LjNmfSBXL20yIHBlciBkb3VibGluZ1wiKVxucHJpbnQoZlwiICB3b3JzdCBkZXBhcnR1cmUgZnJvbSB0aGUgbGluZTogXCJcbiAgICAgIGZcIntucC5hYnMob2xyW2lubmVyXSAtIChzMiAqIG5wLmxvZzEwKGNvMltpbm5lcl0pICsgaTIpKS5tYXgoKTouMmZ9IFcvbTJcIikifQ==
+</script>
+</div>
+<p>Over the range anybody actually argues about — 100 to 2000 ppm — the fit is a straight line to within a quarter of a watt, at 3.64 W m⁻² per doubling. Over the full three decades it drifts: the forcing per doubling climbs from 3.33 W m⁻² at 140→280 to 4.59 at 2240→4480. “Logarithmic” is an excellent approximation over the range it is usually quoted for, and it is an approximation. Hold that thought; the reason is the subject of the rest of this page.</p>
+</section>
+<section id="which-part-of-the-spectrum-pays-for-it" class="level2">
+<h2 class="anchored" data-anchor-id="which-part-of-the-spectrum-pays-for-it">Which part of the spectrum pays for it?</h2>
+<p>The OLR is a sum over fourteen bands, and the sweep above collapsed it to one number. Take the collapse back apart: how much of the 7.4 W m⁻² between 280 and 1120 ppm comes out of each band?</p>
+<div>
+<div id="pyodide-5" class="exercise-cell">
+
+</div>
+<script type="pyodide-5-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZGVmIHBlcl9iYW5kX29scihjbzJfcHBtKTpcbiAgICBhcHBseV9zb3VuZGluZyhzdGF0ZSwgVCwgcSwgVF9zdXJmPVRfU1VSRilcbiAgICBzdGF0ZVtcIm1vbGVfZnJhY3Rpb25fb2ZfY2FyYm9uX2Rpb3hpZGVfaW5fYWlyXCJdLnZhbHVlc1s6XSA9IGNvMl9wcG0gKiAxZS02XG4gICAgb2xyX2JhbmQsIF8gPSBzcGVjdHJhbF9vbHIobHcoc3RhdGUpWzFdLCBsaW1pdHMpXG4gICAgcmV0dXJuIG9scl9iYW5kXG5cblxuZGVsdGEgPSBwZXJfYmFuZF9vbHIoMjgwKSAtIHBlcl9iYW5kX29scigxMTIwKSAgICAgIyBwb3NpdGl2ZSA9IE9MUiB3ZW50IGRvd25cblxuY29yZSA9IChudSA+IDYzMCkgJiAobnUgPCA3MDApICAgICAgICAgICAgICAgICAgICAgIyB0aGUgMTUgdW0gYmFuZCBjb3JlXG53aW5ncyA9ICgobnUgPiA1MDApICYgKG51IDwgNjMwKSkgfCAoKG51ID4gNzAwKSAmIChudSA8IDgwMCkpXG5cbmNvbG91cnMgPSBucC53aGVyZShjb3JlLCBcIiNjOTJhMmFcIiwgbnAud2hlcmUod2luZ3MsIFwiI2YwOGMwMFwiLCBcIiNhZGI1YmRcIikpXG5maWcsIGF4ID0gcGx0LnN1YnBsb3RzKGZpZ3NpemU9KDgsIDQuNSkpXG5heC5iYXIobnAuYXJhbmdlKGxlbihkZWx0YSkpLCBkZWx0YSwgY29sb3I9Y29sb3VycylcbmF4LnNldF94dGlja3MobnAuYXJhbmdlKGxlbihkZWx0YSkpKVxuYXguc2V0X3h0aWNrbGFiZWxzKFtmXCJ7bG86LjBmfeKAk3toaTouMGZ9XCIgZm9yIGxvLCBoaSBpbiBsaW1pdHNdLFxuICAgICAgICAgICAgICAgICAgIHJvdGF0aW9uPTYwLCBoYT1cInJpZ2h0XCIsIGZvbnRzaXplPTgpXG5heC5zZXQoeGxhYmVsPVwiYmFuZCAoY20kXnstMX0kKVwiLCB5bGFiZWw9XCIkXFxcXERlbHRhJE9MUiwgMjgwIOKGkiAxMTIwIHBwbSAoVyBtJF57LTJ9JClcIilcbmF4LnNldF90aXRsZShcIlR3byBkb3VibGluZ3Mgb2YgQ08kXzIkOiB3aGljaCBiYW5kcyBwYWlkXCIpXG5heC5heGhsaW5lKDAsIGNvbG9yPVwia1wiLCBsdz0wLjgpXG5mb3IgbGFiZWwsIGNvbG91ciBpbiBbKFwiMTUgwrVtIGNvcmVcIiwgXCIjYzkyYTJhXCIpLCAoXCJ3aW5nc1wiLCBcIiNmMDhjMDBcIiksXG4gICAgICAgICAgICAgICAgICAgICAgKFwiZXZlcnl0aGluZyBlbHNlXCIsIFwiI2FkYjViZFwiKV06XG4gICAgYXguYmFyKDAsIDAsIGNvbG9yPWNvbG91ciwgbGFiZWw9bGFiZWwpXG5heC5sZWdlbmQoZm9udHNpemU9OClcbmZpZy50aWdodF9sYXlvdXQoKVxucGx0LnNob3coKVxuXG5wcmludChmXCJ0b3RhbCAgIHtkZWx0YS5zdW0oKTo2LjJmfSBXL20yXCIpXG5wcmludChmXCIgIGNvcmUgIHtkZWx0YVtjb3JlXS5zdW0oKTo2LjJmfSAgKHsxMDAgKiBkZWx0YVtjb3JlXS5zdW0oKSAvIGRlbHRhLnN1bSgpOi4wZn0lKVwiKVxucHJpbnQoZlwiICB3aW5ncyB7ZGVsdGFbd2luZ3NdLnN1bSgpOjYuMmZ9ICAoezEwMCAqIGRlbHRhW3dpbmdzXS5zdW0oKSAvIGRlbHRhLnN1bSgpOi4wZn0lKVwiKSJ9
+</script>
+</div>
+<p>The band named after the gas contributes <strong>5%</strong>. Four fifths of the forcing comes out of the two bands on either side of it, 500–630 and 700–800 cm⁻¹, which is where CO₂ absorbs weakly.</p>
+<p>This is the saturation argument, and it is worth stating carefully, because the loose version of it — “the core is saturated, so adding CO₂ there does nothing” — is right about the conclusion and wrong about the mechanism, in a way the next section exposes.</p>
+</section>
+<section id="a-thousandfold-absorber-buying-a-fixed-step" class="level2">
+<h2 class="anchored" data-anchor-id="a-thousandfold-absorber-buying-a-fixed-step">A thousandfold absorber buying a fixed step</h2>
+<p>Page 2 left you with a contradiction. In a dry column the 15 µm core’s column optical depth is very nearly <em>proportional</em> to concentration:</p>
+<div>
+<div id="pyodide-6" class="exercise-cell">
+
+</div>
+<script type="pyodide-6-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZHJ5ID0gbnAuZnVsbChULnNoYXBlLCAxZS03KVxuXG5cbmRlZiBjb2x1bW5fdGF1KGNvMl9wcG0sIGh1bWlkaXR5KTpcbiAgICBhcHBseV9zb3VuZGluZyhzdGF0ZSwgVCwgaHVtaWRpdHksIFRfc3VyZj1UX1NVUkYpXG4gICAgc3RhdGVbXCJtb2xlX2ZyYWN0aW9uX29mX2NhcmJvbl9kaW94aWRlX2luX2FpclwiXS52YWx1ZXNbOl0gPSBjbzJfcHBtICogMWUtNlxuICAgIF8sIGQgPSBsdyhzdGF0ZSlcbiAgICByZXR1cm4gZFtcImxvbmd3YXZlX29wdGljYWxfZGVwdGhfcGVyX2JhbmRcIl0udmFsdWVzWzosIDAsIDAsIDpdLnN1bShheGlzPTApXG5cblxucHBtID0gbnAuYXJyYXkoWzMwLjAsIDEwMC4wLCAzMDAuMCwgMTAwMC4wLCAzMDAwLjAsIDEwMDAwLjBdKVxudGF1X2NvcmUgPSBucC5hcnJheShbY29sdW1uX3RhdShjLCBkcnkpW2NvcmVdLnN1bSgpIGZvciBjIGluIHBwbV0pXG5leHBvbmVudCwgbG9nX2MgPSBucC5wb2x5Zml0KG5wLmxvZyhwcG0pLCBucC5sb2codGF1X2NvcmUpLCAxKVxuXG5mb3IgYywgdCBpbiB6aXAocHBtLCB0YXVfY29yZSk6XG4gICAgcHJpbnQoZlwiICB7Yzo4LjBmfSBwcG0gICB0YXUoY29yZSkgPSB7dDoxMC4xZn1cIilcbnByaW50KGZcIlxcbmZpdDogdGF1ID0ge25wLmV4cChsb2dfYyk6LjJmfSAqIHBwbV57ZXhwb25lbnQ6LjNmfVwiKSJ9
+</script>
+</div>
+<p><code>τ ∝ ppm^0.999</code>. Ten times the CO₂, ten times the optical depth, all the way from 30 ppm to 10 000. And yet the forcing over that same span is a near-constant few watts per doubling. <strong>A quantity that grows a thousandfold is driving one that grows by a fixed step each time you double.</strong> Those two sentences have to be reconciled, and reconciling them is the physical content of this page.</p>
+<p>The resolution is page 3’s. The OLR does not care how opaque the column is. It cares about the <em>temperature at which</em> the column becomes opaque — where τ* = 1 sits, and what the thermometer reads there. Optical depth is the wrong variable to be watching. Height is.</p>
+<p>Page 3 also warned that the band-mean τ* = 1 level is biased, so rather than argue from where the emission level is, watch the one quantity that has no such bias: brightness temperature, inverted straight from each band’s escaping flux.</p>
+<div>
+<div id="pyodide-7" class="exercise-cell">
+
+</div>
+<script type="pyodide-7-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZGVmIGJhbmRfdGIoY28yX3BwbSk6XG4gICAgYXBwbHlfc291bmRpbmcoc3RhdGUsIFQsIHEsIFRfc3VyZj1UX1NVUkYpXG4gICAgc3RhdGVbXCJtb2xlX2ZyYWN0aW9uX29mX2NhcmJvbl9kaW94aWRlX2luX2FpclwiXS52YWx1ZXNbOl0gPSBjbzJfcHBtICogMWUtNlxuICAgIF8sIGZsdXhfZGVuc2l0eSA9IHNwZWN0cmFsX29scihsdyhzdGF0ZSlbMV0sIGxpbWl0cylcbiAgICByZXR1cm4gYnJpZ2h0bmVzc190ZW1wZXJhdHVyZShmbHV4X2RlbnNpdHksIG51KVxuXG5cbnRiID0ge2M6IGJhbmRfdGIoYykgZm9yIGMgaW4gbGFkZGVyfVxud2F0Y2ggPSB7XCI1MDDigJM2MzAgKHdpbmcpXCI6IGludChucC5mbGF0bm9uemVybygobnUgPiA1MDApICYgKG51IDwgNjMwKSlbMF0pLFxuICAgICAgICAgXCI2MzDigJM3MDAgKGNvcmUpXCI6IGludChucC5mbGF0bm9uemVybyhjb3JlKVswXSksXG4gICAgICAgICBcIjcwMOKAkzgwMCAod2luZylcIjogaW50KG5wLmZsYXRub256ZXJvKChudSA+IDcwMCkgJiAobnUgPCA4MDApKVswXSl9XG5cbnByaW50KFwiYnJpZ2h0bmVzcyB0ZW1wZXJhdHVyZSAoSylcIilcbnByaW50KFwiYmFuZCAgICAgICAgICAgICAgXCIgKyBcIlwiLmpvaW4oZlwie2M6PjhkfVwiIGZvciBjIGluIGxhZGRlcikpXG5mb3IgbGFiZWwsIGIgaW4gd2F0Y2guaXRlbXMoKTpcbiAgICBwcmludChmXCJ7bGFiZWw6MThzfVwiICsgXCJcIi5qb2luKGZcInt0YltjXVtiXTo4LjJmfVwiIGZvciBjIGluIGxhZGRlcikpXG5cbnByaW50KFwiXFxuY2hhbmdlIHBlciBkb3VibGluZyAoSylcIilcbmZvciBsYWJlbCwgYiBpbiB3YXRjaC5pdGVtcygpOlxuICAgIHN0ZXBzID0gW3RiW3ldW2JdIC0gdGJbeF1bYl0gZm9yIHgsIHkgaW4gemlwKGxhZGRlciwgbGFkZGVyWzE6XSldXG4gICAgcHJpbnQoZlwie2xhYmVsOjE4c31cIiArIFwiXCIuam9pbihmXCJ7czo4LjJmfVwiIGZvciBzIGluIHN0ZXBzKSkifQ==
+</script>
+</div>
+<p>There it is, in two rows.</p>
+<p><strong>The wing at 700–800 cm⁻¹ cools by 4.8 K per doubling, and by 4.8 K again, and again</strong> — 4.31, 4.72, 4.85, 4.83, 4.88 across five doublings from 140 ppm to 4480. A fixed temperature step for every <em>factor of two</em> in concentration. At a lapse rate of 6.5 K km⁻¹ that is the emission level climbing about 750 m every time you double, which is precisely what “τ ∝ concentration” implies: multiply the absorber by two and the level where τ* = 1 rises by one absorber scale height, no matter where it started. Constant step per doubling <em>is</em> the logarithm. The forcing is logarithmic because height is logarithmic in pressure, and for no other reason.</p>
+<p><strong>The core at 630–700 cm⁻¹ does the opposite</strong> — 2.65, 1.56, 0.82, 0.37, 0.13 K. Each doubling buys less than half of the last, and the band is converging on 197.8 K. This is saturation, seen properly. The core’s emission level is <em>not</em> stuck: it climbs by the same fixed step as everyone else, faithfully, every time. It is that it climbed out of the troposphere long ago — already at 280 ppm the band reads 200.7 K, and this sounding’s stratosphere is isothermal at 200 K everywhere above 146 hPa. A level rising through air that is all the same temperature changes the emitted flux by nothing. The core has not run out of absorber; it has run out of <em>lapse rate</em>.</p>
+<p>That is the mechanism the loose version misses, and it matters, because it tells you what would change the answer. Give this column a stratosphere that <em>warms</em> with height — which Earth’s real ozone-heated one does — and the core’s contribution does not merely shrink, it changes sign. <code>lapse_rate_sounding</code> takes a <code>gamma_strat</code> for exactly this; rebuild the sounding with <code>gamma_strat=2.5e-3</code> (2.5 K km⁻¹, warming upward) and re-run the decomposition:</p>
+<div>
+<div id="pyodide-8" class="exercise-cell">
+
+</div>
+<script type="pyodide-8-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiVF93YXJtLCBxX3dhcm0gPSBsYXBzZV9yYXRlX3NvdW5kaW5nKHAsIHBzLCBUX3N1cmY9VF9TVVJGLCByaD1SSCxcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBnYW1tYV9zdHJhdD0yLjVlLTMpXG5cblxuZGVmIHBlcl9iYW5kX29scl93YXJtKGNvMl9wcG0pOlxuICAgIGFwcGx5X3NvdW5kaW5nKHN0YXRlLCBUX3dhcm0sIHFfd2FybSwgVF9zdXJmPVRfU1VSRilcbiAgICBzdGF0ZVtcIm1vbGVfZnJhY3Rpb25fb2ZfY2FyYm9uX2Rpb3hpZGVfaW5fYWlyXCJdLnZhbHVlc1s6XSA9IGNvMl9wcG0gKiAxZS02XG4gICAgb2xyX2JhbmQsIF8gPSBzcGVjdHJhbF9vbHIobHcoc3RhdGUpWzFdLCBsaW1pdHMpXG4gICAgcmV0dXJuIG9scl9iYW5kXG5cblxuZGVsdGFfd2FybSA9IHBlcl9iYW5kX29scl93YXJtKDI4MCkgLSBwZXJfYmFuZF9vbHJfd2FybSgxMTIwKVxucHJpbnQoZlwiaXNvdGhlcm1hbCBzdHJhdG9zcGhlcmUgOiBjb3JlIHtkZWx0YVtjb3JlXS5zdW0oKTorLjNmfSBXL20yXCIpXG5wcmludChmXCJ3YXJtaW5nIGF0IDIuNSBLL2ttICAgICA6IGNvcmUge2RlbHRhX3dhcm1bY29yZV0uc3VtKCk6Ky4zZn0gVy9tMlwiKVxucHJpbnQoZlwiICAgICAgICAgICAgICAgICAgICAgICAgICB0b3RhbCB7ZGVsdGFfd2FybS5zdW0oKTorLjNmfSwgXCJcbiAgICAgIGZcIndpbmdzIHtkZWx0YV93YXJtW3dpbmdzXS5zdW0oKTorLjNmfSBXL20yXCIpXG5cbiMgUHV0IHRoZSBzdGF0ZSBiYWNrIHRoZSB3YXkgdGhlIHJlc3Qgb2YgdGhlIHBhZ2UgZXhwZWN0cyB0byBmaW5kIGl0LlxuYXBwbHlfc291bmRpbmcoc3RhdGUsIFQsIHEsIFRfc3VyZj1UX1NVUkYpIn0=
+</script>
+</div>
+<p>The 630–700 band goes from <strong>+0.37 to −1.11 W m⁻²</strong>: more CO₂ now <em>increases</em> the outgoing flux there. Nothing about the optical depth changed. The absorber is identical; only the temperature it sits in is different.</p>
+<p>Notice that the wings fall too, from +5.94 to +3.10, and the total from +7.44 to +2.94. A warming stratosphere is not a small correction to this picture — it is most of it. That is one reason the real 15 µm forcing calculation is a stratospheric-adjustment problem and not a troposphere one.</p>
+<p>It also explains the curvature you measured two sections ago. As CO₂ rises, the wings’ emission levels climb toward the tropopause too, and one by one they run out of lapse rate the way the core already has. Meanwhile the absorption spreads outward into bands that were transparent before. At fourteen bands you see this only coarsely — a real spectrum has the band edges marching outward through the line wings, which is where the textbook “logarithmic because the band widens as the square root of concentration” argument lives. The drift from 3.33 to 4.59 W m⁻² per doubling is that competition, resolved as well as fourteen bands can resolve it.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>climt craft: sweeping a parameter
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Every cell on this page is the same three lines in a loop, and each line is there to prevent a specific bug.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>apply_sounding(state, T, q, T_surf<span class="op">=</span>T_SURF)                     <span class="co"># 1. reset</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>state[<span class="st">"mole_fraction_of_carbon_dioxide_in_air"</span>].values[:] <span class="op">=</span> c  <span class="co"># 2. set the knob</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>_, diagnostics <span class="op">=</span> lw(state)                                     <span class="co"># 3. call</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>One state, mutated in place.</strong> <code>get_default_state</code> was called once, outside the loop. States are ordinary dictionaries of array containers and <code>.values[:] = ...</code> writes through to the array the component will read. Building a fresh state per iteration would work and would cost more than the radiative transfer does — at 40 levels, state construction is comparable to the call itself.</p>
+<p><strong>Reset what you are not sweeping.</strong> <code>apply_sounding</code> re-writes the temperature and humidity every iteration even though neither is being swept. That looks redundant and is not. <code>lw(state)</code> returns diagnostics, and it is natural to <code>state.update(diagnostics)</code> — at which point the state carries the previous iteration’s fluxes and heating rates. Worse, in a longer script something else may have adjusted the temperature. A sweep should differ from its neighbour in exactly one quantity, and the cheapest way to guarantee that is to re-prescribe everything else. Sweeps that drift are near-impossible to spot in the output, because the curve still looks smooth.</p>
+<p><strong>Collect inside the loop.</strong> <code>diagnostics</code> is a fresh dictionary each call, but the arrays inside it are the component’s own working buffers: the next call overwrites them. This is why <code>per_band_olr</code> returns the result of <code>spectral_olr(...)</code> — a newly allocated array — rather than stashing the <code>diagnostics</code> dict for later. Keeping a list of <code>diagnostics</code> dicts across a sweep and reading them afterwards gives you the <em>last</em> iteration’s numbers, twelve times over, with no error anywhere. If you need the whole array, copy it: <code>diag["upwelling_longwave_flux_in_air"].values.copy()</code>.</p>
+<p><strong>Radiative forcing is a definition about what you hold fixed.</strong> Physically, this page’s <code>olr_at(560) − olr_at(280)</code> is the forcing precisely <em>because</em> the temperature profile is identical in both calls. Forcing is the instantaneous budget imbalance before anything adjusts. If you let the profile respond you are no longer measuring forcing — you are measuring a response, and dividing it by <code>λ</code> gets you nothing. The reset in step 1 is not just hygiene here; it is the definition of the quantity.</p>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2">
+<h2 class="anchored" data-anchor-id="exercises">Exercises</h2>
+<section id="physics" class="level3">
+<h3 class="anchored" data-anchor-id="physics">Physics</h3>
+<ol type="1">
+<li><p><strong>Finish chapter 4’s calculation.</strong> You have <code>F = 3.58 W m⁻²</code>. With the Planck feedback <code>λ = −3.3 W m⁻² K⁻¹</code>, the no-feedback sensitivity is <code>ΔT = F/|λ|</code>. Compute it and compare with the ~1.2 K in the notes. Then ask what the observed ~3 K per doubling implies about everything <em>not</em> in this calculation, and note that this page held the water vapour fixed — which <a href="../modelling-tour/06-water-vapour-limit.html">page 6</a> does not.</p></li>
+<li><p><strong>Repeat the sweep with a dry atmosphere.</strong> Pass <code>humidity=dry</code> to <code>olr_at</code> and redo the two doublings. The forcing goes <em>up</em>, to about 4.95 and 5.21 W m⁻². Why should removing an entirely different gas make CO₂ more effective? (Look at which bands paid, and at what else absorbs at 500–630 and 700–800 cm⁻¹.) This is band overlap, and it is the reason forcings are not additive.</p></li>
+<li><p><strong>Where does the core’s 5% come from at all?</strong> If the core’s emission level is in an isothermal stratosphere, its ΔOLR ought to be exactly zero, and it is +0.37 W m⁻² instead. The answer is that “the band’s emission level” is a fiction: 630–700 cm⁻¹ is eight <code>g</code>-points whose absorption strengths span orders of magnitude, and the weakest of them are still emitting from the troposphere. Test it — rebuild the sounding with <code>T_strat=220.0</code> and re-run the decomposition. The core’s contribution falls to 0.11 W m⁻² while the wings only drop by a fifth. Why does raising the stratosphere’s temperature shrink the core’s forcing without abolishing it?</p></li>
+</ol>
+</section>
+<section id="code" class="level3">
+<h3 class="anchored" data-anchor-id="code">Code</h3>
+<ol type="1">
+<li><p><strong>Three curves instead of one.</strong> Rewrite the sweep to record, at each concentration, the total OLR, the window’s contribution (800–1180 cm⁻¹) and the core’s (630–700), and plot all three against log CO₂. Across the full 10 → 10 000 ppm span the total falls by 37 W m⁻², the window by 7 and the core by 5.6 — so the two regions everyone names account for a third of the change between them. Then look at <em>where</em> along the axis each one moves. On the twelve-point <code>co2</code> grid this page already defines, the core does almost all of its falling over the first five points — 11.74 → 7.14 W m⁻², from 10 to 123 ppm — and almost none over the last four: 6.21, 6.17, 6.16, 6.16, from 1520 to 10 000 ppm. That curve is what saturation looks like drawn out, and the total’s is not parallel to it anywhere.</p></li>
+<li><p><strong>Find the saturation concentration per band.</strong> For each band, sweep CO₂ and find where its brightness temperature stops changing by more than 0.1 K per doubling. Plot that concentration against band centre. The core saturates around present-day levels; ask what the plot would look like on a planet with ten times Earth’s CO₂ and what that means for Venus.</p></li>
+<li><p><strong>Make the sweep honest about its cost.</strong> Time the twelve-point sweep with <code>time.perf_counter()</code> and print milliseconds per call. Then build a state <em>inside</em> the loop instead of reusing one, and time it again. Decide from the two numbers whether the craft callout’s advice was worth following at 40 levels, and whether your answer changes at 200.</p></li>
+</ol>
+</section>
+</section>
+<section id="going-deeper" class="level2">
+<h2 class="anchored" data-anchor-id="going-deeper">Going deeper</h2>
+<p>The absorption data behind every number on this page came from a correlated-<code>k</code> table — eight <code>g</code>-points per band, standing in for millions of spectral lines. <a href="../radiative-transfer/04-correlated-k.html">The correlated-k method</a> explains how the table is built and what it assumes, including the assumption that fails exactly where this page has been working: that the same <code>g</code>-point is the same absorption strength at every height in the column.</p>
+
+
+<!-- -->
+
+<script type="pyodide-data">
+eyJvcHRpb25zIjp7ImVudiI6eyJQTE9UTFlfUkVOREVSRVIiOiJwbG90bHlfbWltZXR5cGUifSwiaW5kZXhVUkwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvcHlvZGlkZS92MC4yOC4xL2Z1bGwvIn0sInBhY2thZ2VzIjp7InBrZ3MiOlsicHlvZGlkZV9odHRwIiwibWljcm9waXAiLCJpcHl0aG9uIiwiY2xpbXQ9PTAuMzEuMCIsInVueXQiXX19
+</script>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3siY2VsbE5hbWUiOiJweW9kaWRlLTgiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl84ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS04LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtOC1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzggPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzgsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTciLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl83ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS03LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtNy1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzcgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzcsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTYiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl82ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS02LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtNi1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzYgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzYsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTUiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl81ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS01LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtNS1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzUgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzUsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTQiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl80ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS00LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtNC1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzQgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzQsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTMiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl8zID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS0zLWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtMy1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzMgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzMsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTIiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl8yID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS0yLWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtMi1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzIgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzIsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTEiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoiX3B5b2RpZGVfdmFsdWVfMSA9IHtcbiAgY29uc3QgeyBoaWdobGlnaHRQeXRob24sIGI2NERlY29kZX0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS0xLWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgLy8gRGVmYXVsdCBldmFsdWF0aW9uIGNvbmZpZ3VyYXRpb25cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oe1xuICAgIGlkOiBcInB5b2RpZGUtMS1jb250ZW50c1wiLFxuICAgIGVjaG86IHRydWUsXG4gICAgb3V0cHV0OiB0cnVlXG4gIH0sIGJsb2NrLmF0dHIpO1xuXG4gIC8vIEV2YWx1YXRlIHRoZSBwcm92aWRlZCBQeXRob24gY29kZVxuICBjb25zdCByZXN1bHQgPSBweW9kaWRlT2pzLnByb2Nlc3Moe2NvZGU6IGJsb2NrLmNvZGUsIG9wdGlvbnN9LCB7fSk7XG5cbiAgLy8gRWFybHkgeWllbGQgd2hpbGUgd2Ugd2FpdCBmb3IgdGhlIGZpcnN0IGV2YWx1YXRpb24gYW5kIHJlbmRlclxuICBpZiAob3B0aW9ucy5vdXRwdXQgJiYgIShcIjFcIiBpbiBweW9kaWRlT2pzLnJlbmRlcmVkT2pzKSkge1xuICAgIGNvbnN0IGNvbnRhaW5lciA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7XG4gICAgY29uc3Qgc3Bpbm5lciA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7XG5cbiAgICBpZiAob3B0aW9ucy5lY2hvKSB7XG4gICAgICAvLyBTaG93IG91dHB1dCBhcyBoaWdobGlnaHRlZCBzb3VyY2VcbiAgICAgIGNvbnN0IHByZUVsZW0gPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwicHJlXCIpO1xuICAgICAgY29udGFpbmVyLmNsYXNzTmFtZSA9IFwic291cmNlQ29kZVwiO1xuICAgICAgcHJlRWxlbS5jbGFzc05hbWUgPSBcInNvdXJjZUNvZGUgcHl0aG9uXCI7XG4gICAgICBwcmVFbGVtLmFwcGVuZENoaWxkKGhpZ2hsaWdodFB5dGhvbihibG9jay5jb2RlKSk7XG4gICAgICBzcGlubmVyLmNsYXNzTmFtZSA9IFwic3Bpbm5lci1ncm93IHNwaW5uZXItZ3Jvdy1zbSBtLTIgcG9zaXRpb24tYWJzb2x1dGUgdG9wLTAgZW5kLTBcIjtcbiAgICAgIHByZUVsZW0uYXBwZW5kQ2hpbGQoc3Bpbm5lcik7XG4gICAgICBjb250YWluZXIuYXBwZW5kQ2hpbGQocHJlRWxlbSk7XG4gICAgfSBlbHNlIHtcbiAgICAgIHNwaW5uZXIuY2xhc3NOYW1lID0gXCJzcGlubmVyLWJvcmRlciBzcGlubmVyLWJvcmRlci1zbVwiO1xuICAgICAgY29udGFpbmVyLmFwcGVuZENoaWxkKHNwaW5uZXIpO1xuICAgIH1cblxuICAgIHlpZWxkIGNvbnRhaW5lcjtcbiAgfVxuXG4gIHB5b2RpZGVPanMucmVuZGVyZWRPanNbXCIxXCJdID0gdHJ1ZTtcbiAgeWllbGQgYXdhaXQgcmVzdWx0O1xufVxuIn0seyJjZWxsTmFtZSI6InB5b2RpZGUtcHJlbHVkZSIsImlubGluZSI6ZmFsc2UsIm1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InB5b2RpZGVPanMgPSB7XG4gIGNvbnN0IHtcbiAgICBQeW9kaWRlRXZhbHVhdG9yLFxuICAgIFB5b2RpZGVFbnZpcm9ubWVudE1hbmFnZXIsXG4gICAgc2V0dXBQeXRob24sXG4gICAgc3RhcnRQeW9kaWRlV29ya2VyLFxuICAgIGI2NERlY29kZSxcbiAgICBjb2xsYXBzZVBhdGgsXG4gIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHN0YXR1c0NvbnRhaW5lciA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKFwiZXhlcmNpc2UtbG9hZGluZy1zdGF0dXNcIik7XG4gIGNvbnN0IGluZGljYXRvckNvbnRhaW5lciA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKFwiZXhlcmNpc2UtbG9hZGluZy1pbmRpY2F0b3JcIik7XG4gIGluZGljYXRvckNvbnRhaW5lci5jbGFzc0xpc3QucmVtb3ZlKFwiZC1ub25lXCIpO1xuXG4gIGxldCBzdGF0dXNUZXh0ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKVxuICBzdGF0dXNUZXh0LmNsYXNzTGlzdCA9IFwiZXhlcmNpc2UtbG9hZGluZy1kZXRhaWxzXCI7XG4gIHN0YXR1c1RleHQgPSBzdGF0dXNDb250YWluZXIuYXBwZW5kQ2hpbGQoc3RhdHVzVGV4dCk7XG4gIHN0YXR1c1RleHQudGV4dENvbnRlbnQgPSBgSW5pdGlhbGlzZWA7XG5cbiAgLy8gSG9pc3QgaW5kaWNhdG9yIG91dCBmcm9tIGZpbmFsIHNsaWRlIHdoZW4gcnVubmluZyB1bmRlciByZXZlYWxcbiAgY29uc3QgcmV2ZWFsU3RhdHVzID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcihcIi5yZXZlYWwgLmV4ZXJjaXNlLWxvYWRpbmctaW5kaWNhdG9yXCIpO1xuICBpZiAocmV2ZWFsU3RhdHVzKSB7XG4gICAgcmV2ZWFsU3RhdHVzLnJlbW92ZSgpO1xuICAgIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoXCIucmV2ZWFsID4gLnNsaWRlc1wiKS5hcHBlbmRDaGlsZChyZXZlYWxTdGF0dXMpO1xuICB9XG5cbiAgLy8gTWFrZSBhbnkgcmV2ZWFsIHNsaWRlcyB3aXRoIGxpdmUgY2VsbHMgc2Nyb2xsYWJsZVxuICBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKFwiLnJldmVhbCAuZXhlcmNpc2UtY2VsbFwiKS5mb3JFYWNoKChlbCkgPT4ge1xuICAgIGVsLmNsb3Nlc3QoJ3NlY3Rpb24uc2xpZGUnKS5jbGFzc0xpc3QuYWRkKFwic2Nyb2xsYWJsZVwiKTtcbiAgfSlcblxuICAvLyBQeW9kaWRlIHN1cHBsZW1lbnRhbCBkYXRhIGFuZCBvcHRpb25zXG4gIGNvbnN0IGRhdGFDb250ZW50ID0gZG9jdW1lbnQucXVlcnlTZWxlY3Rvcihgc2NyaXB0W3R5cGU9XFxcInB5b2RpZGUtZGF0YVxcXCJdYCkudGV4dENvbnRlbnQ7XG4gIGNvbnN0IGRhdGEgPSBKU09OLnBhcnNlKGI2NERlY29kZShkYXRhQ29udGVudCkpO1xuXG4gIC8vIEdyYWIgbGlzdCBvZiByZXNvdXJjZXMgdG8gYmUgZG93bmxvYWRlZFxuICBjb25zdCBmaWxlc0NvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwidmZzLWZpbGVcXFwiXWApLnRleHRDb250ZW50O1xuICBjb25zdCBmaWxlcyA9IEpTT04ucGFyc2UoYjY0RGVjb2RlKGZpbGVzQ29udGVudCkpO1xuXG4gIGxldCBweW9kaWRlUHJvbWlzZSA9IChhc3luYyAoKSA9PiB7XG4gICAgc3RhdHVzVGV4dC50ZXh0Q29udGVudCA9IGBEb3dubG9hZGluZyBQeW9kaWRlYDtcbiAgICBjb25zdCBweW9kaWRlID0gYXdhaXQgc3RhcnRQeW9kaWRlV29ya2VyKGRhdGEub3B0aW9ucyk7XG5cbiAgICBzdGF0dXNUZXh0LnRleHRDb250ZW50ID0gYERvd25sb2FkaW5nIHBhY2thZ2U6IG1pY3JvcGlwYDtcbiAgICBhd2FpdCBweW9kaWRlLmxvYWRQYWNrYWdlKFwibWljcm9waXBcIik7XG4gICAgY29uc3QgbWljcm9waXAgPSBhd2FpdCBweW9kaWRlLnB5aW1wb3J0KFwibWljcm9waXBcIik7XG4gICAgYXdhaXQgZGF0YS5wYWNrYWdlcy5wa2dzLm1hcCgocGtnKSA9PiAoKSA9PiB7XG4gICAgICBzdGF0dXNUZXh0LnRleHRDb250ZW50ID0gYERvd25sb2FkaW5nIHBhY2thZ2U6ICR7cGtnfWA7XG4gICAgICByZXR1cm4gbWljcm9waXAuaW5zdGFsbChwa2cpO1xuICAgIH0pLnJlZHVjZSgoY3VyLCBuZXh0KSA9PiBjdXIudGhlbihuZXh0KSwgUHJvbWlzZS5yZXNvbHZlKCkpO1xuICAgIGF3YWl0IG1pY3JvcGlwLmRlc3Ryb3koKTtcblxuICAgIC8vIERvd25sb2FkIGFuZCBpbnN0YWxsIHJlc291cmNlc1xuICAgIGF3YWl0IGZpbGVzLm1hcCgoZmlsZSkgPT4gYXN5bmMgKCkgPT4ge1xuICAgICAgY29uc3QgbmFtZSA9IGZpbGUuc3Vic3RyaW5nKGZpbGUubGFzdEluZGV4T2YoJy8nKSArIDEpO1xuICAgICAgc3RhdHVzVGV4dC50ZXh0Q29udGVudCA9IGBEb3dubG9hZGluZyByZXNvdXJjZTogJHtuYW1lfWA7XG4gICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKGZpbGUpO1xuICAgICAgaWYgKCFyZXNwb25zZS5vaykge1xuICAgICAgICB0aHJvdyBuZXcgRXJyb3IoYENhbid0IGRvd25sb2FkIFxcYCR7ZmlsZX1cXGAuIEVycm9yICR7cmVzcG9uc2Uuc3RhdHVzfTogXCIke3Jlc3BvbnNlLnN0YXR1c1RleHR9XCIuYCk7XG4gICAgICB9XG4gICAgICBjb25zdCBkYXRhID0gYXdhaXQgcmVzcG9uc2UuYXJyYXlCdWZmZXIoKTtcblxuICAgICAgLy8gU3RvcmUgVVJMcyBpbiB0aGUgY3dkIHdpdGhvdXQgYW55IHN1YmRpcmVjdG9yeSBzdHJ1Y3R1cmVcbiAgICAgIGlmIChmaWxlLmluY2x1ZGVzKFwiOi8vXCIpKSB7XG4gICAgICAgIGZpbGUgPSBuYW1lO1xuICAgICAgfVxuXG4gICAgICAvLyBDb2xsYXBzZSBoaWdoZXIgZGlyZWN0b3J5IHN0cnVjdHVyZVxuICAgICAgZmlsZSA9IGNvbGxhcHNlUGF0aChmaWxlKTtcblxuICAgICAgLy8gQ3JlYXRlIGRpcmVjdG9yeSB0cmVlLCBpZ25vcmluZyBcImRpcmVjdG9yeSBleGlzdHNcIiBWRlMgZXJyb3JzXG4gICAgICBjb25zdCBwYXJ0cyA9IGZpbGUuc3BsaXQoJy8nKS5zbGljZSgwLCAtMSk7XG4gICAgICBsZXQgcGF0aCA9ICcnO1xuICAgICAgd2hpbGUgKHBhcnRzLmxlbmd0aCA+IDApIHtcbiAgICAgICAgcGF0aCArPSBwYXJ0cy5zaGlmdCgpICsgJy8nO1xuICAgICAgICB0cnkge1xuICAgICAgICAgIGF3YWl0IHB5b2RpZGUuRlMubWtkaXIocGF0aCk7XG4gICAgICAgIH0gY2F0Y2ggKGUpIHtcbiAgICAgICAgICBpZiAoZS5uYW1lICE9PSBcIkVycm5vRXJyb3JcIikgdGhyb3cgZTtcbiAgICAgICAgICBpZiAoZS5lcnJubyAhPT0gMjApIHtcbiAgICAgICAgICAgIGNvbnN0IGVycm9yVGV4dFB0ciA9IGF3YWl0IHB5b2RpZGUuX21vZHVsZS5fc3RyZXJyb3IoZS5lcnJubyk7XG4gICAgICAgICAgICBjb25zdCBlcnJvclRleHQgPSBhd2FpdCBweW9kaWRlLl9tb2R1bGUuVVRGOFRvU3RyaW5nKGVycm9yVGV4dFB0cik7XG4gICAgICAgICAgICB0aHJvdyBuZXcgRXJyb3IoYEZpbGVzeXN0ZW0gRXJyb3IgJHtlLmVycm5vfSBcIiR7ZXJyb3JUZXh0fVwiLmApO1xuICAgICAgICAgIH1cbiAgICAgICAgfVxuICAgICAgfVxuXG4gICAgICAvLyBXcml0ZSB0aGlzIGZpbGUgdG8gdGhlIFZGU1xuICAgICAgdHJ5IHtcbiAgICAgICAgcmV0dXJuIGF3YWl0IHB5b2RpZGUuRlMud3JpdGVGaWxlKGZpbGUsIG5ldyBVaW50OEFycmF5KGRhdGEpKTtcbiAgICAgIH0gY2F0Y2ggKGUpIHtcbiAgICAgICAgaWYgKGUubmFtZSAhPT0gXCJFcnJub0Vycm9yXCIpIHRocm93IGU7XG4gICAgICAgIGNvbnN0IGVycm9yVGV4dFB0ciA9IGF3YWl0IHB5b2RpZGUuX21vZHVsZS5fc3RyZXJyb3IoZS5lcnJubyk7XG4gICAgICAgIGNvbnN0IGVycm9yVGV4dCA9IGF3YWl0IHB5b2RpZGUuX21vZHVsZS5VVEY4VG9TdHJpbmcoZXJyb3JUZXh0UHRyKTtcbiAgICAgICAgdGhyb3cgbmV3IEVycm9yKGBGaWxlc3lzdGVtIEVycm9yICR7ZS5lcnJub30gXCIke2Vycm9yVGV4dH1cIi5gKTtcbiAgICAgIH1cbiAgICB9KS5yZWR1Y2UoKGN1ciwgbmV4dCkgPT4gY3VyLnRoZW4obmV4dCksIFByb21pc2UucmVzb2x2ZSgpKTtcblxuICAgIHN0YXR1c1RleHQudGV4dENvbnRlbnQgPSBgUHlvZGlkZSBlbnZpcm9ubWVudCBzZXR1cGA7XG4gICAgYXdhaXQgc2V0dXBQeXRob24ocHlvZGlkZSk7XG5cbiAgICBzdGF0dXNUZXh0LnJlbW92ZSgpO1xuICAgIGlmIChzdGF0dXNDb250YWluZXIuY2hpbGRyZW4ubGVuZ3RoID09IDApIHtcbiAgICAgIHN0YXR1c0NvbnRhaW5lci5wYXJlbnROb2RlLnJlbW92ZSgpO1xuICAgIH1cbiAgICByZXR1cm4gcHlvZGlkZTtcbiAgfSkoKS5jYXRjaCgoZXJyKSA9PiB7XG4gICAgc3RhdHVzVGV4dC5zdHlsZS5jb2xvciA9IFwidmFyKC0tZXhlcmNpc2UtZWRpdG9yLWhsLWVyLCAjQUQwMDAwKVwiO1xuICAgIHN0YXR1c1RleHQudGV4dENvbnRlbnQgPSBlcnIubWVzc2FnZTtcbiAgICAvL2luZGljYXRvckNvbnRhaW5lci5xdWVyeVNlbGVjdG9yKFwiLnNwaW5uZXItZ3Jvd1wiKS5jbGFzc0xpc3QuYWRkKFwiZC1ub25lXCIpO1xuICAgIHRocm93IGVycjtcbiAgfSk7XG5cbiAgLy8gS2VlcCB0cmFjayBvZiBpbml0aWFsIE9KUyBibG9jayByZW5kZXJcbiAgY29uc3QgcmVuZGVyZWRPanMgPSB7fTtcblxuICBjb25zdCBwcm9jZXNzID0gYXN5bmMgKGNvbnRleHQsIGlucHV0cykgPT4ge1xuICAgIGNvbnN0IHB5b2RpZGUgPSBhd2FpdCBweW9kaWRlUHJvbWlzZTtcbiAgICBjb25zdCBldmFsdWF0b3IgPSBuZXcgUHlvZGlkZUV2YWx1YXRvcihweW9kaWRlLCBjb250ZXh0KTtcbiAgICBhd2FpdCBldmFsdWF0b3IucHJvY2VzcyhpbnB1dHMpO1xuICAgIHJldHVybiBldmFsdWF0b3IuY29udGFpbmVyO1xuICB9XG5cbiAgcmV0dXJuIHtcbiAgICBweW9kaWRlUHJvbWlzZSxcbiAgICByZW5kZXJlZE9qcyxcbiAgICBwcm9jZXNzLFxuICB9O1xufVxuIn1dfQ==
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+WyJfdG91ci9zb3VuZGluZ3MucHkiLCJfdG91ci9zcGVjdHJhLnB5Il0=
+</script>
+</section>
+
+</main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../modelling-tour";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+    const viewSource = window.document.getElementById('quarto-view-source') ||
+                       window.document.getElementById('quarto-code-tools-source');
+    if (viewSource) {
+      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
+      viewSource.addEventListener("click", function(e) {
+        if (sourceUrl) {
+          // rstudio viewer pane
+          if (/\bcapabilities=\b/.test(window.location)) {
+            window.open(sourceUrl);
+          } else {
+            window.location.href = sourceUrl;
+          }
+        } else {
+          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
+          modal.show();
+        }
+        return false;
+      });
+    }
+    function toggleCodeHandler(show) {
+      return function(e) {
+        const cellDetails = window.document.querySelectorAll(".cell details.code-fold");
+        for (let i=0; i<cellDetails.length; i++) {
+          const details = cellDetails[i];
+          if (show) {
+            details.open = true;
+          } else {
+            details.removeAttribute("open");
+          }
+        }
+        const cellCodeDivs = window.document.querySelectorAll(".cell div.sourceCode.cell-code");
+        const fromCls = show ? "hidden" : "unhidden";
+        const toCls = show ? "unhidden" : "hidden";
+        for (let i=0; i<cellCodeDivs.length; i++) {
+          const codeDiv = cellCodeDivs[i];
+          if (codeDiv.classList.contains(fromCls)) {
+            codeDiv.classList.remove(fromCls);
+            codeDiv.classList.add(toCls);
+          } 
+        }
+        return false;
+      }
+    }
+    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
+    if (hideAllCode) {
+      hideAllCode.addEventListener("click", toggleCodeHandler(false));
+    }
+    const showAllCode = window.document.getElementById("quarto-show-all-code");
+    if (showAllCode) {
+      showAllCode.addEventListener("click", toggleCodeHandler(true));
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "The CO₂ knob"</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span><span class="co"> live-html</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="an">engine:</span><span class="co"> jupyter</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="an">pyodide:</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">  packages:</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co">    # Installed by micropip at document setup, before any cell runs; pinned to</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co">    # the released version this page was written against.</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="co">    - "climt==0.31.0"</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="co">    # A transitive dependency of climt, named explicitly because these pages</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co">    # rely on it: unyt is pure Python, so micropip installs it from PyPI with</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co">    # no wheel-building, and it backs `sympl.set_backend(climt.UnytBackend())`</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="co">    # below. Page 4's craft callout explains the choice; this page is the one</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="co">    # that leans on it hardest, because every cell here is a sweep.</span></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="co">    - "unyt"</span></span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="co">  resources:</span></span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="co">    # Fetched into the Pyodide filesystem at document setup. The same files</span></span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="co">    # tests/test_modelling_tour.py imports natively — see page 1 for the</span></span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="co">    # mechanism and docs/_quarto.yml `project: resources:` for why they ship.</span></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="co">    - _tour/soundings.py</span></span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a><span class="co">    - _tour/spectra.py</span></span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>{{&lt; include ../_includes/climt-live-boot.qmd &gt;}}</span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>::: {.callout-tip}</span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a><span class="fu">## Where this fits</span></span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a>Chapter 4 builds the zero-dimensional model into something that can answer a</span>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a>policy question. It defines **radiative forcing** — the change in the</span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a>top-of-atmosphere energy budget when you change something, holding temperature</span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>fixed — pairs it with the Planck response <span class="in">`λ ≈ −3.3 W m⁻² K⁻¹`</span>, and divides one</span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>by the other to get a climate sensitivity.</span>
+<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a>For the numerator it quotes a number: about 3.7 W m⁻² for a doubling of CO₂.</span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a>It has to quote it. You cannot get that number from the zero-dimensional model,</span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a>because the zero-dimensional model has no CO₂ in it — it has an ε, and nothing</span>
+<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a>in it tells you what ε does when the concentration changes.</span>
+<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a>You have had a spectrally resolved radiation code for four pages now. So don't</span>
+<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a>quote it. Measure it.</span>
+<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a><span class="fu">## The sweep</span></span>
+<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a>The column is the one pages 1 to 3 used: a 288 K surface, 80% relative humidity,</span>
+<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a>a 6.5 K km⁻¹ troposphere under an isothermal stratosphere. The only thing that</span>
+<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a>changes from call to call is the CO₂ mole fraction.</span>
+<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-52"><a href="#cb2-52" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-53"><a href="#cb2-53" aria-hidden="true" tabindex="-1"></a><span class="co">#| autorun: true</span></span>
+<span id="cb2-54"><a href="#cb2-54" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sys</span>
+<span id="cb2-55"><a href="#cb2-55" aria-hidden="true" tabindex="-1"></a>sys.path.insert(<span class="dv">0</span>, <span class="st">"_tour"</span>)   <span class="co"># helper modules, served alongside this page</span></span>
+<span id="cb2-56"><a href="#cb2-56" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-57"><a href="#cb2-57" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb2-59"><a href="#cb2-59" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sympl, climt</span>
+<span id="cb2-60"><a href="#cb2-60" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> climt <span class="im">import</span> CorkLongwaveRadiation, get_default_state, get_grid</span>
+<span id="cb2-61"><a href="#cb2-61" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-62"><a href="#cb2-62" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> soundings <span class="im">import</span> lapse_rate_sounding, apply_sounding</span>
+<span id="cb2-63"><a href="#cb2-63" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> spectra <span class="im">import</span> (band_centres, band_limits_of, brightness_temperature,</span>
+<span id="cb2-64"><a href="#cb2-64" aria-hidden="true" tabindex="-1"></a>                     spectral_olr)</span>
+<span id="cb2-65"><a href="#cb2-65" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-66"><a href="#cb2-66" aria-hidden="true" tabindex="-1"></a>sympl.set_backend(climt.UnytBackend())</span>
+<span id="cb2-67"><a href="#cb2-67" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-68"><a href="#cb2-68" aria-hidden="true" tabindex="-1"></a>T_SURF, RH <span class="op">=</span> <span class="fl">288.0</span>, <span class="fl">0.8</span></span>
+<span id="cb2-69"><a href="#cb2-69" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-70"><a href="#cb2-70" aria-hidden="true" tabindex="-1"></a>lw <span class="op">=</span> CorkLongwaveRadiation(optics<span class="op">=</span><span class="st">"correlated_k"</span>, table<span class="op">=</span><span class="st">"earth_low_res_lw"</span>)</span>
+<span id="cb2-71"><a href="#cb2-71" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> get_default_state([lw], grid_state<span class="op">=</span>get_grid(nx<span class="op">=</span><span class="dv">1</span>, ny<span class="op">=</span><span class="dv">1</span>, nz<span class="op">=</span><span class="dv">40</span>))</span>
+<span id="cb2-72"><a href="#cb2-72" aria-hidden="true" tabindex="-1"></a>p <span class="op">=</span> state[<span class="st">"air_pressure"</span>].values[:, <span class="dv">0</span>, <span class="dv">0</span>]</span>
+<span id="cb2-73"><a href="#cb2-73" aria-hidden="true" tabindex="-1"></a>ps <span class="op">=</span> <span class="bu">float</span>(state[<span class="st">"surface_air_pressure"</span>].values.ravel()[<span class="dv">0</span>])</span>
+<span id="cb2-74"><a href="#cb2-74" aria-hidden="true" tabindex="-1"></a>T, q <span class="op">=</span> lapse_rate_sounding(p, ps, T_surf<span class="op">=</span>T_SURF, rh<span class="op">=</span>RH)</span>
+<span id="cb2-75"><a href="#cb2-75" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-76"><a href="#cb2-76" aria-hidden="true" tabindex="-1"></a>limits <span class="op">=</span> band_limits_of(lw)</span>
+<span id="cb2-77"><a href="#cb2-77" aria-hidden="true" tabindex="-1"></a>nu <span class="op">=</span> band_centres(limits)</span>
+<span id="cb2-78"><a href="#cb2-78" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-79"><a href="#cb2-79" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-80"><a href="#cb2-80" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> olr_at(co2_ppm, humidity<span class="op">=</span>q):</span>
+<span id="cb2-81"><a href="#cb2-81" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""OLR in W/m2 for this column at a given CO2 concentration."""</span></span>
+<span id="cb2-82"><a href="#cb2-82" aria-hidden="true" tabindex="-1"></a>    apply_sounding(state, T, humidity, T_surf<span class="op">=</span>T_SURF)     <span class="co"># reset every time</span></span>
+<span id="cb2-83"><a href="#cb2-83" aria-hidden="true" tabindex="-1"></a>    state[<span class="st">"mole_fraction_of_carbon_dioxide_in_air"</span>].values[:] <span class="op">=</span> co2_ppm <span class="op">*</span> <span class="fl">1e-6</span></span>
+<span id="cb2-84"><a href="#cb2-84" aria-hidden="true" tabindex="-1"></a>    _, diagnostics <span class="op">=</span> lw(state)</span>
+<span id="cb2-85"><a href="#cb2-85" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">float</span>(diagnostics[<span class="st">"upwelling_longwave_flux_in_air"</span>].values[<span class="op">-</span><span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">0</span>])</span>
+<span id="cb2-86"><a href="#cb2-86" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-87"><a href="#cb2-87" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-88"><a href="#cb2-88" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>T_SURF<span class="sc">:.0f}</span><span class="ss"> K surface, RH = </span><span class="sc">{</span>RH<span class="sc">:.0%}</span><span class="ss">, </span><span class="sc">{</span><span class="bu">len</span>(p)<span class="sc">}</span><span class="ss"> levels"</span>)</span>
+<span id="cb2-89"><a href="#cb2-89" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"OLR at 280 ppm = </span><span class="sc">{</span>olr_at(<span class="dv">280</span>)<span class="sc">:.2f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-90"><a href="#cb2-90" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-91"><a href="#cb2-91" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-92"><a href="#cb2-92" aria-hidden="true" tabindex="-1"></a>Twelve points, logarithmically spaced across three decades — from the table's</span>
+<span id="cb2-93"><a href="#cb2-93" aria-hidden="true" tabindex="-1"></a>10 ppm floor to 10 000 ppm, which is roughly the Eocene.</span>
+<span id="cb2-94"><a href="#cb2-94" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-95"><a href="#cb2-95" aria-hidden="true" tabindex="-1"></a>Twelve, and not two hundred, for a reason worth stating out loud: each call costs</span>
+<span id="cb2-96"><a href="#cb2-96" aria-hidden="true" tabindex="-1"></a>about 70 ms in the browser, so this sweep takes under a second and a 200-point</span>
+<span id="cb2-97"><a href="#cb2-97" aria-hidden="true" tabindex="-1"></a>version would take fifteen. Everything on this page is a single call to <span class="in">`lw`</span></span>
+<span id="cb2-98"><a href="#cb2-98" aria-hidden="true" tabindex="-1"></a>repeated; the only quantity you are ever spending is calls.</span>
+<span id="cb2-99"><a href="#cb2-99" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-102"><a href="#cb2-102" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-103"><a href="#cb2-103" aria-hidden="true" tabindex="-1"></a>co2 <span class="op">=</span> np.logspace(np.log10(<span class="dv">10</span>), np.log10(<span class="dv">10000</span>), <span class="dv">12</span>)</span>
+<span id="cb2-104"><a href="#cb2-104" aria-hidden="true" tabindex="-1"></a>olr <span class="op">=</span> np.array([olr_at(c) <span class="cf">for</span> c <span class="kw">in</span> co2])</span>
+<span id="cb2-105"><a href="#cb2-105" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-106"><a href="#cb2-106" aria-hidden="true" tabindex="-1"></a><span class="co"># The forcing between two concentrations is the OLR they differ by, with the</span></span>
+<span id="cb2-107"><a href="#cb2-107" aria-hidden="true" tabindex="-1"></a><span class="co"># temperature profile held fixed -- which is exactly what this sweep does.</span></span>
+<span id="cb2-108"><a href="#cb2-108" aria-hidden="true" tabindex="-1"></a>F1 <span class="op">=</span> olr_at(<span class="dv">280</span>) <span class="op">-</span> olr_at(<span class="dv">560</span>)</span>
+<span id="cb2-109"><a href="#cb2-109" aria-hidden="true" tabindex="-1"></a>F2 <span class="op">=</span> olr_at(<span class="dv">560</span>) <span class="op">-</span> olr_at(<span class="dv">1120</span>)</span>
+<span id="cb2-110"><a href="#cb2-110" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-111"><a href="#cb2-111" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">5</span>))</span>
+<span id="cb2-112"><a href="#cb2-112" aria-hidden="true" tabindex="-1"></a>ax.plot(co2, olr, <span class="st">"o-"</span>, color<span class="op">=</span><span class="st">"tab:red"</span>, lw<span class="op">=</span><span class="dv">2</span>, ms<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb2-113"><a href="#cb2-113" aria-hidden="true" tabindex="-1"></a>ax.set_xscale(<span class="st">"log"</span>)</span>
+<span id="cb2-114"><a href="#cb2-114" aria-hidden="true" tabindex="-1"></a>ax.<span class="bu">set</span>(xlabel<span class="op">=</span><span class="st">"CO$_2$ (ppm)"</span>, ylabel<span class="op">=</span><span class="st">"OLR (W m$^{-2}$)"</span>)</span>
+<span id="cb2-115"><a href="#cb2-115" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"The top-of-atmosphere budget, as you turn one knob"</span>)</span>
+<span id="cb2-116"><a href="#cb2-116" aria-hidden="true" tabindex="-1"></a>ax.grid(alpha<span class="op">=</span><span class="fl">0.3</span>, which<span class="op">=</span><span class="st">"both"</span>)</span>
+<span id="cb2-117"><a href="#cb2-117" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-118"><a href="#cb2-118" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> lo, hi, F, y <span class="kw">in</span> [(<span class="dv">280</span>, <span class="dv">560</span>, F1, <span class="fl">0.62</span>), (<span class="dv">560</span>, <span class="dv">1120</span>, F2, <span class="fl">0.42</span>)]:</span>
+<span id="cb2-119"><a href="#cb2-119" aria-hidden="true" tabindex="-1"></a>    ax.annotate(<span class="st">""</span>, xy<span class="op">=</span>(hi, olr_at(hi)), xytext<span class="op">=</span>(lo, olr_at(lo)),</span>
+<span id="cb2-120"><a href="#cb2-120" aria-hidden="true" tabindex="-1"></a>                arrowprops<span class="op">=</span><span class="bu">dict</span>(arrowstyle<span class="op">=</span><span class="st">"&lt;-&gt;"</span>, color<span class="op">=</span><span class="st">"0.3"</span>))</span>
+<span id="cb2-121"><a href="#cb2-121" aria-hidden="true" tabindex="-1"></a>    ax.annotate(<span class="ss">f"</span><span class="sc">{</span>lo<span class="sc">}</span><span class="ss">→</span><span class="sc">{</span>hi<span class="sc">}</span><span class="ss"> ppm</span><span class="ch">\n</span><span class="ss">$-$</span><span class="sc">{</span>F<span class="sc">:.2f}</span><span class="ss"> W m$^</span><span class="ch">{{</span><span class="ss">-2</span><span class="ch">}}</span><span class="ss">$"</span>,</span>
+<span id="cb2-122"><a href="#cb2-122" aria-hidden="true" tabindex="-1"></a>                xy<span class="op">=</span>(np.sqrt(lo <span class="op">*</span> hi), y), xycoords<span class="op">=</span>(<span class="st">"data"</span>, <span class="st">"axes fraction"</span>),</span>
+<span id="cb2-123"><a href="#cb2-123" aria-hidden="true" tabindex="-1"></a>                fontsize<span class="op">=</span><span class="dv">9</span>, ha<span class="op">=</span><span class="st">"center"</span>)</span>
+<span id="cb2-124"><a href="#cb2-124" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-125"><a href="#cb2-125" aria-hidden="true" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb2-126"><a href="#cb2-126" aria-hidden="true" tabindex="-1"></a>plt.show()</span>
+<span id="cb2-127"><a href="#cb2-127" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-128"><a href="#cb2-128" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"forcing, 280 -&gt; 560 ppm : </span><span class="sc">{</span>F1<span class="sc">:.3f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-129"><a href="#cb2-129" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"forcing, 560 -&gt; 1120 ppm: </span><span class="sc">{</span>F2<span class="sc">:.3f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-130"><a href="#cb2-130" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-131"><a href="#cb2-131" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-132"><a href="#cb2-132" aria-hidden="true" tabindex="-1"></a>::: {.callout-note collapse="true"}</span>
+<span id="cb2-133"><a href="#cb2-133" aria-hidden="true" tabindex="-1"></a><span class="fu">## If the live cell did not run</span></span>
+<span id="cb2-134"><a href="#cb2-134" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-135"><a href="#cb2-135" aria-hidden="true" tabindex="-1"></a>![OLR against CO₂ concentration on a logarithmic axis: a straight line, one</span>
+<span id="cb2-136"><a href="#cb2-136" aria-hidden="true" tabindex="-1"></a>forcing per doubling.](_artifacts/05-co2-knob.png)</span>
+<span id="cb2-137"><a href="#cb2-137" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-138"><a href="#cb2-138" aria-hidden="true" tabindex="-1"></a>This is the figure the cell above produces. Live cells need WebAssembly; if your</span>
+<span id="cb2-139"><a href="#cb2-139" aria-hidden="true" tabindex="-1"></a>browser blocks it, the static version is here.</span>
+<span id="cb2-140"><a href="#cb2-140" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-141"><a href="#cb2-141" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-142"><a href="#cb2-142" aria-hidden="true" tabindex="-1"></a><span class="fu">## A straight line, on a log axis</span></span>
+<span id="cb2-143"><a href="#cb2-143" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-144"><a href="#cb2-144" aria-hidden="true" tabindex="-1"></a>The x axis is logarithmic and the curve is a straight line down it. That is the</span>
+<span id="cb2-145"><a href="#cb2-145" aria-hidden="true" tabindex="-1"></a>whole of the famous result: **each doubling of CO₂ costs the planet about the</span>
+<span id="cb2-146"><a href="#cb2-146" aria-hidden="true" tabindex="-1"></a>same few watts per square metre**, whether you are going from 280 to 560 or from</span>
+<span id="cb2-147"><a href="#cb2-147" aria-hidden="true" tabindex="-1"></a>2240 to 4480.</span>
+<span id="cb2-148"><a href="#cb2-148" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-149"><a href="#cb2-149" aria-hidden="true" tabindex="-1"></a>The measured value here is **3.58 W m⁻²** for the first doubling and 3.86 for the</span>
+<span id="cb2-150"><a href="#cb2-150" aria-hidden="true" tabindex="-1"></a>second, against the canonical 3.7 W m⁻². You just derived one of the most</span>
+<span id="cb2-151"><a href="#cb2-151" aria-hidden="true" tabindex="-1"></a>consequential numbers in climate science from an absorption table, on a laptop or</span>
+<span id="cb2-152"><a href="#cb2-152" aria-hidden="true" tabindex="-1"></a>a phone, in under a second — and if you carry it into chapter 4's arithmetic,</span>
+<span id="cb2-153"><a href="#cb2-153" aria-hidden="true" tabindex="-1"></a><span class="in">`ΔT = F/|λ| = 3.58/3.3 = 1.09 K`</span>, you land on the notes' no-feedback sensitivity</span>
+<span id="cb2-154"><a href="#cb2-154" aria-hidden="true" tabindex="-1"></a>of about 1.2 K without having been told either number.</span>
+<span id="cb2-155"><a href="#cb2-155" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-156"><a href="#cb2-156" aria-hidden="true" tabindex="-1"></a>Take the "straight line" claim seriously enough to check how straight, though,</span>
+<span id="cb2-157"><a href="#cb2-157" aria-hidden="true" tabindex="-1"></a>because it is a good habit and because the answer is interesting.</span>
+<span id="cb2-158"><a href="#cb2-158" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-161"><a href="#cb2-161" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-162"><a href="#cb2-162" aria-hidden="true" tabindex="-1"></a>ladder <span class="op">=</span> [<span class="dv">140</span>, <span class="dv">280</span>, <span class="dv">560</span>, <span class="dv">1120</span>, <span class="dv">2240</span>, <span class="dv">4480</span>]</span>
+<span id="cb2-163"><a href="#cb2-163" aria-hidden="true" tabindex="-1"></a>budget <span class="op">=</span> {c: olr_at(c) <span class="cf">for</span> c <span class="kw">in</span> ladder}</span>
+<span id="cb2-164"><a href="#cb2-164" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"forcing per doubling:"</span>)</span>
+<span id="cb2-165"><a href="#cb2-165" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> a, b <span class="kw">in</span> <span class="bu">zip</span>(ladder, ladder[<span class="dv">1</span>:]):</span>
+<span id="cb2-166"><a href="#cb2-166" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"  </span><span class="sc">{</span>a<span class="sc">:5d}</span><span class="ss"> -&gt; </span><span class="sc">{</span>b<span class="sc">:5d}</span><span class="ss"> ppm   </span><span class="sc">{</span>budget[a] <span class="op">-</span> budget[b]<span class="sc">:.3f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-167"><a href="#cb2-167" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-168"><a href="#cb2-168" aria-hidden="true" tabindex="-1"></a>slope, intercept <span class="op">=</span> np.polyfit(np.log10(co2), olr, <span class="dv">1</span>)</span>
+<span id="cb2-169"><a href="#cb2-169" aria-hidden="true" tabindex="-1"></a>residual <span class="op">=</span> olr <span class="op">-</span> (slope <span class="op">*</span> np.log10(co2) <span class="op">+</span> intercept)</span>
+<span id="cb2-170"><a href="#cb2-170" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="ch">\n</span><span class="ss">straight-line fit over 10-10000 ppm: "</span></span>
+<span id="cb2-171"><a href="#cb2-171" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f"</span><span class="sc">{</span><span class="op">-</span>slope <span class="op">*</span> np<span class="sc">.</span>log10(<span class="dv">2</span>)<span class="sc">:.3f}</span><span class="ss"> W/m2 per doubling"</span>)</span>
+<span id="cb2-172"><a href="#cb2-172" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"  worst departure from the line: </span><span class="sc">{</span>np<span class="sc">.</span><span class="bu">abs</span>(residual)<span class="sc">.</span><span class="bu">max</span>()<span class="sc">:.2f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-173"><a href="#cb2-173" aria-hidden="true" tabindex="-1"></a>inner <span class="op">=</span> (co2 <span class="op">&gt;=</span> <span class="dv">100</span>) <span class="op">&amp;</span> (co2 <span class="op">&lt;=</span> <span class="dv">2000</span>)</span>
+<span id="cb2-174"><a href="#cb2-174" aria-hidden="true" tabindex="-1"></a>s2, i2 <span class="op">=</span> np.polyfit(np.log10(co2[inner]), olr[inner], <span class="dv">1</span>)</span>
+<span id="cb2-175"><a href="#cb2-175" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"over 100-2000 ppm only: </span><span class="sc">{</span><span class="op">-</span>s2 <span class="op">*</span> np<span class="sc">.</span>log10(<span class="dv">2</span>)<span class="sc">:.3f}</span><span class="ss"> W/m2 per doubling"</span>)</span>
+<span id="cb2-176"><a href="#cb2-176" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"  worst departure from the line: "</span></span>
+<span id="cb2-177"><a href="#cb2-177" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f"</span><span class="sc">{</span>np<span class="sc">.</span><span class="bu">abs</span>(olr[inner] <span class="op">-</span> (s2 <span class="op">*</span> np.log10(co2[inner]) <span class="op">+</span> i2))<span class="sc">.</span><span class="bu">max</span>()<span class="sc">:.2f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-178"><a href="#cb2-178" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-179"><a href="#cb2-179" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-180"><a href="#cb2-180" aria-hidden="true" tabindex="-1"></a>Over the range anybody actually argues about — 100 to 2000 ppm — the fit is a</span>
+<span id="cb2-181"><a href="#cb2-181" aria-hidden="true" tabindex="-1"></a>straight line to within a quarter of a watt, at 3.64 W m⁻² per doubling. Over the</span>
+<span id="cb2-182"><a href="#cb2-182" aria-hidden="true" tabindex="-1"></a>full three decades it drifts: the forcing per doubling climbs from 3.33 W m⁻²</span>
+<span id="cb2-183"><a href="#cb2-183" aria-hidden="true" tabindex="-1"></a>at 140→280 to 4.59 at 2240→4480. "Logarithmic" is an excellent approximation</span>
+<span id="cb2-184"><a href="#cb2-184" aria-hidden="true" tabindex="-1"></a>over the range it is usually quoted for, and it is an approximation. Hold that</span>
+<span id="cb2-185"><a href="#cb2-185" aria-hidden="true" tabindex="-1"></a>thought; the reason is the subject of the rest of this page.</span>
+<span id="cb2-186"><a href="#cb2-186" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-187"><a href="#cb2-187" aria-hidden="true" tabindex="-1"></a><span class="fu">## Which part of the spectrum pays for it?</span></span>
+<span id="cb2-188"><a href="#cb2-188" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-189"><a href="#cb2-189" aria-hidden="true" tabindex="-1"></a>The OLR is a sum over fourteen bands, and the sweep above collapsed it to one</span>
+<span id="cb2-190"><a href="#cb2-190" aria-hidden="true" tabindex="-1"></a>number. Take the collapse back apart: how much of the 7.4 W m⁻² between 280 and</span>
+<span id="cb2-191"><a href="#cb2-191" aria-hidden="true" tabindex="-1"></a>1120 ppm comes out of each band?</span>
+<span id="cb2-192"><a href="#cb2-192" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-195"><a href="#cb2-195" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-196"><a href="#cb2-196" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> per_band_olr(co2_ppm):</span>
+<span id="cb2-197"><a href="#cb2-197" aria-hidden="true" tabindex="-1"></a>    apply_sounding(state, T, q, T_surf<span class="op">=</span>T_SURF)</span>
+<span id="cb2-198"><a href="#cb2-198" aria-hidden="true" tabindex="-1"></a>    state[<span class="st">"mole_fraction_of_carbon_dioxide_in_air"</span>].values[:] <span class="op">=</span> co2_ppm <span class="op">*</span> <span class="fl">1e-6</span></span>
+<span id="cb2-199"><a href="#cb2-199" aria-hidden="true" tabindex="-1"></a>    olr_band, _ <span class="op">=</span> spectral_olr(lw(state)[<span class="dv">1</span>], limits)</span>
+<span id="cb2-200"><a href="#cb2-200" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> olr_band</span>
+<span id="cb2-201"><a href="#cb2-201" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-202"><a href="#cb2-202" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-203"><a href="#cb2-203" aria-hidden="true" tabindex="-1"></a>delta <span class="op">=</span> per_band_olr(<span class="dv">280</span>) <span class="op">-</span> per_band_olr(<span class="dv">1120</span>)     <span class="co"># positive = OLR went down</span></span>
+<span id="cb2-204"><a href="#cb2-204" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-205"><a href="#cb2-205" aria-hidden="true" tabindex="-1"></a>core <span class="op">=</span> (nu <span class="op">&gt;</span> <span class="dv">630</span>) <span class="op">&amp;</span> (nu <span class="op">&lt;</span> <span class="dv">700</span>)                     <span class="co"># the 15 um band core</span></span>
+<span id="cb2-206"><a href="#cb2-206" aria-hidden="true" tabindex="-1"></a>wings <span class="op">=</span> ((nu <span class="op">&gt;</span> <span class="dv">500</span>) <span class="op">&amp;</span> (nu <span class="op">&lt;</span> <span class="dv">630</span>)) <span class="op">|</span> ((nu <span class="op">&gt;</span> <span class="dv">700</span>) <span class="op">&amp;</span> (nu <span class="op">&lt;</span> <span class="dv">800</span>))</span>
+<span id="cb2-207"><a href="#cb2-207" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-208"><a href="#cb2-208" aria-hidden="true" tabindex="-1"></a>colours <span class="op">=</span> np.where(core, <span class="st">"#c92a2a"</span>, np.where(wings, <span class="st">"#f08c00"</span>, <span class="st">"#adb5bd"</span>))</span>
+<span id="cb2-209"><a href="#cb2-209" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">8</span>, <span class="fl">4.5</span>))</span>
+<span id="cb2-210"><a href="#cb2-210" aria-hidden="true" tabindex="-1"></a>ax.bar(np.arange(<span class="bu">len</span>(delta)), delta, color<span class="op">=</span>colours)</span>
+<span id="cb2-211"><a href="#cb2-211" aria-hidden="true" tabindex="-1"></a>ax.set_xticks(np.arange(<span class="bu">len</span>(delta)))</span>
+<span id="cb2-212"><a href="#cb2-212" aria-hidden="true" tabindex="-1"></a>ax.set_xticklabels([<span class="ss">f"</span><span class="sc">{</span>lo<span class="sc">:.0f}</span><span class="ss">–</span><span class="sc">{</span>hi<span class="sc">:.0f}</span><span class="ss">"</span> <span class="cf">for</span> lo, hi <span class="kw">in</span> limits],</span>
+<span id="cb2-213"><a href="#cb2-213" aria-hidden="true" tabindex="-1"></a>                   rotation<span class="op">=</span><span class="dv">60</span>, ha<span class="op">=</span><span class="st">"right"</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb2-214"><a href="#cb2-214" aria-hidden="true" tabindex="-1"></a>ax.<span class="bu">set</span>(xlabel<span class="op">=</span><span class="st">"band (cm$^{-1}$)"</span>, ylabel<span class="op">=</span><span class="st">"$</span><span class="ch">\\</span><span class="st">Delta$OLR, 280 → 1120 ppm (W m$^{-2}$)"</span>)</span>
+<span id="cb2-215"><a href="#cb2-215" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Two doublings of CO$_2$: which bands paid"</span>)</span>
+<span id="cb2-216"><a href="#cb2-216" aria-hidden="true" tabindex="-1"></a>ax.axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">"k"</span>, lw<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb2-217"><a href="#cb2-217" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> label, colour <span class="kw">in</span> [(<span class="st">"15 µm core"</span>, <span class="st">"#c92a2a"</span>), (<span class="st">"wings"</span>, <span class="st">"#f08c00"</span>),</span>
+<span id="cb2-218"><a href="#cb2-218" aria-hidden="true" tabindex="-1"></a>                      (<span class="st">"everything else"</span>, <span class="st">"#adb5bd"</span>)]:</span>
+<span id="cb2-219"><a href="#cb2-219" aria-hidden="true" tabindex="-1"></a>    ax.bar(<span class="dv">0</span>, <span class="dv">0</span>, color<span class="op">=</span>colour, label<span class="op">=</span>label)</span>
+<span id="cb2-220"><a href="#cb2-220" aria-hidden="true" tabindex="-1"></a>ax.legend(fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb2-221"><a href="#cb2-221" aria-hidden="true" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb2-222"><a href="#cb2-222" aria-hidden="true" tabindex="-1"></a>plt.show()</span>
+<span id="cb2-223"><a href="#cb2-223" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-224"><a href="#cb2-224" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"total   </span><span class="sc">{</span>delta<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:6.2f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-225"><a href="#cb2-225" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"  core  </span><span class="sc">{</span>delta[core]<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:6.2f}</span><span class="ss">  (</span><span class="sc">{</span><span class="dv">100</span> <span class="op">*</span> delta[core]<span class="sc">.</span><span class="bu">sum</span>() <span class="op">/</span> delta<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:.0f}</span><span class="ss">%)"</span>)</span>
+<span id="cb2-226"><a href="#cb2-226" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"  wings </span><span class="sc">{</span>delta[wings]<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:6.2f}</span><span class="ss">  (</span><span class="sc">{</span><span class="dv">100</span> <span class="op">*</span> delta[wings]<span class="sc">.</span><span class="bu">sum</span>() <span class="op">/</span> delta<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:.0f}</span><span class="ss">%)"</span>)</span>
+<span id="cb2-227"><a href="#cb2-227" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-228"><a href="#cb2-228" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-229"><a href="#cb2-229" aria-hidden="true" tabindex="-1"></a>The band named after the gas contributes **5%**. Four fifths of the forcing comes</span>
+<span id="cb2-230"><a href="#cb2-230" aria-hidden="true" tabindex="-1"></a>out of the two bands on either side of it, 500–630 and 700–800 cm⁻¹, which is</span>
+<span id="cb2-231"><a href="#cb2-231" aria-hidden="true" tabindex="-1"></a>where CO₂ absorbs weakly.</span>
+<span id="cb2-232"><a href="#cb2-232" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-233"><a href="#cb2-233" aria-hidden="true" tabindex="-1"></a>This is the saturation argument, and it is worth stating carefully, because the</span>
+<span id="cb2-234"><a href="#cb2-234" aria-hidden="true" tabindex="-1"></a>loose version of it — "the core is saturated, so adding CO₂ there does nothing" —</span>
+<span id="cb2-235"><a href="#cb2-235" aria-hidden="true" tabindex="-1"></a>is right about the conclusion and wrong about the mechanism, in a way the next</span>
+<span id="cb2-236"><a href="#cb2-236" aria-hidden="true" tabindex="-1"></a>section exposes.</span>
+<span id="cb2-237"><a href="#cb2-237" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-238"><a href="#cb2-238" aria-hidden="true" tabindex="-1"></a><span class="fu">## A thousandfold absorber buying a fixed step</span></span>
+<span id="cb2-239"><a href="#cb2-239" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-240"><a href="#cb2-240" aria-hidden="true" tabindex="-1"></a>Page 2 left you with a contradiction. In a dry column the 15 µm core's column</span>
+<span id="cb2-241"><a href="#cb2-241" aria-hidden="true" tabindex="-1"></a>optical depth is very nearly *proportional* to concentration:</span>
+<span id="cb2-242"><a href="#cb2-242" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-245"><a href="#cb2-245" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-246"><a href="#cb2-246" aria-hidden="true" tabindex="-1"></a>dry <span class="op">=</span> np.full(T.shape, <span class="fl">1e-7</span>)</span>
+<span id="cb2-247"><a href="#cb2-247" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-248"><a href="#cb2-248" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-249"><a href="#cb2-249" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> column_tau(co2_ppm, humidity):</span>
+<span id="cb2-250"><a href="#cb2-250" aria-hidden="true" tabindex="-1"></a>    apply_sounding(state, T, humidity, T_surf<span class="op">=</span>T_SURF)</span>
+<span id="cb2-251"><a href="#cb2-251" aria-hidden="true" tabindex="-1"></a>    state[<span class="st">"mole_fraction_of_carbon_dioxide_in_air"</span>].values[:] <span class="op">=</span> co2_ppm <span class="op">*</span> <span class="fl">1e-6</span></span>
+<span id="cb2-252"><a href="#cb2-252" aria-hidden="true" tabindex="-1"></a>    _, d <span class="op">=</span> lw(state)</span>
+<span id="cb2-253"><a href="#cb2-253" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> d[<span class="st">"longwave_optical_depth_per_band"</span>].values[:, <span class="dv">0</span>, <span class="dv">0</span>, :].<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb2-254"><a href="#cb2-254" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-255"><a href="#cb2-255" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-256"><a href="#cb2-256" aria-hidden="true" tabindex="-1"></a>ppm <span class="op">=</span> np.array([<span class="fl">30.0</span>, <span class="fl">100.0</span>, <span class="fl">300.0</span>, <span class="fl">1000.0</span>, <span class="fl">3000.0</span>, <span class="fl">10000.0</span>])</span>
+<span id="cb2-257"><a href="#cb2-257" aria-hidden="true" tabindex="-1"></a>tau_core <span class="op">=</span> np.array([column_tau(c, dry)[core].<span class="bu">sum</span>() <span class="cf">for</span> c <span class="kw">in</span> ppm])</span>
+<span id="cb2-258"><a href="#cb2-258" aria-hidden="true" tabindex="-1"></a>exponent, log_c <span class="op">=</span> np.polyfit(np.log(ppm), np.log(tau_core), <span class="dv">1</span>)</span>
+<span id="cb2-259"><a href="#cb2-259" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-260"><a href="#cb2-260" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> c, t <span class="kw">in</span> <span class="bu">zip</span>(ppm, tau_core):</span>
+<span id="cb2-261"><a href="#cb2-261" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"  </span><span class="sc">{</span>c<span class="sc">:8.0f}</span><span class="ss"> ppm   tau(core) = </span><span class="sc">{</span>t<span class="sc">:10.1f}</span><span class="ss">"</span>)</span>
+<span id="cb2-262"><a href="#cb2-262" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="ch">\n</span><span class="ss">fit: tau = </span><span class="sc">{</span>np<span class="sc">.</span>exp(log_c)<span class="sc">:.2f}</span><span class="ss"> * ppm^</span><span class="sc">{</span>exponent<span class="sc">:.3f}</span><span class="ss">"</span>)</span>
+<span id="cb2-263"><a href="#cb2-263" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-264"><a href="#cb2-264" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-265"><a href="#cb2-265" aria-hidden="true" tabindex="-1"></a><span class="in">`τ ∝ ppm^0.999`</span>. Ten times the CO₂, ten times the optical depth, all the way from</span>
+<span id="cb2-266"><a href="#cb2-266" aria-hidden="true" tabindex="-1"></a>30 ppm to 10 000. And yet the forcing over that same span is a near-constant few</span>
+<span id="cb2-267"><a href="#cb2-267" aria-hidden="true" tabindex="-1"></a>watts per doubling. **A quantity that grows a thousandfold is driving one that</span>
+<span id="cb2-268"><a href="#cb2-268" aria-hidden="true" tabindex="-1"></a>grows by a fixed step each time you double.** Those two sentences have to be</span>
+<span id="cb2-269"><a href="#cb2-269" aria-hidden="true" tabindex="-1"></a>reconciled, and reconciling them is the physical content of this page.</span>
+<span id="cb2-270"><a href="#cb2-270" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-271"><a href="#cb2-271" aria-hidden="true" tabindex="-1"></a>The resolution is page 3's. The OLR does not care how opaque the column is. It</span>
+<span id="cb2-272"><a href="#cb2-272" aria-hidden="true" tabindex="-1"></a>cares about the *temperature at which* the column becomes opaque — where τ<span class="sc">\*</span> = 1</span>
+<span id="cb2-273"><a href="#cb2-273" aria-hidden="true" tabindex="-1"></a>sits, and what the thermometer reads there. Optical depth is the wrong variable</span>
+<span id="cb2-274"><a href="#cb2-274" aria-hidden="true" tabindex="-1"></a>to be watching. Height is.</span>
+<span id="cb2-275"><a href="#cb2-275" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-276"><a href="#cb2-276" aria-hidden="true" tabindex="-1"></a>Page 3 also warned that the band-mean τ<span class="sc">\*</span> = 1 level is biased, so rather than</span>
+<span id="cb2-277"><a href="#cb2-277" aria-hidden="true" tabindex="-1"></a>argue from where the emission level is, watch the one quantity that has no such</span>
+<span id="cb2-278"><a href="#cb2-278" aria-hidden="true" tabindex="-1"></a>bias: brightness temperature, inverted straight from each band's escaping flux.</span>
+<span id="cb2-279"><a href="#cb2-279" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-282"><a href="#cb2-282" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-283"><a href="#cb2-283" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> band_tb(co2_ppm):</span>
+<span id="cb2-284"><a href="#cb2-284" aria-hidden="true" tabindex="-1"></a>    apply_sounding(state, T, q, T_surf<span class="op">=</span>T_SURF)</span>
+<span id="cb2-285"><a href="#cb2-285" aria-hidden="true" tabindex="-1"></a>    state[<span class="st">"mole_fraction_of_carbon_dioxide_in_air"</span>].values[:] <span class="op">=</span> co2_ppm <span class="op">*</span> <span class="fl">1e-6</span></span>
+<span id="cb2-286"><a href="#cb2-286" aria-hidden="true" tabindex="-1"></a>    _, flux_density <span class="op">=</span> spectral_olr(lw(state)[<span class="dv">1</span>], limits)</span>
+<span id="cb2-287"><a href="#cb2-287" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> brightness_temperature(flux_density, nu)</span>
+<span id="cb2-288"><a href="#cb2-288" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-289"><a href="#cb2-289" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-290"><a href="#cb2-290" aria-hidden="true" tabindex="-1"></a>tb <span class="op">=</span> {c: band_tb(c) <span class="cf">for</span> c <span class="kw">in</span> ladder}</span>
+<span id="cb2-291"><a href="#cb2-291" aria-hidden="true" tabindex="-1"></a>watch <span class="op">=</span> {<span class="st">"500–630 (wing)"</span>: <span class="bu">int</span>(np.flatnonzero((nu <span class="op">&gt;</span> <span class="dv">500</span>) <span class="op">&amp;</span> (nu <span class="op">&lt;</span> <span class="dv">630</span>))[<span class="dv">0</span>]),</span>
+<span id="cb2-292"><a href="#cb2-292" aria-hidden="true" tabindex="-1"></a>         <span class="st">"630–700 (core)"</span>: <span class="bu">int</span>(np.flatnonzero(core)[<span class="dv">0</span>]),</span>
+<span id="cb2-293"><a href="#cb2-293" aria-hidden="true" tabindex="-1"></a>         <span class="st">"700–800 (wing)"</span>: <span class="bu">int</span>(np.flatnonzero((nu <span class="op">&gt;</span> <span class="dv">700</span>) <span class="op">&amp;</span> (nu <span class="op">&lt;</span> <span class="dv">800</span>))[<span class="dv">0</span>])}</span>
+<span id="cb2-294"><a href="#cb2-294" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-295"><a href="#cb2-295" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"brightness temperature (K)"</span>)</span>
+<span id="cb2-296"><a href="#cb2-296" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"band              "</span> <span class="op">+</span> <span class="st">""</span>.join(<span class="ss">f"</span><span class="sc">{</span>c<span class="sc">:&gt;8d}</span><span class="ss">"</span> <span class="cf">for</span> c <span class="kw">in</span> ladder))</span>
+<span id="cb2-297"><a href="#cb2-297" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> label, b <span class="kw">in</span> watch.items():</span>
+<span id="cb2-298"><a href="#cb2-298" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>label<span class="sc">:18s}</span><span class="ss">"</span> <span class="op">+</span> <span class="st">""</span>.join(<span class="ss">f"</span><span class="sc">{</span>tb[c][b]<span class="sc">:8.2f}</span><span class="ss">"</span> <span class="cf">for</span> c <span class="kw">in</span> ladder))</span>
+<span id="cb2-299"><a href="#cb2-299" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-300"><a href="#cb2-300" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"</span><span class="ch">\n</span><span class="st">change per doubling (K)"</span>)</span>
+<span id="cb2-301"><a href="#cb2-301" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> label, b <span class="kw">in</span> watch.items():</span>
+<span id="cb2-302"><a href="#cb2-302" aria-hidden="true" tabindex="-1"></a>    steps <span class="op">=</span> [tb[y][b] <span class="op">-</span> tb[x][b] <span class="cf">for</span> x, y <span class="kw">in</span> <span class="bu">zip</span>(ladder, ladder[<span class="dv">1</span>:])]</span>
+<span id="cb2-303"><a href="#cb2-303" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>label<span class="sc">:18s}</span><span class="ss">"</span> <span class="op">+</span> <span class="st">""</span>.join(<span class="ss">f"</span><span class="sc">{</span>s<span class="sc">:8.2f}</span><span class="ss">"</span> <span class="cf">for</span> s <span class="kw">in</span> steps))</span>
+<span id="cb2-304"><a href="#cb2-304" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-305"><a href="#cb2-305" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-306"><a href="#cb2-306" aria-hidden="true" tabindex="-1"></a>There it is, in two rows.</span>
+<span id="cb2-307"><a href="#cb2-307" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-308"><a href="#cb2-308" aria-hidden="true" tabindex="-1"></a>**The wing at 700–800 cm⁻¹ cools by 4.8 K per doubling, and by 4.8 K again, and</span>
+<span id="cb2-309"><a href="#cb2-309" aria-hidden="true" tabindex="-1"></a>again** — 4.31, 4.72, 4.85, 4.83, 4.88 across five doublings from 140 ppm to</span>
+<span id="cb2-310"><a href="#cb2-310" aria-hidden="true" tabindex="-1"></a><span class="ss">4480. </span>A fixed temperature step for every *factor of two* in concentration. At a</span>
+<span id="cb2-311"><a href="#cb2-311" aria-hidden="true" tabindex="-1"></a>lapse rate of 6.5 K km⁻¹ that is the emission level climbing about 750 m every</span>
+<span id="cb2-312"><a href="#cb2-312" aria-hidden="true" tabindex="-1"></a>time you double, which is precisely what "τ ∝ concentration" implies: multiply</span>
+<span id="cb2-313"><a href="#cb2-313" aria-hidden="true" tabindex="-1"></a>the absorber by two and the level where τ<span class="sc">\*</span> = 1 rises by one absorber scale</span>
+<span id="cb2-314"><a href="#cb2-314" aria-hidden="true" tabindex="-1"></a>height, no matter where it started. Constant step per doubling *is* the</span>
+<span id="cb2-315"><a href="#cb2-315" aria-hidden="true" tabindex="-1"></a>logarithm. The forcing is logarithmic because height is logarithmic in pressure,</span>
+<span id="cb2-316"><a href="#cb2-316" aria-hidden="true" tabindex="-1"></a>and for no other reason.</span>
+<span id="cb2-317"><a href="#cb2-317" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-318"><a href="#cb2-318" aria-hidden="true" tabindex="-1"></a>**The core at 630–700 cm⁻¹ does the opposite** — 2.65, 1.56, 0.82, 0.37, 0.13 K.</span>
+<span id="cb2-319"><a href="#cb2-319" aria-hidden="true" tabindex="-1"></a>Each doubling buys less than half of the last, and the band is converging on</span>
+<span id="cb2-320"><a href="#cb2-320" aria-hidden="true" tabindex="-1"></a>197.8 K. This is saturation, seen properly. The core's emission level is *not*</span>
+<span id="cb2-321"><a href="#cb2-321" aria-hidden="true" tabindex="-1"></a>stuck: it climbs by the same fixed step as everyone else, faithfully, every time.</span>
+<span id="cb2-322"><a href="#cb2-322" aria-hidden="true" tabindex="-1"></a>It is that it climbed out of the troposphere long ago — already at 280 ppm the</span>
+<span id="cb2-323"><a href="#cb2-323" aria-hidden="true" tabindex="-1"></a>band reads 200.7 K, and this sounding's stratosphere is isothermal at 200 K</span>
+<span id="cb2-324"><a href="#cb2-324" aria-hidden="true" tabindex="-1"></a>everywhere above 146 hPa. A level rising through air that is all the same</span>
+<span id="cb2-325"><a href="#cb2-325" aria-hidden="true" tabindex="-1"></a>temperature changes the emitted flux by nothing. The core has not run out of</span>
+<span id="cb2-326"><a href="#cb2-326" aria-hidden="true" tabindex="-1"></a>absorber; it has run out of *lapse rate*.</span>
+<span id="cb2-327"><a href="#cb2-327" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-328"><a href="#cb2-328" aria-hidden="true" tabindex="-1"></a>That is the mechanism the loose version misses, and it matters, because it tells</span>
+<span id="cb2-329"><a href="#cb2-329" aria-hidden="true" tabindex="-1"></a>you what would change the answer. Give this column a stratosphere that *warms*</span>
+<span id="cb2-330"><a href="#cb2-330" aria-hidden="true" tabindex="-1"></a>with height — which Earth's real ozone-heated one does — and the core's</span>
+<span id="cb2-331"><a href="#cb2-331" aria-hidden="true" tabindex="-1"></a>contribution does not merely shrink, it changes sign. <span class="in">`lapse_rate_sounding`</span> takes</span>
+<span id="cb2-332"><a href="#cb2-332" aria-hidden="true" tabindex="-1"></a>a <span class="in">`gamma_strat`</span> for exactly this; rebuild the sounding with</span>
+<span id="cb2-333"><a href="#cb2-333" aria-hidden="true" tabindex="-1"></a><span class="in">`gamma_strat=2.5e-3`</span> (2.5 K km⁻¹, warming upward) and re-run the decomposition:</span>
+<span id="cb2-334"><a href="#cb2-334" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-337"><a href="#cb2-337" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-338"><a href="#cb2-338" aria-hidden="true" tabindex="-1"></a>T_warm, q_warm <span class="op">=</span> lapse_rate_sounding(p, ps, T_surf<span class="op">=</span>T_SURF, rh<span class="op">=</span>RH,</span>
+<span id="cb2-339"><a href="#cb2-339" aria-hidden="true" tabindex="-1"></a>                                     gamma_strat<span class="op">=</span><span class="fl">2.5e-3</span>)</span>
+<span id="cb2-340"><a href="#cb2-340" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-341"><a href="#cb2-341" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-342"><a href="#cb2-342" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> per_band_olr_warm(co2_ppm):</span>
+<span id="cb2-343"><a href="#cb2-343" aria-hidden="true" tabindex="-1"></a>    apply_sounding(state, T_warm, q_warm, T_surf<span class="op">=</span>T_SURF)</span>
+<span id="cb2-344"><a href="#cb2-344" aria-hidden="true" tabindex="-1"></a>    state[<span class="st">"mole_fraction_of_carbon_dioxide_in_air"</span>].values[:] <span class="op">=</span> co2_ppm <span class="op">*</span> <span class="fl">1e-6</span></span>
+<span id="cb2-345"><a href="#cb2-345" aria-hidden="true" tabindex="-1"></a>    olr_band, _ <span class="op">=</span> spectral_olr(lw(state)[<span class="dv">1</span>], limits)</span>
+<span id="cb2-346"><a href="#cb2-346" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> olr_band</span>
+<span id="cb2-347"><a href="#cb2-347" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-348"><a href="#cb2-348" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-349"><a href="#cb2-349" aria-hidden="true" tabindex="-1"></a>delta_warm <span class="op">=</span> per_band_olr_warm(<span class="dv">280</span>) <span class="op">-</span> per_band_olr_warm(<span class="dv">1120</span>)</span>
+<span id="cb2-350"><a href="#cb2-350" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"isothermal stratosphere : core </span><span class="sc">{</span>delta[core]<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:+.3f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-351"><a href="#cb2-351" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"warming at 2.5 K/km     : core </span><span class="sc">{</span>delta_warm[core]<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:+.3f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-352"><a href="#cb2-352" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"                          total </span><span class="sc">{</span>delta_warm<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:+.3f}</span><span class="ss">, "</span></span>
+<span id="cb2-353"><a href="#cb2-353" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f"wings </span><span class="sc">{</span>delta_warm[wings]<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:+.3f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-354"><a href="#cb2-354" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-355"><a href="#cb2-355" aria-hidden="true" tabindex="-1"></a><span class="co"># Put the state back the way the rest of the page expects to find it.</span></span>
+<span id="cb2-356"><a href="#cb2-356" aria-hidden="true" tabindex="-1"></a>apply_sounding(state, T, q, T_surf<span class="op">=</span>T_SURF)</span>
+<span id="cb2-357"><a href="#cb2-357" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-358"><a href="#cb2-358" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-359"><a href="#cb2-359" aria-hidden="true" tabindex="-1"></a>The 630–700 band goes from **+0.37 to −1.11 W m⁻²**: more CO₂ now *increases* the</span>
+<span id="cb2-360"><a href="#cb2-360" aria-hidden="true" tabindex="-1"></a>outgoing flux there. Nothing about the optical depth changed. The absorber is</span>
+<span id="cb2-361"><a href="#cb2-361" aria-hidden="true" tabindex="-1"></a>identical; only the temperature it sits in is different.</span>
+<span id="cb2-362"><a href="#cb2-362" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-363"><a href="#cb2-363" aria-hidden="true" tabindex="-1"></a>Notice that the wings fall too, from +5.94 to +3.10, and the total from +7.44 to</span>
+<span id="cb2-364"><a href="#cb2-364" aria-hidden="true" tabindex="-1"></a>+2.94. A warming stratosphere is not a small correction to this picture — it is</span>
+<span id="cb2-365"><a href="#cb2-365" aria-hidden="true" tabindex="-1"></a>most of it. That is one reason the real 15 µm forcing calculation is a</span>
+<span id="cb2-366"><a href="#cb2-366" aria-hidden="true" tabindex="-1"></a>stratospheric-adjustment problem and not a troposphere one.</span>
+<span id="cb2-367"><a href="#cb2-367" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-368"><a href="#cb2-368" aria-hidden="true" tabindex="-1"></a>It also explains the curvature you measured two sections ago. As CO₂ rises, the</span>
+<span id="cb2-369"><a href="#cb2-369" aria-hidden="true" tabindex="-1"></a>wings' emission levels climb toward the tropopause too, and one by one they run</span>
+<span id="cb2-370"><a href="#cb2-370" aria-hidden="true" tabindex="-1"></a>out of lapse rate the way the core already has. Meanwhile the absorption spreads</span>
+<span id="cb2-371"><a href="#cb2-371" aria-hidden="true" tabindex="-1"></a>outward into bands that were transparent before. At fourteen bands you see this</span>
+<span id="cb2-372"><a href="#cb2-372" aria-hidden="true" tabindex="-1"></a>only coarsely — a real spectrum has the band edges marching outward through the</span>
+<span id="cb2-373"><a href="#cb2-373" aria-hidden="true" tabindex="-1"></a>line wings, which is where the textbook "logarithmic because the band widens as</span>
+<span id="cb2-374"><a href="#cb2-374" aria-hidden="true" tabindex="-1"></a>the square root of concentration" argument lives. The drift from 3.33 to</span>
+<span id="cb2-375"><a href="#cb2-375" aria-hidden="true" tabindex="-1"></a>4.59 W m⁻² per doubling is that competition, resolved as well as fourteen bands</span>
+<span id="cb2-376"><a href="#cb2-376" aria-hidden="true" tabindex="-1"></a>can resolve it.</span>
+<span id="cb2-377"><a href="#cb2-377" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-378"><a href="#cb2-378" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
+<span id="cb2-379"><a href="#cb2-379" aria-hidden="true" tabindex="-1"></a><span class="fu">## climt craft: sweeping a parameter</span></span>
+<span id="cb2-380"><a href="#cb2-380" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-381"><a href="#cb2-381" aria-hidden="true" tabindex="-1"></a>Every cell on this page is the same three lines in a loop, and each line is</span>
+<span id="cb2-382"><a href="#cb2-382" aria-hidden="true" tabindex="-1"></a>there to prevent a specific bug.</span>
+<span id="cb2-383"><a href="#cb2-383" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-384"><a href="#cb2-384" aria-hidden="true" tabindex="-1"></a><span class="in">```python</span></span>
+<span id="cb2-385"><a href="#cb2-385" aria-hidden="true" tabindex="-1"></a>apply_sounding(state, T, q, T_surf<span class="op">=</span>T_SURF)                     <span class="co"># 1. reset</span></span>
+<span id="cb2-386"><a href="#cb2-386" aria-hidden="true" tabindex="-1"></a>state[<span class="st">"mole_fraction_of_carbon_dioxide_in_air"</span>].values[:] <span class="op">=</span> c  <span class="co"># 2. set the knob</span></span>
+<span id="cb2-387"><a href="#cb2-387" aria-hidden="true" tabindex="-1"></a>_, diagnostics <span class="op">=</span> lw(state)                                     <span class="co"># 3. call</span></span>
+<span id="cb2-388"><a href="#cb2-388" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-389"><a href="#cb2-389" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-390"><a href="#cb2-390" aria-hidden="true" tabindex="-1"></a>**One state, mutated in place.** <span class="in">`get_default_state`</span> was called once, outside the</span>
+<span id="cb2-391"><a href="#cb2-391" aria-hidden="true" tabindex="-1"></a>loop. States are ordinary dictionaries of array containers and <span class="in">`.values[:] = ...`</span></span>
+<span id="cb2-392"><a href="#cb2-392" aria-hidden="true" tabindex="-1"></a>writes through to the array the component will read. Building a fresh state per</span>
+<span id="cb2-393"><a href="#cb2-393" aria-hidden="true" tabindex="-1"></a>iteration would work and would cost more than the radiative transfer does — at 40</span>
+<span id="cb2-394"><a href="#cb2-394" aria-hidden="true" tabindex="-1"></a>levels, state construction is comparable to the call itself.</span>
+<span id="cb2-395"><a href="#cb2-395" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-396"><a href="#cb2-396" aria-hidden="true" tabindex="-1"></a>**Reset what you are not sweeping.** <span class="in">`apply_sounding`</span> re-writes the temperature</span>
+<span id="cb2-397"><a href="#cb2-397" aria-hidden="true" tabindex="-1"></a>and humidity every iteration even though neither is being swept. That looks</span>
+<span id="cb2-398"><a href="#cb2-398" aria-hidden="true" tabindex="-1"></a>redundant and is not. <span class="in">`lw(state)`</span> returns diagnostics, and it is natural to</span>
+<span id="cb2-399"><a href="#cb2-399" aria-hidden="true" tabindex="-1"></a><span class="in">`state.update(diagnostics)`</span> — at which point the state carries the previous</span>
+<span id="cb2-400"><a href="#cb2-400" aria-hidden="true" tabindex="-1"></a>iteration's fluxes and heating rates. Worse, in a longer script something else</span>
+<span id="cb2-401"><a href="#cb2-401" aria-hidden="true" tabindex="-1"></a>may have adjusted the temperature. A sweep should differ from its neighbour in</span>
+<span id="cb2-402"><a href="#cb2-402" aria-hidden="true" tabindex="-1"></a>exactly one quantity, and the cheapest way to guarantee that is to re-prescribe</span>
+<span id="cb2-403"><a href="#cb2-403" aria-hidden="true" tabindex="-1"></a>everything else. Sweeps that drift are near-impossible to spot in the output,</span>
+<span id="cb2-404"><a href="#cb2-404" aria-hidden="true" tabindex="-1"></a>because the curve still looks smooth.</span>
+<span id="cb2-405"><a href="#cb2-405" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-406"><a href="#cb2-406" aria-hidden="true" tabindex="-1"></a>**Collect inside the loop.** <span class="in">`diagnostics`</span> is a fresh dictionary each call, but</span>
+<span id="cb2-407"><a href="#cb2-407" aria-hidden="true" tabindex="-1"></a>the arrays inside it are the component's own working buffers: the next call</span>
+<span id="cb2-408"><a href="#cb2-408" aria-hidden="true" tabindex="-1"></a>overwrites them. This is why <span class="in">`per_band_olr`</span> returns the result of</span>
+<span id="cb2-409"><a href="#cb2-409" aria-hidden="true" tabindex="-1"></a><span class="in">`spectral_olr(...)`</span> — a newly allocated array — rather than stashing the</span>
+<span id="cb2-410"><a href="#cb2-410" aria-hidden="true" tabindex="-1"></a><span class="in">`diagnostics`</span> dict for later. Keeping a list of <span class="in">`diagnostics`</span> dicts across a</span>
+<span id="cb2-411"><a href="#cb2-411" aria-hidden="true" tabindex="-1"></a>sweep and reading them afterwards gives you the *last* iteration's numbers,</span>
+<span id="cb2-412"><a href="#cb2-412" aria-hidden="true" tabindex="-1"></a>twelve times over, with no error anywhere. If you need the whole array, copy it:</span>
+<span id="cb2-413"><a href="#cb2-413" aria-hidden="true" tabindex="-1"></a><span class="in">`diag["upwelling_longwave_flux_in_air"].values.copy()`</span>.</span>
+<span id="cb2-414"><a href="#cb2-414" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-415"><a href="#cb2-415" aria-hidden="true" tabindex="-1"></a>**Radiative forcing is a definition about what you hold fixed.** Physically, this</span>
+<span id="cb2-416"><a href="#cb2-416" aria-hidden="true" tabindex="-1"></a>page's <span class="in">`olr_at(560) − olr_at(280)`</span> is the forcing precisely *because* the</span>
+<span id="cb2-417"><a href="#cb2-417" aria-hidden="true" tabindex="-1"></a>temperature profile is identical in both calls. Forcing is the instantaneous</span>
+<span id="cb2-418"><a href="#cb2-418" aria-hidden="true" tabindex="-1"></a>budget imbalance before anything adjusts. If you let the profile respond you are</span>
+<span id="cb2-419"><a href="#cb2-419" aria-hidden="true" tabindex="-1"></a>no longer measuring forcing — you are measuring a response, and dividing it by</span>
+<span id="cb2-420"><a href="#cb2-420" aria-hidden="true" tabindex="-1"></a><span class="in">`λ`</span> gets you nothing. The reset in step 1 is not just hygiene here; it is the</span>
+<span id="cb2-421"><a href="#cb2-421" aria-hidden="true" tabindex="-1"></a>definition of the quantity.</span>
+<span id="cb2-422"><a href="#cb2-422" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-423"><a href="#cb2-423" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-424"><a href="#cb2-424" aria-hidden="true" tabindex="-1"></a><span class="fu">## Exercises</span></span>
+<span id="cb2-425"><a href="#cb2-425" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-426"><a href="#cb2-426" aria-hidden="true" tabindex="-1"></a><span class="fu">### Physics</span></span>
+<span id="cb2-427"><a href="#cb2-427" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-428"><a href="#cb2-428" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>**Finish chapter 4's calculation.** You have <span class="in">`F = 3.58 W m⁻²`</span>. With the</span>
+<span id="cb2-429"><a href="#cb2-429" aria-hidden="true" tabindex="-1"></a>   Planck feedback <span class="in">`λ = −3.3 W m⁻² K⁻¹`</span>, the no-feedback sensitivity is</span>
+<span id="cb2-430"><a href="#cb2-430" aria-hidden="true" tabindex="-1"></a>   <span class="in">`ΔT = F/|λ|`</span>. Compute it and compare with the ~1.2 K in the notes. Then ask</span>
+<span id="cb2-431"><a href="#cb2-431" aria-hidden="true" tabindex="-1"></a>   what the observed ~3 K per doubling implies about everything *not* in this</span>
+<span id="cb2-432"><a href="#cb2-432" aria-hidden="true" tabindex="-1"></a>   calculation, and note that this page held the water vapour fixed — which</span>
+<span id="cb2-433"><a href="#cb2-433" aria-hidden="true" tabindex="-1"></a>   <span class="co">[</span><span class="ot">page 6</span><span class="co">](06-water-vapour-limit.qmd)</span> does not.</span>
+<span id="cb2-434"><a href="#cb2-434" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-435"><a href="#cb2-435" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>**Repeat the sweep with a dry atmosphere.** Pass <span class="in">`humidity=dry`</span> to <span class="in">`olr_at`</span></span>
+<span id="cb2-436"><a href="#cb2-436" aria-hidden="true" tabindex="-1"></a>   and redo the two doublings. The forcing goes *up*, to about 4.95 and</span>
+<span id="cb2-437"><a href="#cb2-437" aria-hidden="true" tabindex="-1"></a>   5.21 W m⁻². Why should removing an entirely different gas make CO₂ more</span>
+<span id="cb2-438"><a href="#cb2-438" aria-hidden="true" tabindex="-1"></a>   effective? (Look at which bands paid, and at what else absorbs at 500–630 and</span>
+<span id="cb2-439"><a href="#cb2-439" aria-hidden="true" tabindex="-1"></a>   700–800 cm⁻¹.) This is band overlap, and it is the reason forcings are not</span>
+<span id="cb2-440"><a href="#cb2-440" aria-hidden="true" tabindex="-1"></a>   additive.</span>
+<span id="cb2-441"><a href="#cb2-441" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-442"><a href="#cb2-442" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>**Where does the core's 5% come from at all?** If the core's emission level is</span>
+<span id="cb2-443"><a href="#cb2-443" aria-hidden="true" tabindex="-1"></a>   in an isothermal stratosphere, its ΔOLR ought to be exactly zero, and it is</span>
+<span id="cb2-444"><a href="#cb2-444" aria-hidden="true" tabindex="-1"></a>   +0.37 W m⁻² instead. The answer is that "the band's emission level" is a</span>
+<span id="cb2-445"><a href="#cb2-445" aria-hidden="true" tabindex="-1"></a>   fiction: 630–700 cm⁻¹ is eight <span class="in">`g`</span>-points whose absorption strengths span</span>
+<span id="cb2-446"><a href="#cb2-446" aria-hidden="true" tabindex="-1"></a>   orders of magnitude, and the weakest of them are still emitting from the</span>
+<span id="cb2-447"><a href="#cb2-447" aria-hidden="true" tabindex="-1"></a>   troposphere. Test it — rebuild the sounding with <span class="in">`T_strat=220.0`</span> and re-run</span>
+<span id="cb2-448"><a href="#cb2-448" aria-hidden="true" tabindex="-1"></a>   the decomposition. The core's contribution falls to 0.11 W m⁻² while the</span>
+<span id="cb2-449"><a href="#cb2-449" aria-hidden="true" tabindex="-1"></a>   wings only drop by a fifth. Why does raising the stratosphere's temperature</span>
+<span id="cb2-450"><a href="#cb2-450" aria-hidden="true" tabindex="-1"></a>   shrink the core's forcing without abolishing it?</span>
+<span id="cb2-451"><a href="#cb2-451" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-452"><a href="#cb2-452" aria-hidden="true" tabindex="-1"></a><span class="fu">### Code</span></span>
+<span id="cb2-453"><a href="#cb2-453" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-454"><a href="#cb2-454" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>**Three curves instead of one.** Rewrite the sweep to record, at each</span>
+<span id="cb2-455"><a href="#cb2-455" aria-hidden="true" tabindex="-1"></a>   concentration, the total OLR, the window's contribution (800–1180 cm⁻¹) and</span>
+<span id="cb2-456"><a href="#cb2-456" aria-hidden="true" tabindex="-1"></a>   the core's (630–700), and plot all three against log CO₂. Across the full</span>
+<span id="cb2-457"><a href="#cb2-457" aria-hidden="true" tabindex="-1"></a>   10 → 10 000 ppm span the total falls by 37 W m⁻², the window by 7 and the</span>
+<span id="cb2-458"><a href="#cb2-458" aria-hidden="true" tabindex="-1"></a>   core by 5.6 — so the two regions everyone names account for a third of the</span>
+<span id="cb2-459"><a href="#cb2-459" aria-hidden="true" tabindex="-1"></a>   change between them. Then look at *where* along the axis each one moves. On</span>
+<span id="cb2-460"><a href="#cb2-460" aria-hidden="true" tabindex="-1"></a>   the twelve-point <span class="in">`co2`</span> grid this page already defines, the core does almost</span>
+<span id="cb2-461"><a href="#cb2-461" aria-hidden="true" tabindex="-1"></a>   all of its falling over the first five points — 11.74 → 7.14 W m⁻², from 10 to</span>
+<span id="cb2-462"><a href="#cb2-462" aria-hidden="true" tabindex="-1"></a>   123 ppm — and almost none over the last four: 6.21, 6.17, 6.16, 6.16, from</span>
+<span id="cb2-463"><a href="#cb2-463" aria-hidden="true" tabindex="-1"></a>   1520 to 10 000 ppm. That curve is what saturation looks like drawn out, and</span>
+<span id="cb2-464"><a href="#cb2-464" aria-hidden="true" tabindex="-1"></a>   the total's is not parallel to it anywhere.</span>
+<span id="cb2-465"><a href="#cb2-465" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-466"><a href="#cb2-466" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>**Find the saturation concentration per band.** For each band, sweep CO₂ and</span>
+<span id="cb2-467"><a href="#cb2-467" aria-hidden="true" tabindex="-1"></a>   find where its brightness temperature stops changing by more than 0.1 K per</span>
+<span id="cb2-468"><a href="#cb2-468" aria-hidden="true" tabindex="-1"></a>   doubling. Plot that concentration against band centre. The core saturates</span>
+<span id="cb2-469"><a href="#cb2-469" aria-hidden="true" tabindex="-1"></a>   around present-day levels; ask what the plot would look like on a planet with</span>
+<span id="cb2-470"><a href="#cb2-470" aria-hidden="true" tabindex="-1"></a>   ten times Earth's CO₂ and what that means for Venus.</span>
+<span id="cb2-471"><a href="#cb2-471" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-472"><a href="#cb2-472" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>**Make the sweep honest about its cost.** Time the twelve-point sweep with</span>
+<span id="cb2-473"><a href="#cb2-473" aria-hidden="true" tabindex="-1"></a>   <span class="in">`time.perf_counter()`</span> and print milliseconds per call. Then build a state</span>
+<span id="cb2-474"><a href="#cb2-474" aria-hidden="true" tabindex="-1"></a>   *inside* the loop instead of reusing one, and time it again. Decide from the</span>
+<span id="cb2-475"><a href="#cb2-475" aria-hidden="true" tabindex="-1"></a>   two numbers whether the craft callout's advice was worth following at 40</span>
+<span id="cb2-476"><a href="#cb2-476" aria-hidden="true" tabindex="-1"></a>   levels, and whether your answer changes at 200.</span>
+<span id="cb2-477"><a href="#cb2-477" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-478"><a href="#cb2-478" aria-hidden="true" tabindex="-1"></a><span class="fu">## Going deeper</span></span>
+<span id="cb2-479"><a href="#cb2-479" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-480"><a href="#cb2-480" aria-hidden="true" tabindex="-1"></a>The absorption data behind every number on this page came from a correlated-<span class="in">`k`</span></span>
+<span id="cb2-481"><a href="#cb2-481" aria-hidden="true" tabindex="-1"></a>table — eight <span class="in">`g`</span>-points per band, standing in for millions of spectral lines.</span>
+<span id="cb2-482"><a href="#cb2-482" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">The correlated-k method</span><span class="co">](../radiative-transfer/04-correlated-k.qmd)</span> explains how</span>
+<span id="cb2-483"><a href="#cb2-483" aria-hidden="true" tabindex="-1"></a>the table is built and what it assumes, including the assumption that fails</span>
+<span id="cb2-484"><a href="#cb2-484" aria-hidden="true" tabindex="-1"></a>exactly where this page has been working: that the same <span class="in">`g`</span>-point is the same</span>
+<span id="cb2-485"><a href="#cb2-485" aria-hidden="true" tabindex="-1"></a>absorption strength at every height in the column.</span>
+</code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+</div></div></div></div></div>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

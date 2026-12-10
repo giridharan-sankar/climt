@@ -1,0 +1,1721 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Water vapour, and the limit – climt</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-40cd9bb16e81c53a65da4d2a95e5b683.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-292375ed67d780c217b0233d165e2a8c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../climt_logo.jpg" alt="climt logo" class="navbar-logo light-content">
+    <img src="../climt_logo.jpg" alt="climt logo" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">climt</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../get-started/installation.html"> 
+<span class="menu-text">Get Started</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../user-guide/introduction.html"> 
+<span class="menu-text">User Guide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../radiative-transfer/index.html"> 
+<span class="menu-text">Radiative Transfer</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../modelling-tour/index.html" aria-current="page"> 
+<span class="menu-text">Modelling Tour</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../experiments/index.html"> 
+<span class="menu-text">Experiments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../api/index.html"> 
+<span class="menu-text">API</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/CliMT/climt"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../modelling-tour/06-water-vapour-limit.html">Water vapour, and the limit</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A Modelling Tour of the Climate System</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/01-emissivity-spectrum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">ε is not a number</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/02-window-measured.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The window, measured</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/03-radiating-level.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Where photons come from</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/04-gray-equilibrium-tested.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Gray equilibrium, tested</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/05-co2-knob.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The CO₂ knob</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/06-water-vapour-limit.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Water vapour, and the limit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/07-stepping-a-column.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Stepping a column</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/08-turbulent-heat-exchange.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Turbulent heat exchange</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/09-moisture-and-buoyancy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Moisture changes the buoyancy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/10-dry-convection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Dry convection</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/11-dry-rce.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Dry RCE</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../modelling-tour/12-moist-rce.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Moist RCE</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#two-curves-one-column" id="toc-two-curves-one-column" class="nav-link active" data-scroll-target="#two-curves-one-column">Two curves, one column</a></li>
+  <li><a href="#reading-the-gap" id="toc-reading-the-gap" class="nav-link" data-scroll-target="#reading-the-gap">Reading the gap</a></li>
+  <li><a href="#why-the-curve-is-so-nearly-straight-and-where-it-stops-being" id="toc-why-the-curve-is-so-nearly-straight-and-where-it-stops-being" class="nav-link" data-scroll-target="#why-the-curve-is-so-nearly-straight-and-where-it-stops-being">Why the curve is so nearly straight — and where it stops being</a></li>
+  <li><a href="#the-window-closing" id="toc-the-window-closing" class="nav-link" data-scroll-target="#the-window-closing">The window, closing</a></li>
+  <li><a href="#both-sides-of-the-budget" id="toc-both-sides-of-the-budget" class="nav-link" data-scroll-target="#both-sides-of-the-budget">Both sides of the budget</a></li>
+  <li><a href="#how-close-is-close" id="toc-how-close-is-close" class="nav-link" data-scroll-target="#how-close-is-close">How close is close</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises">Exercises</a>
+  <ul class="collapse">
+  <li><a href="#physics" id="toc-physics" class="nav-link" data-scroll-target="#physics">Physics</a></li>
+  <li><a href="#code" id="toc-code" class="nav-link" data-scroll-target="#code">Code</a></li>
+  </ul></li>
+  <li><a href="#going-deeper" id="toc-going-deeper" class="nav-link" data-scroll-target="#going-deeper">Going deeper</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<div class="quarto-title-block"><div><h1 class="title">Water vapour, and the limit</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!--
+The site's single quarto-live boot include. Every `format: live-html` page
+includes it once, near the top, with a Quarto include shortcode pointing here
+(see modelling-tour/01-emissivity-spectrum.qmd for the exact line). Do NOT
+repeat the literal include shortcode in this comment: Quarto resolves include
+shortcodes at the text level, before HTML comments are stripped, so a literal
+one here would make this file include itself.
+
+This include is deliberately minimal: imports and nothing else. The time
+loops and figures the RCE pages need live in `modelling-tour/_tour/stepping.py`
+and arrive by the `resources:` mechanism, declared only by the pages that use
+them — so pages 01-06 download nothing they do not call. An earlier design put
+those ~200 lines in a second include, whose cell carried `#| edit: false`,
+which quarto-live renders **read-only, not hidden**: every page including it
+opened with four screens of code it never ran.
+
+The climt wheel itself is installed by micropip at document setup via the
+including page's `pyodide: packages:` front-matter block — resolved from PyPI,
+pinned to a released version.
+
+PREVIEWING UNRELEASED CHANGES. To run a page against your working copy rather
+than the released wheel, build the pure wheel and serve it *with CORS headers*
+(plain `python -m http.server` will NOT work, and GitHub release assets do not
+send CORS either), then point the page's front matter at the local URL:
+
+    python -m pip wheel . --no-deps -w /tmp/climt_wh
+    python scripts/serve_wheel.py /tmp/climt_wh 8912
+-->
+<div>
+<div id="pyodide-1" class="exercise-cell">
+
+</div>
+<script type="pyodide-1-contents">
+eyJhdHRyIjp7ImF1dG9ydW4iOnRydWUsImVkaXQiOmZhbHNlLCJldmFsIjp0cnVlfSwiY29kZSI6IiMgVGhlIGNsaW10IHdoZWVsIGlzIGluc3RhbGxlZCBieSBtaWNyb3BpcCBhdCBkb2N1bWVudCBzZXR1cCAoYmVmb3JlIGFueSBjZWxsXG4jIHJ1bnMpIHZpYSB0aGUgYHB5b2RpZGU6IHBhY2thZ2VzOmAgYmxvY2sgaW4gdGhlIHBhZ2UgZnJvbnQgbWF0dGVyLiBJbnN0YWxsaW5nXG4jIGhlcmUgd2l0aCBgYXdhaXQgbWljcm9waXAuaW5zdGFsbCguLi4pYCBpbnN0ZWFkIHdvdWxkIHJhY2U6IHF1YXJ0by1saXZlIGRvZXNcbiMgbm90IGF3YWl0IG9uZSBhdXRvcnVuIGNlbGwncyBhc3luYyB3b3JrIGJlZm9yZSBzdGFydGluZyB0aGUgbmV4dCwgc28gYVxuIyBkb3duc3RyZWFtIGNlbGwgY2FuIHJ1biBiZWZvcmUgdGhlIHdoZWVsIGZpbmlzaGVzIGluc3RhbGxpbmcuIFNvIHRoaXMgY2VsbCBpc1xuIyBzeW5jaHJvbm91cy5cbmltcG9ydCBudW1weSBhcyBucFxuaW1wb3J0IG1hdHBsb3RsaWIucHlwbG90IGFzIHBsdFxuaW1wb3J0IGNsaW10XG5pbXBvcnQgc3ltcGxcblxuIyBFbmQgb24gYSBwbGFpbiBzdGF0ZW1lbnQgKG5vdCBhIGRlZik6IHF1YXJ0by1saXZlIGNhcHR1cmVzIGVhY2ggY2VsbCdzIGZpbmFsXG4jIHZhbHVlIGZvciBkaXNwbGF5LCBhbmQgbWFyc2hhbGxpbmcgYSBiYXJlIGZ1bmN0aW9uIG9iamVjdCB0aHJvdWdoIEpTIGludGVyb3BcbiMgeWllbGRzIGFuIHVuaGFzaGFibGUgSnNQcm94eSB0aGF0IGFib3J0cyB0aGUgY2VsbC5cbnByaW50KFwiY2xpbXRcIiwgY2xpbXQuX192ZXJzaW9uX18sIFwicmVhZHkg4oCUIGhhc19mb3J0cmFuOlwiLCBjbGltdC5oYXNfZm9ydHJhbl9leHRlbnNpb25zKCkpIn0=
+</script>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Where this fits
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Chapter 4 lists the feedbacks that turn a forcing into a temperature change, and puts water vapour at the top: warm the air and it holds more of the strongest greenhouse gas there is, which warms it further. The notes name the mechanism and give it a sign. They cannot give it a number, because the number is an integral over a spectrum.</p>
+<p>Page 5 measured the forcing. This page measures the feedback, by the only method available to you: compute the OLR twice, once letting the moisture respond and once forbidding it, and look at the gap.</p>
+<p>Then it keeps going. Follow the same feedback past the temperatures Earth actually reaches and it stops behaving like a feedback at all — the OLR simply refuses to rise. That ceiling is the <strong>Simpson–Nakajima limit</strong>, and it is the reason Venus has no oceans.</p>
+</div>
+</div>
+<section id="two-curves-one-column" class="level2">
+<h2 class="anchored" data-anchor-id="two-curves-one-column">Two curves, one column</h2>
+<p>The column is the one pages 1 to 3 and 5 used: a 6.5 K km⁻¹ troposphere under an isothermal 200 K stratosphere. The surface temperature is the knob, and it is turned twice.</p>
+<p>On the <strong>fixed relative humidity</strong> run, <code>lapse_rate_sounding</code> recomputes the humidity at each surface temperature, so a warmer column is a moister one — that is Clausius–Clapeyron doing its work. On the <strong>fixed specific humidity</strong> run the moisture is pinned to the 288 K profile and never allowed to respond. Nothing else differs between the two.</p>
+<div>
+<div id="pyodide-2" class="exercise-cell">
+
+</div>
+<script type="pyodide-2-contents">
+eyJhdHRyIjp7ImF1dG9ydW4iOnRydWUsImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiaW1wb3J0IHN5c1xuc3lzLnBhdGguaW5zZXJ0KDAsIFwiX3RvdXJcIikgICAjIGhlbHBlciBtb2R1bGVzLCBzZXJ2ZWQgYWxvbmdzaWRlIHRoaXMgcGFnZVxuXG5pbXBvcnQgbnVtcHkgYXMgbnBcbmltcG9ydCBtYXRwbG90bGliLnB5cGxvdCBhcyBwbHRcbmltcG9ydCBzeW1wbCwgY2xpbXRcbmZyb20gY2xpbXQgaW1wb3J0IChDb3JrTG9uZ3dhdmVSYWRpYXRpb24sIENvcmtTaG9ydHdhdmVSYWRpYXRpb24sXG4gICAgICAgICAgICAgICAgICAgZ2V0X2RlZmF1bHRfc3RhdGUsIGdldF9ncmlkKVxuXG5mcm9tIHNvdW5kaW5ncyBpbXBvcnQgbGFwc2VfcmF0ZV9zb3VuZGluZywgYXBwbHlfc291bmRpbmdcbmZyb20gc3BlY3RyYSBpbXBvcnQgKGJhbmRfY2VudHJlcywgYmFuZF9saW1pdHNfb2YsIGJyaWdodG5lc3NfdGVtcGVyYXR1cmUsXG4gICAgICAgICAgICAgICAgICAgICBzcGVjdHJhbF9vbHIpXG5cbnN5bXBsLnNldF9iYWNrZW5kKGNsaW10LlVueXRCYWNrZW5kKCkpXG5cbmx3ID0gQ29ya0xvbmd3YXZlUmFkaWF0aW9uKG9wdGljcz1cImNvcnJlbGF0ZWRfa1wiLCB0YWJsZT1cImVhcnRoX2xvd19yZXNfbHdcIilcbnN3ID0gQ29ya1Nob3J0d2F2ZVJhZGlhdGlvbihvcHRpY3M9XCJjb3JyZWxhdGVkX2tcIiwgdGFibGU9XCJlYXJ0aF9sb3dfcmVzX3N3XCIpXG5zdGF0ZSA9IGdldF9kZWZhdWx0X3N0YXRlKFtsdywgc3ddLCBncmlkX3N0YXRlPWdldF9ncmlkKG54PTEsIG55PTEsIG56PTQwKSlcblxucCA9IHN0YXRlW1wiYWlyX3ByZXNzdXJlXCJdLnZhbHVlc1s6LCAwLCAwXVxucHMgPSBmbG9hdChzdGF0ZVtcInN1cmZhY2VfYWlyX3ByZXNzdXJlXCJdLnZhbHVlcy5yYXZlbCgpWzBdKVxubGltaXRzID0gYmFuZF9saW1pdHNfb2YobHcpXG5udSA9IGJhbmRfY2VudHJlcyhsaW1pdHMpXG5cbiMgVGhlIHJlZmVyZW5jZSBtb2lzdHVyZSB0aGUgXCJmaXhlZCBxXCIgYnJhbmNoIGlzIGZyb3plbiBhdC5cbl8sIFFfUkVGID0gbGFwc2VfcmF0ZV9zb3VuZGluZyhwLCBwcywgVF9zdXJmPTI4OC4wLCByaD0wLjgpXG5cblxuZGVmIG9scl9hdChUX3N1cmYsIHJoPTAuOCwgaHVtaWRpdHk9Tm9uZSk6XG4gICAgXCJcIlwiT0xSIGluIFcvbTIgZm9yIHRoaXMgY29sdW1uIGF0IGEgcHJlc2NyaWJlZCBzdXJmYWNlIHRlbXBlcmF0dXJlLlxuXG4gICAgUGFzcyBodW1pZGl0eT1RX1JFRiB0byBob2xkIHRoZSBtb2lzdHVyZSBmaXhlZCB3aGlsZSB0aGUgY29sdW1uIHdhcm1zLlxuICAgIFwiXCJcIlxuICAgIFQsIHEgPSBsYXBzZV9yYXRlX3NvdW5kaW5nKHAsIHBzLCBUX3N1cmY9VF9zdXJmLCByaD1yaClcbiAgICBhcHBseV9zb3VuZGluZyhzdGF0ZSwgVCwgcSBpZiBodW1pZGl0eSBpcyBOb25lIGVsc2UgaHVtaWRpdHksIFRfc3VyZj1UX3N1cmYpXG4gICAgcmV0dXJuIGZsb2F0KGx3KHN0YXRlKVsxXVtcInVwd2VsbGluZ19sb25nd2F2ZV9mbHV4X2luX2FpclwiXS52YWx1ZXNbLTEsIDAsIDBdKVxuXG5cbnByaW50KGZcIntsZW4ocCl9IGxldmVscywge3BzLzEwMDouMGZ9IGhQYSBzdXJmYWNlXCIpXG5wcmludChmXCJPTFIgYXQgMjg4IEssIFJIID0gODAlOiB7b2xyX2F0KDI4OC4wKTouMmZ9IFcvbTJcIikifQ==
+</script>
+</div>
+<div>
+<div id="pyodide-3" class="exercise-cell">
+
+</div>
+<script type="pyodide-3-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiVF9zID0gbnAubGluc3BhY2UoMjgwLjAsIDMxMC4wLCA4KVxub2xyX3JoID0gbnAuYXJyYXkoW29scl9hdCh0KSBmb3IgdCBpbiBUX3NdKSAgICAgICAgICAgICAgICAgICAjIG1vaXN0dXJlIHJlc3BvbmRzXG5vbHJfcSA9IG5wLmFycmF5KFtvbHJfYXQodCwgaHVtaWRpdHk9UV9SRUYpIGZvciB0IGluIFRfc10pICAgICMgbW9pc3R1cmUgZnJvemVuXG5cbnNsb3BlX3JoID0gbnAucG9seWZpdChUX3MsIG9scl9yaCwgMSlbMF1cbnNsb3BlX3EgPSBucC5wb2x5Zml0KFRfcywgb2xyX3EsIDEpWzBdXG5cbmZpZywgYXggPSBwbHQuc3VicGxvdHMoZmlnc2l6ZT0oNywgNSkpXG5heC5maWxsX2JldHdlZW4oVF9zLCBvbHJfcmgsIG9scl9xLCB3aGVyZT1vbHJfcSA+PSBvbHJfcmgsXG4gICAgICAgICAgICAgICAgY29sb3I9XCIjNGRhYmY3XCIsIGFscGhhPTAuMjUsIGxhYmVsPVwidGhlIHdhdGVyIHZhcG91ciBmZWVkYmFja1wiKVxuYXgucGxvdChUX3MsIG9scl9xLCBcIm8tXCIsIGNvbG9yPVwiIzM0M2E0MFwiLCBsdz0yLCBtcz01LFxuICAgICAgICBsYWJlbD1mXCJmaXhlZCAkcSQgICB7c2xvcGVfcTouMmZ9IFcgbSRee3stMn19JCBLJF57ey0xfX0kXCIpXG5heC5wbG90KFRfcywgb2xyX3JoLCBcIm8tXCIsIGNvbG9yPVwiIzFjN2VkNlwiLCBsdz0yLCBtcz01LFxuICAgICAgICBsYWJlbD1mXCJmaXhlZCBSSCAge3Nsb3BlX3JoOi4yZn0gVyBtJF57ey0yfX0kIEskXnt7LTF9fSRcIilcbmF4LnNldCh4bGFiZWw9XCJzdXJmYWNlIHRlbXBlcmF0dXJlIChLKVwiLCB5bGFiZWw9XCJPTFIgKFcgbSReey0yfSQpXCIpXG5heC5zZXRfdGl0bGUoXCJUaGUgc2FtZSB3YXJtaW5nLCB3aXRoIGFuZCB3aXRob3V0IGEgbW9pc3R1cmUgcmVzcG9uc2VcIilcbmF4LmdyaWQoYWxwaGE9MC4zKVxuYXgubGVnZW5kKGZvbnRzaXplPTkpXG5maWcudGlnaHRfbGF5b3V0KClcbnBsdC5zaG93KClcblxucHJpbnQoZlwiZE9MUi9kVHMsIG1vaXN0dXJlIGZyb3plbiAgICA6IHtzbG9wZV9xOi4zZn0gVy9tMi9LXCIpXG5wcmludChmXCJkT0xSL2RUcywgbW9pc3R1cmUgcmVzcG9uZGluZzoge3Nsb3BlX3JoOi4zZn0gVy9tMi9LXCIpXG5wcmludChmXCJ3YXRlciB2YXBvdXIgZmVlZGJhY2sgICAgICAgIDoge3Nsb3BlX3EgLSBzbG9wZV9yaDouM2Z9IFcvbTIvS1wiKVxucHJpbnQoZlwiZ2FwIGF0IDMxMCBLICAgICAgICAgICAgICAgICA6IHtvbHJfcVstMV0gLSBvbHJfcmhbLTFdOi4yZn0gVy9tMlwiKSJ9
+</script>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>If the live cell did not run
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="_artifacts/06-feedback.png" class="img-fluid figure-img"></p>
+<figcaption>OLR against surface temperature with the moisture frozen and with it responding: the gap between them is the water vapour feedback.</figcaption>
+</figure>
+</div>
+<p>This is the figure the cell above produces. Live cells need WebAssembly; if your browser blocks it, the static version is here.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="reading-the-gap" class="level2">
+<h2 class="anchored" data-anchor-id="reading-the-gap">Reading the gap</h2>
+<p>The frozen-moisture curve climbs at <strong>3.52 W m⁻² K⁻¹</strong>. That is the quantity the notes quote as <code>λ ≈ −3.3 W m⁻² K⁻¹</code>, and you have now computed it rather than been told it. (It is well below the bare-surface <code>4σT³ = 5.42</code> because the atmosphere warms along with the surface, so the greenhouse effect strengthens even with the moisture held still.)</p>
+<p>Calling it “the Planck response” is a small abuse worth naming, because it is the same abuse the notes make. A pure Planck response warms every level by the same amount. This sounding does not: <code>lapse_rate_sounding</code> builds <code>T(p) = T_surf (p/p_s)^(R Γ/g)</code>, so a 1 K surface warming reaches the upper troposphere as only <code>(p/p_s)^0.19</code> of a kelvin — and not at all in the stratosphere, which is pinned at <code>T_strat</code>. What you have measured is therefore the Planck response <em>plus</em> an implicit lapse-rate feedback. That is why one number can stand in for both in the notes’ energy balance; it is also why you should know which one you are holding when you use it.</p>
+<p>Let the moisture respond and the same warming yields only <strong>1.30 W m⁻² K⁻¹</strong>. The difference, <strong>2.22 W m⁻² K⁻¹</strong>, is the water vapour feedback. It is a positive feedback in the precise sense that matters: it <em>subtracts</em> from the rate at which the planet can shed heat, so a given forcing must be paid for with more warming.</p>
+<p>Notice where the two curves cross — at 288 K, and by construction, because that is the temperature the frozen profile was frozen at. Below it the “fixed q” column is the <em>moister</em> of the two and radiates less. The feedback is not the gap at any one temperature; it is the difference in slope. The shading is a picture of an integral, not of a quantity.</p>
+<p>Now carry the number into page 5’s arithmetic. Chapter 4 divides a forcing by a feedback parameter, and page 5 measured the forcing for a CO₂ doubling as 3.58 W m⁻²:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th>λ (W m⁻² K⁻¹)</th>
+<th>ΔT per doubling</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Planck response only (page 5’s answer)</td>
+<td>3.52</td>
+<td>1.02 K</td>
+</tr>
+<tr class="even">
+<td>Planck + water vapour</td>
+<td>1.30</td>
+<td><strong>2.76 K</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Page 5 ended on 1.0 K and the observation that the real answer is nearer 3 K. One feedback, computed on one column with no clouds and no ice, closes most of that gap. This is the single largest reason climate sensitivity is not a textbook exercise in blackbody radiation.</p>
+<p>Two honest caveats, both of which matter. The lapse rate is held at 6.5 K km⁻¹ throughout, so this is a <em>fixed-lapse-rate</em> water vapour feedback; letting the troposphere warm more aloft than at the surface would claw back roughly a third of it. And there are no clouds anywhere on this page.</p>
+</section>
+<section id="why-the-curve-is-so-nearly-straight-and-where-it-stops-being" class="level2">
+<h2 class="anchored" data-anchor-id="why-the-curve-is-so-nearly-straight-and-where-it-stops-being">Why the curve is so nearly straight — and where it stops being</h2>
+<p>Over 280–310 K the fixed-RH OLR looks close to linear, and that near-linearity is what makes a single feedback parameter a sensible thing to quote at all. It survives because of the window. Pages 1 and 2 showed 800–1180 cm⁻¹ radiating from within a few kilometres of the ground; while it stays open it tracks the surface temperature faithfully, holding the whole curve up even as the rest of the spectrum saturates.</p>
+<p>So push until the window shuts. Take the column to 100% relative humidity — the most feedback-prone case there is — and run it from 280 K to 350 K.</p>
+<div>
+<div id="pyodide-4" class="exercise-cell">
+
+</div>
+<script type="pyodide-4-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiVF9ob3QgPSBucC5hcmFuZ2UoMjgwLjAsIDM1MS4wLCA1LjApXG5vbHJfaG90LCBiYW5kX2hvdCwgdGF1X2hvdCA9IFtdLCBbXSwgW11cblxuZm9yIHQgaW4gVF9ob3Q6XG4gICAgVCwgcSA9IGxhcHNlX3JhdGVfc291bmRpbmcocCwgcHMsIFRfc3VyZj10LCByaD0xLjApXG4gICAgYXBwbHlfc291bmRpbmcoc3RhdGUsIFQsIHEsIFRfc3VyZj10KVxuICAgIF8sIGQgPSBsdyhzdGF0ZSlcbiAgICBvbHJfaG90LmFwcGVuZChmbG9hdChkW1widXB3ZWxsaW5nX2xvbmd3YXZlX2ZsdXhfaW5fYWlyXCJdLnZhbHVlc1stMSwgMCwgMF0pKVxuICAgIG9iLCBmZCA9IHNwZWN0cmFsX29scihkLCBsaW1pdHMpXG4gICAgIyBCb3RoIG9mIHRoZXNlIGFsbG9jYXRlOiBicmlnaHRuZXNzX3RlbXBlcmF0dXJlIGJ1aWxkcyBhIG5ldyBhcnJheSwgYW5kXG4gICAgIyAuc3VtKGF4aXM9MCkgZG9lcyB0b28uIFBhZ2UgNSdzIGNyYWZ0IGNhbGxvdXQgZXhwbGFpbnMgd2h5IHRoYXQgbWF0dGVycyAtLVxuICAgICMgc3Rhc2hpbmcgYGRgIGl0c2VsZiB3b3VsZCBnaXZlIHlvdSB0aGUgbGFzdCBpdGVyYXRpb24ncyBudW1iZXJzIGZpZnRlZW5cbiAgICAjIHRpbWVzIG92ZXIsIGJlY2F1c2UgdGhlIGFycmF5cyBpbnNpZGUgaXQgYXJlIHRoZSBjb21wb25lbnQncyBvd24gYnVmZmVycy5cbiAgICBiYW5kX2hvdC5hcHBlbmQoYnJpZ2h0bmVzc190ZW1wZXJhdHVyZShmZCwgbnUpKVxuICAgIHRhdV9ob3QuYXBwZW5kKGRbXCJsb25nd2F2ZV9vcHRpY2FsX2RlcHRoX3Blcl9iYW5kXCJdLnZhbHVlc1s6LCAwLCAwLCA6XVxuICAgICAgICAgICAgICAgICAgIC5zdW0oYXhpcz0wKSlcblxub2xyX2hvdCA9IG5wLmFycmF5KG9scl9ob3QpXG5iYW5kX2hvdCA9IG5wLmFycmF5KGJhbmRfaG90KVxudGF1X2hvdCA9IG5wLmFycmF5KHRhdV9ob3QpXG5zaWdtYSA9IDUuNjcwMzc0NDE5ZS04XG5cbmZpZywgYXggPSBwbHQuc3VicGxvdHMoZmlnc2l6ZT0oNywgNSkpXG5heC5wbG90KFRfaG90LCBzaWdtYSAqIFRfaG90ICoqIDQsIFwiLS1cIiwgY29sb3I9XCIwLjZcIiwgbHc9MS41LFxuICAgICAgICBsYWJlbD1cIiRcXFxcc2lnbWEgVF9zXjQkIOKAlCBubyBhdG1vc3BoZXJlXCIpXG5heC5wbG90KFRfaG90LCBvbHJfaG90LCBcIm8tXCIsIGNvbG9yPVwiI2M5MmEyYVwiLCBsdz0yLjIsIG1zPTUsXG4gICAgICAgIGxhYmVsPVwiT0xSLCBzYXR1cmF0ZWQgY29sdW1uXCIpXG5heC5heGhsaW5lKG9scl9ob3QubWF4KCksIGNvbG9yPVwiI2M5MmEyYVwiLCBscz1cIjpcIiwgbHc9MS4yKVxuYXguYW5ub3RhdGUoZlwidGhlIGNlaWxpbmc6IHtvbHJfaG90Lm1heCgpOi4wZn0gVyBtJF57ey0yfX0kXCIsXG4gICAgICAgICAgICB4eT0oMC4wNSwgMC4xNDUpLCB4eWNvb3Jkcz1cImF4ZXMgZnJhY3Rpb25cIixcbiAgICAgICAgICAgIGZvbnRzaXplPTksIGNvbG9yPVwiI2M5MmEyYVwiKVxuYXguc2V0KHhsYWJlbD1cInN1cmZhY2UgdGVtcGVyYXR1cmUgKEspXCIsIHlsYWJlbD1cIk9MUiAoVyBtJF57LTJ9JClcIilcbmF4LnNldF90aXRsZShcIkEgcGxhbmV0IHRyeWluZywgYW5kIGZhaWxpbmcsIHRvIHJhZGlhdGUgaXRzIHdheSBvdXRcIilcbmF4LmdyaWQoYWxwaGE9MC4zKVxuYXgubGVnZW5kKGZvbnRzaXplPTkpXG5maWcudGlnaHRfbGF5b3V0KClcbnBsdC5zaG93KClcblxucHJpbnQoXCIgICAgICBUcyAgICAgT0xSICAgIGRPTFIvZFRzICAgc2lnbWEqVHNeNFwiKVxuZm9yIGksIHQgaW4gZW51bWVyYXRlKFRfaG90KTpcbiAgICBkX29sciA9IFwiXCIgaWYgaSA9PSAwIGVsc2UgZlwieyhvbHJfaG90W2ldIC0gb2xyX2hvdFtpLTFdKSAvIDU6OC4zZn1cIlxuICAgIHByaW50KGZcIiAge3Q6Ni4wZn0gIHtvbHJfaG90W2ldOjcuMmZ9ICB7ZF9vbHI6Pjh9ICAgIHtzaWdtYSAqIHQqKjQ6Ny4xZn1cIilcblxuaG90ID0gVF9ob3QgPj0gMzEwLjBcbnByaW50KGZcIlxcbnRvdGFsIHJpc2UsIDI4MCAtPiAzNTAgSyA6IHtvbHJfaG90Wy0xXSAtIG9scl9ob3RbMF06LjJmfSBXL20yXCIpXG5wcmludChmXCIgIGEgYmFyZSBzdXJmYWNlIHdvdWxkIGdhaW4ge3NpZ21hICogKDM1MCoqNCAtIDI4MCoqNCk6LjBmfSBXL20yXCIpXG5wcmludChmXCJtZWFuIGRPTFIvZFRzIG92ZXIgMzEwLTM1MCBLOiBcIlxuICAgICAgZlwieyhvbHJfaG90Wy0xXSAtIG9scl9ob3RbaG90XVswXSkgLyAoVF9ob3RbLTFdIC0gVF9ob3RbaG90XVswXSk6LjNmfSBXL20yL0tcIilcbnByaW50KGZcIiAgYSBibGFja2JvZHkgYXQgMzMwIEsgd291bGQgbWFuYWdlIHs0ICogc2lnbWEgKiAzMzAqKjM6LjJmfVwiKSJ9
+</script>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>If the live cell did not run
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="_artifacts/06-runaway.png" class="img-fluid figure-img"></p>
+<figcaption>OLR against surface temperature from 280 to 350 K for a saturated column, flattening towards a ceiling far below σT⁴.</figcaption>
+</figure>
+</div>
+<p>This is the figure the cell above produces. Live cells need WebAssembly; if your browser blocks it, the static version is here.</p>
+</div>
+</div>
+</div>
+<p>Seventy kelvin of surface warming buys <strong>48 W m⁻² of extra outgoing radiation</strong>. A bare rock over the same range would have gained 502. Above 310 K the curve straightens out at <strong>0.385 W m⁻² K⁻¹</strong> — four tenths of a watt per kelvin, against the 8.15 W m⁻² K⁻¹ a blackbody at those temperatures would manage. (The point-to-point slopes printed above scatter by about ±0.06 around that figure; that is the k-table’s interpolation between H₂O nodes showing through, not physics.) The atmosphere is roughly twenty times stiffer than the surface underneath it, and it stays that way no matter how hot the surface gets.</p>
+</section>
+<section id="the-window-closing" class="level2">
+<h2 class="anchored" data-anchor-id="the-window-closing">The window, closing</h2>
+<p>Here is where the honest diagnostic matters. Look at the window band’s outgoing flux alone and you would conclude nothing is happening — 980–1080 cm⁻¹ emits 24.8 W m⁻² at 300 K and 26.1 W m⁻² at 350 K, essentially unchanged. That flatness <em>is</em> the phenomenon, but you cannot see why from the flux. Put the band’s optical depth next to its brightness temperature and the mechanism is unmistakable.</p>
+<div>
+<div id="pyodide-5" class="exercise-cell">
+
+</div>
+<script type="pyodide-5-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoid2luZG93ID0gaW50KG5wLmZsYXRub256ZXJvKChudSA+IDk4MCkgJiAobnUgPCAxMDgwKSlbMF0pXG5jbzJfY29yZSA9IGludChucC5mbGF0bm9uemVybygobnUgPiA2MzApICYgKG51IDwgNzAwKSlbMF0pXG5cbmZpZywgKGF4MSwgYXgyKSA9IHBsdC5zdWJwbG90cygxLCAyLCBmaWdzaXplPSgxMSwgNC40KSlcblxuYXgxLnNlbWlsb2d5KFRfaG90LCB0YXVfaG90WzosIHdpbmRvd10sIFwiby1cIiwgY29sb3I9XCIjMWM3ZWQ2XCIsIGx3PTIsIG1zPTQsXG4gICAgICAgICAgICAgbGFiZWw9XCI5ODDigJMxMDgwIGNtJF57LTF9JCAod2luZG93KVwiKVxuYXgxLnNlbWlsb2d5KFRfaG90LCB0YXVfaG90WzosIGNvMl9jb3JlXSwgXCJvLVwiLCBjb2xvcj1cIiNjOTJhMmFcIiwgbHc9MiwgbXM9NCxcbiAgICAgICAgICAgICBsYWJlbD1cIjYzMOKAkzcwMCBjbSReey0xfSQgKENPJF8yJCBjb3JlKVwiKVxuYXgxLmF4aGxpbmUoMS4wLCBjb2xvcj1cIjAuNFwiLCBsdz0wLjkpXG5heDEudGV4dCgyODEsIDEuNywgclwiJFxcdGF1ID0gMSQ6IHRoZSB3aW5kb3cgc2h1dHMgaGVyZVwiLCBmb250c2l6ZT04LCBjb2xvcj1cIjAuM1wiKVxuYXgxLnNldCh4bGFiZWw9XCJzdXJmYWNlIHRlbXBlcmF0dXJlIChLKVwiLCB5bGFiZWw9XCJjb2x1bW4gb3B0aWNhbCBkZXB0aFwiKVxuYXgxLnNldF90aXRsZShcIldoYXQgdGhlIHdhdGVyIHZhcG91ciBkb2VzXCIpXG5heDEuZ3JpZChhbHBoYT0wLjMsIHdoaWNoPVwiYm90aFwiKVxuYXgxLmxlZ2VuZChmb250c2l6ZT04KVxuXG5heDIucGxvdChUX2hvdCwgVF9ob3QsIFwiLS1cIiwgY29sb3I9XCIwLjZcIiwgbHc9MS41LCBsYWJlbD1cInN1cmZhY2UgdGVtcGVyYXR1cmVcIilcbmF4Mi5wbG90KFRfaG90LCBiYW5kX2hvdFs6LCB3aW5kb3ddLCBcIm8tXCIsIGNvbG9yPVwiIzFjN2VkNlwiLCBsdz0yLCBtcz00LFxuICAgICAgICAgbGFiZWw9XCI5ODDigJMxMDgwIGNtJF57LTF9JCAod2luZG93KVwiKVxuYXgyLnBsb3QoVF9ob3QsIGJhbmRfaG90WzosIGNvMl9jb3JlXSwgXCJvLVwiLCBjb2xvcj1cIiNjOTJhMmFcIiwgbHc9MiwgbXM9NCxcbiAgICAgICAgIGxhYmVsPVwiNjMw4oCTNzAwIGNtJF57LTF9JCAoQ08kXzIkIGNvcmUpXCIpXG5heDIuc2V0KHhsYWJlbD1cInN1cmZhY2UgdGVtcGVyYXR1cmUgKEspXCIsIHlsYWJlbD1cImJyaWdodG5lc3MgdGVtcGVyYXR1cmUgKEspXCIpXG5heDIuc2V0X3RpdGxlKFwiV2hhdCBzcGFjZSBzZWVzXCIpXG5heDIuZ3JpZChhbHBoYT0wLjMpXG5heDIubGVnZW5kKGZvbnRzaXplPTgpXG5cbmZpZy50aWdodF9sYXlvdXQoKVxucGx0LnNob3coKVxuXG5mb3IgaSwgdCBpbiBlbnVtZXJhdGUoVF9ob3RbOjoyXSk6XG4gICAgaiA9IDIgKiBpXG4gICAgcHJpbnQoZlwiICBUcz17dDo1LjBmfSAgIHRhdSh3aW5kb3cpID0ge3RhdV9ob3Rbaiwgd2luZG93XTo4LjJmfVwiXG4gICAgICAgICAgZlwiICAgVGIod2luZG93KSA9IHtiYW5kX2hvdFtqLCB3aW5kb3ddOjYuMmZ9IEtcIikifQ==
+</script>
+</div>
+<p>The window’s column optical depth goes from <strong>0.15 at 280 K to 94 at 350 K</strong> — a factor of six hundred — and crosses 1 at about 300 K. That crossing is the whole story. Below it the band really is a window and really does watch the ground. Above it the band has an emission level of its own, up in the atmosphere, and page 3’s argument takes over: what escapes is set by the temperature <em>there</em>, not at the surface.</p>
+<p>And that temperature barely moves. The window’s brightness temperature climbs from 277 K to 290 K while the surface warms from 280 to 300 — then gains just <strong>2.8 K over the next fifty</strong>. The dashed line in the right-hand panel is the surface temperature; watch the window peel away from it and flatten.</p>
+<p>This is Clausius–Clapeyron closing a loop on itself. The absorber is not an independent variable you get to set, the way CO₂ was on page 5 — it is a function of temperature, and an exponential one. Warm the column and it manufactures more of its own opacity, which lifts the emission level, which is colder, which cancels most of the warming you were trying to radiate away. Every extra kelvin at the surface pays for its own blanket.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>How far to trust this
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The model is being run past the range it was built for, and the page would be dishonest not to say where.</p>
+<p><code>saturation_vapour_pressure</code> is Bolton’s 1980 fit, calibrated for terrestrial temperatures — a few tens of degrees around freezing. At 350 K it is an extrapolation. The specific humidity it returns reaches 0.44 kg/kg there, an H₂O mole fraction of 0.56, which is inside <code>earth_low_res_lw</code>’s H₂O axis (it tops out at 1.0) but at its far end, where the table has one node per decade. Beyond about 355 K the formula returns <code>q &gt; 1</code> and the sounding becomes meaningless.</p>
+<p>The lapse rate is held at 6.5 K km⁻¹ throughout. A genuinely saturated column follows a moist adiabat, which at these temperatures is far shallower — closer to 2 K km⁻¹ — and that difference is not a detail: the real Simpson–Nakajima limit is a statement about the moist adiabat specifically. Surface pressure is likewise pinned at 1000 hPa, though an atmosphere holding this much vapour would weigh substantially more.</p>
+<p>None of that undoes the mechanism. The ceiling is real, and it is real for the reason the figures show. But the number below is this column’s ceiling, not Earth’s, and published estimates (≈ 282 W m⁻², Goldblatt et al.&nbsp;2013) come from calculations that fix all three of these things.</p>
+</div>
+</div>
+</section>
+<section id="both-sides-of-the-budget" class="level2">
+<h2 class="anchored" data-anchor-id="both-sides-of-the-budget">Both sides of the budget</h2>
+<p>Everything so far has been longwave. A ceiling on the OLR only matters if there is something on the other side of the ledger for it to fail to balance, so bring in the shortwave.</p>
+<p><code>CorkShortwaveRadiation</code> needs two things the longwave did not: a solar zenith angle and a surface albedo. Setting the zenith to 60° and halving the Earth–Sun flux adjustment puts <code>S/4 = 340 W m⁻²</code> at the top of the atmosphere with a realistic slant path — the standard global-mean single-column compromise.</p>
+<div>
+<div id="pyodide-6" class="exercise-cell">
+
+</div>
+<script type="pyodide-6-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoic3RhdGVbXCJ6ZW5pdGhfYW5nbGVcIl0udmFsdWVzWzpdID0gbnAuZGVnMnJhZCg2MC4wKSAgICAgICAgICAjIGNvcyh6KSA9IDEvMlxuc3RhdGVbXCJmbHV4X2FkanVzdG1lbnRfZm9yX2VhcnRoX3N1bl9kaXN0YW5jZVwiXS52YWx1ZXNbLi4uXSA9IDAuNVxuXG5cbmRlZiBhc3JfY3VydmUoc3VyZmFjZV9hbGJlZG8pOlxuICAgIFwiXCJcIkFic29yYmVkIHNob3J0d2F2ZSBhdCBlYWNoIFRfaG90LCBvbiB0aGUgc2FtZSBzYXR1cmF0ZWQgc291bmRpbmdzLlwiXCJcIlxuICAgIHN0YXRlW1wic3VyZmFjZV9hbGJlZG9fZm9yX2RpcmVjdF9zaG9ydHdhdmVcIl0udmFsdWVzWzpdID0gc3VyZmFjZV9hbGJlZG9cbiAgICBvdXQgPSBbXVxuICAgIGZvciB0IGluIFRfaG90OlxuICAgICAgICBULCBxID0gbGFwc2VfcmF0ZV9zb3VuZGluZyhwLCBwcywgVF9zdXJmPXQsIHJoPTEuMClcbiAgICAgICAgYXBwbHlfc291bmRpbmcoc3RhdGUsIFQsIHEsIFRfc3VyZj10KVxuICAgICAgICBfLCBkID0gc3coc3RhdGUpXG4gICAgICAgIG91dC5hcHBlbmQoZmxvYXQoZFtcImRvd253ZWxsaW5nX3Nob3J0d2F2ZV9mbHV4X2luX2FpclwiXS52YWx1ZXNbLTEsIDAsIDBdXG4gICAgICAgICAgICAgICAgICAgICAgICAgLSBkW1widXB3ZWxsaW5nX3Nob3J0d2F2ZV9mbHV4X2luX2FpclwiXS52YWx1ZXNbLTEsIDAsIDBdKSlcbiAgICByZXR1cm4gbnAuYXJyYXkob3V0KVxuXG5cbmFzcl9iYXJlID0gYXNyX2N1cnZlKDAuMDYpICAgICAgIyBiYXJlIG9jZWFuLCBubyBjbG91ZHNcbmFzcl9jbG91ZHkgPSBhc3JfY3VydmUoMC4zMCkgICAgIyBhbGJlZG8gcmFpc2VkIHRvIHN0YW5kIGluIGZvciBjbG91ZFxuXG5wcmludChmXCJUT0EgaW5zb2xhdGlvbjogXCJcbiAgICAgIGZcIntmbG9hdChzdGF0ZVsnZmx1eF9hZGp1c3RtZW50X2Zvcl9lYXJ0aF9zdW5fZGlzdGFuY2UnXS52YWx1ZXMpICogMTM2MSAqIDAuNTouMWZ9XCJcbiAgICAgIGZcIiBXL20yXCIpXG5wcmludChmXCJhdCBUcyA9IHtUX2hvdFsxXTouMGZ9IEs6XCIpXG5wcmludChmXCIgIGJhcmUgb2NlYW4gICBBU1IgPSB7YXNyX2JhcmVbMV06Ni4yZn0gIHBsYW5ldGFyeSBhbGJlZG8gXCJcbiAgICAgIGZcInsxIC0gYXNyX2JhcmVbMV0gLyAzNDAuMjU6LjNmfVwiKVxucHJpbnQoZlwiICBhbGJlZG8gMC4zMCAgQVNSID0ge2Fzcl9jbG91ZHlbMV06Ni4yZn0gIHBsYW5ldGFyeSBhbGJlZG8gXCJcbiAgICAgIGZcInsxIC0gYXNyX2Nsb3VkeVsxXSAvIDM0MC4yNTouM2Z9XCIpIn0=
+</script>
+</div>
+<p>A cloud-free ocean reflects almost nothing: Rayleigh scattering and a 6% sea-surface albedo together return only 12% of the incoming sunlight, so the planet absorbs about 299 W m⁻². Earth’s actual planetary albedo is 0.29, and most of the difference is cloud, which this model has none of. Raising the surface albedo to 0.30 is a crude stand-in — it puts the reflected fraction in the right place while leaving the physics honest about what it is representing.</p>
+<p>Now put the two curves on one axis.</p>
+<div>
+<div id="pyodide-7" class="exercise-cell">
+
+</div>
+<script type="pyodide-7-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZGVmIGVxdWlsaWJyaXVtKGFzcik6XG4gICAgXCJcIlwiV2hlcmUgdGhlIE9MUiBjdXJ2ZSBjcm9zc2VzIGZyb20gYmVsb3cg4oCUIHRoZSBzdGFibGUgYmFsYW5jZSBwb2ludC5cIlwiXCJcbiAgICBuZXQgPSBhc3IgLSBvbHJfaG90XG4gICAgZG93biA9IG5wLmZsYXRub256ZXJvKG5wLmRpZmYobnAuc2lnbihuZXQpKSA8IDApXG4gICAgaWYgZG93bi5zaXplID09IDA6XG4gICAgICAgIHJldHVybiBOb25lXG4gICAgaSA9IGRvd25bMF1cbiAgICAjIExpbmVhciBpbnRlcnBvbGF0aW9uIGFjcm9zcyB0aGUgYnJhY2tldGluZyBwYWlyLiBUYWtlIHRoZSBzdGVwIGZyb20gVF9ob3RcbiAgICAjIGl0c2VsZiByYXRoZXIgdGhhbiB3cml0aW5nIDUuMDogZXhlcmNpc2UgMSBhc2tzIHlvdSB0byByZWZpbmUgdGhlIGdyaWQsXG4gICAgIyBhbmQgYSBoYXJkLWNvZGVkIHN0ZXAgd291bGQgc2lsZW50bHkgbWlzcGxhY2UgZXZlcnkgY3Jvc3NpbmcgaWYgeW91IGRpZC5cbiAgICBzdGVwID0gVF9ob3RbaSArIDFdIC0gVF9ob3RbaV1cbiAgICByZXR1cm4gVF9ob3RbaV0gKyBzdGVwICogbmV0W2ldIC8gKG5ldFtpXSAtIG5ldFtpICsgMV0pXG5cblxuZmlnLCBheCA9IHBsdC5zdWJwbG90cyhmaWdzaXplPSg3LjUsIDUpKVxuYXgucGxvdChUX2hvdCwgb2xyX2hvdCwgXCJvLVwiLCBjb2xvcj1cIiNjOTJhMmFcIiwgbHc9Mi40LCBtcz01LFxuICAgICAgICBsYWJlbD1cIk9MUiAod2hhdCB0aGUgcGxhbmV0IGVtaXRzKVwiKVxuYXgucGxvdChUX2hvdCwgYXNyX2Nsb3VkeSwgXCJzLVwiLCBjb2xvcj1cIiMxYzdlZDZcIiwgbHc9MiwgbXM9NCxcbiAgICAgICAgbGFiZWw9XCJhYnNvcmJlZCBzb2xhciwgYWxiZWRvIDAuMzBcIilcbmF4LnBsb3QoVF9ob3QsIGFzcl9iYXJlLCBcInMtXCIsIGNvbG9yPVwiI2YwOGMwMFwiLCBsdz0yLCBtcz00LFxuICAgICAgICBsYWJlbD1cImFic29yYmVkIHNvbGFyLCBiYXJlIG9jZWFuXCIpXG5cblRfZXEgPSBlcXVpbGlicml1bShhc3JfY2xvdWR5KVxuaWYgVF9lcSBpcyBub3QgTm9uZTpcbiAgICBheC5wbG90KFtUX2VxXSwgW25wLmludGVycChUX2VxLCBUX2hvdCwgb2xyX2hvdCldLCBcIipcIiwgY29sb3I9XCJrXCIsIG1zPTE2LFxuICAgICAgICAgICAgem9yZGVyPTUpXG4gICAgYXguYW5ub3RhdGUoZlwiZXF1aWxpYnJpdW1cXG57VF9lcTouMWZ9IEtcIiwgeHk9KFRfZXEsIG5wLmludGVycChUX2VxLCBUX2hvdCwgb2xyX2hvdCkpLFxuICAgICAgICAgICAgICAgIHh5dGV4dD0oMC4zMCwgMC4xOCksIHRleHRjb29yZHM9XCJheGVzIGZyYWN0aW9uXCIsIGZvbnRzaXplPTksXG4gICAgICAgICAgICAgICAgYXJyb3dwcm9wcz1kaWN0KGFycm93c3R5bGU9XCItPlwiLCBjb2xvcj1cIjAuM1wiKSlcbmF4LmFubm90YXRlKFwibm8gY3Jvc3NpbmcgYW55d2hlcmU6XFxuYWJzb3JiZWQgc3VubGlnaHQgYWx3YXlzIHdpbnNcIixcbiAgICAgICAgICAgIHh5PShUX2hvdFstNV0sIGFzcl9iYXJlWy01XSksIHh5dGV4dD0oMC40MCwgMC42MCksXG4gICAgICAgICAgICB0ZXh0Y29vcmRzPVwiYXhlcyBmcmFjdGlvblwiLCBmb250c2l6ZT05LCBjb2xvcj1cIiNiMzVjMDBcIixcbiAgICAgICAgICAgIGhhPVwiY2VudGVyXCIsIGFycm93cHJvcHM9ZGljdChhcnJvd3N0eWxlPVwiLT5cIiwgY29sb3I9XCIjYjM1YzAwXCIpKVxuXG5heC5zZXQoeGxhYmVsPVwic3VyZmFjZSB0ZW1wZXJhdHVyZSAoSylcIiwgeWxhYmVsPVwiZmx1eCAoVyBtJF57LTJ9JClcIilcbmF4LnNldF90aXRsZShcIldoZXJlIHRoZSB0d28gc2lkZXMgb2YgdGhlIGJ1ZGdldCBtZWV0IOKAlCBhbmQgd2hlcmUgdGhleSBkbyBub3RcIilcbmF4LmdyaWQoYWxwaGE9MC4zKVxuYXgubGVnZW5kKGZvbnRzaXplPTksIGxvYz1cImxvd2VyIHJpZ2h0XCIpXG5maWcudGlnaHRfbGF5b3V0KClcbnBsdC5zaG93KClcblxucHJpbnQoZlwiYWxiZWRvIDAuMzAgOiBlcXVpbGlicml1bSBhdCB7ZXF1aWxpYnJpdW0oYXNyX2Nsb3VkeSk6LjJmfSBLXCIpXG5wcmludChmXCJiYXJlIG9jZWFuICA6IHtlcXVpbGlicml1bShhc3JfYmFyZSl9XCIpXG5wcmludChmXCJPTFIgY2VpbGluZyBvbiB0aGlzIGJyYW5jaDoge29scl9ob3QubWF4KCk6LjJmfSBXL20yXCIpIn0=
+</script>
+</div>
+<p>The blue curve crosses the red one at <strong>294.5 K</strong>, from above, and that crossing is a stable equilibrium in the ordinary way: below it the planet absorbs more than it emits and warms, above it the reverse. It is a few kelvin warmer than the real Earth because a saturated column is moister than the real one.</p>
+<p>The orange curve never crosses. There is no surface temperature at which this planet can get rid of 299 W m⁻². Not at 300 K, not at 350 K, not — since the OLR is climbing at four tenths of a watt per kelvin — at any temperature you could reach before the oceans were gone. That is the runaway greenhouse, and the only thing separating the two curves is a change in albedo.</p>
+</section>
+<section id="how-close-is-close" class="level2">
+<h2 class="anchored" data-anchor-id="how-close-is-close">How close is close</h2>
+<p>The margin is easier to feel if you turn the one knob nobody on Earth controls. Absorbed sunlight is exactly proportional to the incoming flux, so a brighter sun costs no extra radiative-transfer calls at all — the same <code>asr_cloudy</code> array, scaled.</p>
+<div>
+<div id="pyodide-8" class="exercise-cell">
+
+</div>
+<script type="pyodide-8-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoicHJpbnQoXCIgc29sYXIgICBUT0EgZmx1eCAgIGVxdWlsaWJyaXVtXCIpXG5mb3IgbXVsdCBpbiAoMS4wMCwgMS4wMSwgMS4wMiwgMS4wMywgMS4wNCwgMS4wNSwgMS4xMCk6XG4gICAgVF9lcSA9IGVxdWlsaWJyaXVtKG11bHQgKiBhc3JfY2xvdWR5KVxuICAgIHZlcmRpY3QgPSBcIm5vbmUg4oCUIHJ1bmF3YXlcIiBpZiBUX2VxIGlzIE5vbmUgZWxzZSBmXCJ7VF9lcTo4LjJmfSBLXCJcbiAgICBwcmludChmXCIgIHttdWx0OjQuMmZ9eCAgezM0MC4yNSAqIG11bHQ6Ny4xZn0gICAge3ZlcmRpY3R9XCIpIn0=
+</script>
+</div>
+<p>One per cent more sunlight moves the equilibrium 3.7 K. The fourth per cent moves it 10.4 K. The fifth moves it to nowhere at all: the ASR curve lifts clear of the OLR ceiling and the crossing does not move — it <em>ceases to exist</em>.</p>
+<p>That is the shape of the thing worth taking away. The runaway is not a gradual steepening you could watch coming. It is two curves losing contact, and the last stable state before they part is nowhere near hot enough to look alarming — 319 K in the table above, warm but not obviously terminal. Systems with a ceiling on their negative feedback fail this way: fine, fine, fine, gone.</p>
+<p>Venus receives about 1.9 times Earth’s insolation, which is not marginal at all. The Sun was 30% fainter when the Earth formed and has been brightening since; it will pass this column’s threshold in roughly a billion years, whatever anyone does about CO₂. And notice that CO₂ <em>cannot</em> do this, however much of it you add — page 5 showed why. Its optical depth is something you impose from outside, and its bands saturate against a fixed lapse rate. Water vapour’s optical depth is a function of the temperature it is trying to control. Only a feedback that supplies its own absorber can run away.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>climt craft: two components on one state
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Every previous page ran one component. This one runs two, and the pattern is worth stating because it is the pattern every model in climt is built from.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>lw <span class="op">=</span> CorkLongwaveRadiation(optics<span class="op">=</span><span class="st">"correlated_k"</span>, table<span class="op">=</span><span class="st">"earth_low_res_lw"</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>sw <span class="op">=</span> CorkShortwaveRadiation(optics<span class="op">=</span><span class="st">"correlated_k"</span>, table<span class="op">=</span><span class="st">"earth_low_res_sw"</span>)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> get_default_state([lw, sw], grid_state<span class="op">=</span>get_grid(nx<span class="op">=</span><span class="dv">1</span>, ny<span class="op">=</span><span class="dv">1</span>, nz<span class="op">=</span><span class="dv">40</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Pass the whole list to <code>get_default_state</code>.</strong> It reads each component’s <code>input_properties</code> and builds one state satisfying the union of them. Build the state from <code>[lw]</code> alone and the shortwave call fails on a missing <code>zenith_angle</code>; build it twice and you have two states that will silently drift apart. The list is how components declare what they need, and the state is the single place those needs are met.</p>
+<p><strong>Each component owns its own tables.</strong> <code>lw</code> and <code>sw</code> load different files — <code>earth_low_res_lw</code> covers 10–3250 cm⁻¹ in 14 bands, <code>earth_low_res_sw</code> covers 3250–30 000 cm⁻¹ in 3. Neither knows the other exists. <code>sw.num_shortwave_bands</code> is 3 and <code>lw.num_longwave_bands</code> is 14, and the <code>_per_band</code> diagnostics are indexed on each component’s own band axis — which is why <code>band_limits_of(lw)</code> takes the component as its argument rather than being a module constant. Never index a shortwave diagnostic with longwave band limits; the shapes happen not to match here, which is luck, not protection.</p>
+<p><strong>Two calls, two dictionaries.</strong> <code>lw(state)</code> and <code>sw(state)</code> each return their own <code>(tendencies, diagnostics)</code>. Nothing merges them for you. This page never needs to, because it only reads fluxes — but if you wanted the column’s total heating you would add <code>lw(state)[0]["air_temperature"]</code> to <code>sw(state)[0]["air_temperature"]</code> yourself. That addition is the entire content of what a time integrator does, repeated: sum the tendencies, take a step, call everything again. <code>sympl.AdamsBashforth</code> does exactly that, and the next tranche begins by handing it this list.</p>
+<p><strong>Know which call you are paying for.</strong> In the browser the longwave costs about 70 ms and the shortwave about 6 — a factor of eleven, because the longwave table has 14 bands × 8 g-points against the shortwave’s 3 × 2, and because the longwave kernel sweeps up and down while the two-stream shortwave does not. The solar ladder above exploits the other half of this: absorbed shortwave is linear in the incident flux with everything else fixed, so seven solar scenarios reuse one sweep. Before writing a nested loop, ask which axis actually requires a new call.</p>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2">
+<h2 class="anchored" data-anchor-id="exercises">Exercises</h2>
+<section id="physics" class="level3">
+<h3 class="anchored" data-anchor-id="physics">Physics</h3>
+<ol type="1">
+<li><p><strong>Find the limit properly.</strong> The runaway threshold is the maximum of the OLR curve, and this page only bounded it from below — the curve was still rising at 350 K, where the sounding stops being trustworthy. Extend <code>T_hot</code> to 355 K, watch the surface <code>q</code> pass 0.65 kg/kg, and decide for yourself where the calculation stops meaning anything. Then look up the Komabayashi–Ingersoll limit and explain why a genuine asymptote requires the <em>stratospheric</em> temperature to be pinned, not the tropospheric one.</p></li>
+<li><p><strong>Why CO₂ cannot do this.</strong> Repeat the crossing plot with the CO₂ raised to 10 000 ppm at fixed 80% relative humidity, and confirm the crossing moves but never disappears. State the difference between the two gases in one sentence that mentions Clausius–Clapeyron, and check it against page 5’s finding that the core had “run out of lapse rate” rather than out of absorber.</p></li>
+<li><p><strong>The window sets the ceiling.</strong> The OLR ceiling in this column is 275 W m⁻², of which the four window bands (800–1250 cm⁻¹) supply 112 — two fifths of it, from a sixth of the spectral range. Argue from the τ panel what the ceiling would be on a planet whose atmosphere had no window at all, and relate that to why the Simpson–Nakajima limit is sometimes quoted as roughly <code>σT⁴</code> evaluated at the tropopause.</p></li>
+</ol>
+</section>
+<section id="code" class="level3">
+<h3 class="anchored" data-anchor-id="code">Code</h3>
+<ol type="1">
+<li><p><strong>Solve for the equilibrium instead of reading it off.</strong> Write <code>equilibrium_temperature(asr, lo=270.0, hi=350.0, tol=0.01)</code> that bisects on <code>olr_saturated(T_s) − asr</code>, calling the radiation code inside the loop rather than interpolating a precomputed curve. Check it against the 294.5 K above, count the calls it costs, then hand it <code>asr = 300.0</code> and watch it converge confidently on <code>hi</code> — a bisection cannot fail, it can only lie. Add the guard that makes it report “no equilibrium in range” honestly.</p></li>
+<li><p><strong>Separate the two feedbacks.</strong> The 2.22 W m⁻² K⁻¹ measured above mixes the response of the whole moisture profile. Split it: recompute the fixed-RH curve letting the humidity respond only <em>below</em> 500 hPa, then only above. Which half of the atmosphere carries the feedback, and does that match what page 3’s weighting function would have predicted?</p></li>
+<li><p><strong>Put the surface budget back in.</strong> This page balanced the <em>top</em> of the atmosphere. Plot the surface energy budget instead — downwelling longwave plus downwelling shortwave minus <code>σT_s⁴</code> — over the same 280–350 K sweep, and note that it does not vanish at 294.5 K. Explain what is missing, and why every model that runs to equilibrium in time needs the turbulent fluxes the next tranche introduces.</p></li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Where next
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>That is the radiation tranche. Six pages, and not one of them integrated anything in time: every figure came from prescribing a state and asking a component what it made of it. That was deliberate. Radiative transfer is a mapping from a profile to a set of fluxes, and it is far easier to understand when nothing is moving.</p>
+<p>But exercise 3 above has the last word. The surface budget does not close, and it cannot, because radiation alone does not carry heat away from a surface — convection and turbulence do. Chapters 10 to 12 of the notes take that up: turbulent heat exchange, dry convection, and radiative–convective equilibrium. Those need a state that evolves, which means <code>AdamsBashforth</code>, a timestep, and a loop — and a whole new set of ways to be wrong.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="going-deeper" class="level2">
+<h2 class="anchored" data-anchor-id="going-deeper">Going deeper</h2>
+<p>The runaway greenhouse is a question about a planet, not about Earth, and the same components run on other planets with other tables. <a href="../radiative-transfer/08-multiplanet.html">Multi-planet radiation</a> puts Mars, Venus and Titan through the machinery this page has been using, with the opacity tables each one needs — including a Venus table that has already been through the door this page has only opened.</p>
+
+
+<!-- -->
+
+<script type="pyodide-data">
+eyJvcHRpb25zIjp7ImVudiI6eyJQTE9UTFlfUkVOREVSRVIiOiJwbG90bHlfbWltZXR5cGUifSwiaW5kZXhVUkwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvcHlvZGlkZS92MC4yOC4xL2Z1bGwvIn0sInBhY2thZ2VzIjp7InBrZ3MiOlsicHlvZGlkZV9odHRwIiwibWljcm9waXAiLCJpcHl0aG9uIiwiY2xpbXQ9PTAuMzEuMCIsInVueXQiXX19
+</script>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3siY2VsbE5hbWUiOiJweW9kaWRlLTgiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl84ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS04LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtOC1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzggPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzgsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTciLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl83ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS03LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtNy1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzcgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzcsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTYiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl82ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS02LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtNi1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzYgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzYsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTUiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl81ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS01LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtNS1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzUgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzUsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTQiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl80ID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS00LWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtNC1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzQgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzQsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTMiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl8zID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS0zLWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtMy1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzMgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzMsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTIiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF9weW9kaWRlX2VkaXRvcl8yID0ge1xuICBjb25zdCB7IFB5b2RpZGVFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS0yLWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHB5b2RpZGUtMi1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBQeW9kaWRlRXhlcmNpc2VFZGl0b3IoXG4gICAgcHlvZGlkZU9qcy5weW9kaWRlUHJvbWlzZSxcbiAgICBibG9jay5jb2RlLFxuICAgIG9wdGlvbnNcbiAgKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl9weW9kaWRlX3ZhbHVlXzIgPSBweW9kaWRlT2pzLnByb2Nlc3MoX3B5b2RpZGVfZWRpdG9yXzIsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJweW9kaWRlLTEiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoiX3B5b2RpZGVfdmFsdWVfMSA9IHtcbiAgY29uc3QgeyBoaWdobGlnaHRQeXRob24sIGI2NERlY29kZX0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwicHlvZGlkZS0xLWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgLy8gRGVmYXVsdCBldmFsdWF0aW9uIGNvbmZpZ3VyYXRpb25cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oe1xuICAgIGlkOiBcInB5b2RpZGUtMS1jb250ZW50c1wiLFxuICAgIGVjaG86IHRydWUsXG4gICAgb3V0cHV0OiB0cnVlXG4gIH0sIGJsb2NrLmF0dHIpO1xuXG4gIC8vIEV2YWx1YXRlIHRoZSBwcm92aWRlZCBQeXRob24gY29kZVxuICBjb25zdCByZXN1bHQgPSBweW9kaWRlT2pzLnByb2Nlc3Moe2NvZGU6IGJsb2NrLmNvZGUsIG9wdGlvbnN9LCB7fSk7XG5cbiAgLy8gRWFybHkgeWllbGQgd2hpbGUgd2Ugd2FpdCBmb3IgdGhlIGZpcnN0IGV2YWx1YXRpb24gYW5kIHJlbmRlclxuICBpZiAob3B0aW9ucy5vdXRwdXQgJiYgIShcIjFcIiBpbiBweW9kaWRlT2pzLnJlbmRlcmVkT2pzKSkge1xuICAgIGNvbnN0IGNvbnRhaW5lciA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7XG4gICAgY29uc3Qgc3Bpbm5lciA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7XG5cbiAgICBpZiAob3B0aW9ucy5lY2hvKSB7XG4gICAgICAvLyBTaG93IG91dHB1dCBhcyBoaWdobGlnaHRlZCBzb3VyY2VcbiAgICAgIGNvbnN0IHByZUVsZW0gPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwicHJlXCIpO1xuICAgICAgY29udGFpbmVyLmNsYXNzTmFtZSA9IFwic291cmNlQ29kZVwiO1xuICAgICAgcHJlRWxlbS5jbGFzc05hbWUgPSBcInNvdXJjZUNvZGUgcHl0aG9uXCI7XG4gICAgICBwcmVFbGVtLmFwcGVuZENoaWxkKGhpZ2hsaWdodFB5dGhvbihibG9jay5jb2RlKSk7XG4gICAgICBzcGlubmVyLmNsYXNzTmFtZSA9IFwic3Bpbm5lci1ncm93IHNwaW5uZXItZ3Jvdy1zbSBtLTIgcG9zaXRpb24tYWJzb2x1dGUgdG9wLTAgZW5kLTBcIjtcbiAgICAgIHByZUVsZW0uYXBwZW5kQ2hpbGQoc3Bpbm5lcik7XG4gICAgICBjb250YWluZXIuYXBwZW5kQ2hpbGQocHJlRWxlbSk7XG4gICAgfSBlbHNlIHtcbiAgICAgIHNwaW5uZXIuY2xhc3NOYW1lID0gXCJzcGlubmVyLWJvcmRlciBzcGlubmVyLWJvcmRlci1zbVwiO1xuICAgICAgY29udGFpbmVyLmFwcGVuZENoaWxkKHNwaW5uZXIpO1xuICAgIH1cblxuICAgIHlpZWxkIGNvbnRhaW5lcjtcbiAgfVxuXG4gIHB5b2RpZGVPanMucmVuZGVyZWRPanNbXCIxXCJdID0gdHJ1ZTtcbiAgeWllbGQgYXdhaXQgcmVzdWx0O1xufVxuIn0seyJjZWxsTmFtZSI6InB5b2RpZGUtcHJlbHVkZSIsImlubGluZSI6ZmFsc2UsIm1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InB5b2RpZGVPanMgPSB7XG4gIGNvbnN0IHtcbiAgICBQeW9kaWRlRXZhbHVhdG9yLFxuICAgIFB5b2RpZGVFbnZpcm9ubWVudE1hbmFnZXIsXG4gICAgc2V0dXBQeXRob24sXG4gICAgc3RhcnRQeW9kaWRlV29ya2VyLFxuICAgIGI2NERlY29kZSxcbiAgICBjb2xsYXBzZVBhdGgsXG4gIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuXG4gIGNvbnN0IHN0YXR1c0NvbnRhaW5lciA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKFwiZXhlcmNpc2UtbG9hZGluZy1zdGF0dXNcIik7XG4gIGNvbnN0IGluZGljYXRvckNvbnRhaW5lciA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKFwiZXhlcmNpc2UtbG9hZGluZy1pbmRpY2F0b3JcIik7XG4gIGluZGljYXRvckNvbnRhaW5lci5jbGFzc0xpc3QucmVtb3ZlKFwiZC1ub25lXCIpO1xuXG4gIGxldCBzdGF0dXNUZXh0ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKVxuICBzdGF0dXNUZXh0LmNsYXNzTGlzdCA9IFwiZXhlcmNpc2UtbG9hZGluZy1kZXRhaWxzXCI7XG4gIHN0YXR1c1RleHQgPSBzdGF0dXNDb250YWluZXIuYXBwZW5kQ2hpbGQoc3RhdHVzVGV4dCk7XG4gIHN0YXR1c1RleHQudGV4dENvbnRlbnQgPSBgSW5pdGlhbGlzZWA7XG5cbiAgLy8gSG9pc3QgaW5kaWNhdG9yIG91dCBmcm9tIGZpbmFsIHNsaWRlIHdoZW4gcnVubmluZyB1bmRlciByZXZlYWxcbiAgY29uc3QgcmV2ZWFsU3RhdHVzID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcihcIi5yZXZlYWwgLmV4ZXJjaXNlLWxvYWRpbmctaW5kaWNhdG9yXCIpO1xuICBpZiAocmV2ZWFsU3RhdHVzKSB7XG4gICAgcmV2ZWFsU3RhdHVzLnJlbW92ZSgpO1xuICAgIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoXCIucmV2ZWFsID4gLnNsaWRlc1wiKS5hcHBlbmRDaGlsZChyZXZlYWxTdGF0dXMpO1xuICB9XG5cbiAgLy8gTWFrZSBhbnkgcmV2ZWFsIHNsaWRlcyB3aXRoIGxpdmUgY2VsbHMgc2Nyb2xsYWJsZVxuICBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKFwiLnJldmVhbCAuZXhlcmNpc2UtY2VsbFwiKS5mb3JFYWNoKChlbCkgPT4ge1xuICAgIGVsLmNsb3Nlc3QoJ3NlY3Rpb24uc2xpZGUnKS5jbGFzc0xpc3QuYWRkKFwic2Nyb2xsYWJsZVwiKTtcbiAgfSlcblxuICAvLyBQeW9kaWRlIHN1cHBsZW1lbnRhbCBkYXRhIGFuZCBvcHRpb25zXG4gIGNvbnN0IGRhdGFDb250ZW50ID0gZG9jdW1lbnQucXVlcnlTZWxlY3Rvcihgc2NyaXB0W3R5cGU9XFxcInB5b2RpZGUtZGF0YVxcXCJdYCkudGV4dENvbnRlbnQ7XG4gIGNvbnN0IGRhdGEgPSBKU09OLnBhcnNlKGI2NERlY29kZShkYXRhQ29udGVudCkpO1xuXG4gIC8vIEdyYWIgbGlzdCBvZiByZXNvdXJjZXMgdG8gYmUgZG93bmxvYWRlZFxuICBjb25zdCBmaWxlc0NvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwidmZzLWZpbGVcXFwiXWApLnRleHRDb250ZW50O1xuICBjb25zdCBmaWxlcyA9IEpTT04ucGFyc2UoYjY0RGVjb2RlKGZpbGVzQ29udGVudCkpO1xuXG4gIGxldCBweW9kaWRlUHJvbWlzZSA9IChhc3luYyAoKSA9PiB7XG4gICAgc3RhdHVzVGV4dC50ZXh0Q29udGVudCA9IGBEb3dubG9hZGluZyBQeW9kaWRlYDtcbiAgICBjb25zdCBweW9kaWRlID0gYXdhaXQgc3RhcnRQeW9kaWRlV29ya2VyKGRhdGEub3B0aW9ucyk7XG5cbiAgICBzdGF0dXNUZXh0LnRleHRDb250ZW50ID0gYERvd25sb2FkaW5nIHBhY2thZ2U6IG1pY3JvcGlwYDtcbiAgICBhd2FpdCBweW9kaWRlLmxvYWRQYWNrYWdlKFwibWljcm9waXBcIik7XG4gICAgY29uc3QgbWljcm9waXAgPSBhd2FpdCBweW9kaWRlLnB5aW1wb3J0KFwibWljcm9waXBcIik7XG4gICAgYXdhaXQgZGF0YS5wYWNrYWdlcy5wa2dzLm1hcCgocGtnKSA9PiAoKSA9PiB7XG4gICAgICBzdGF0dXNUZXh0LnRleHRDb250ZW50ID0gYERvd25sb2FkaW5nIHBhY2thZ2U6ICR7cGtnfWA7XG4gICAgICByZXR1cm4gbWljcm9waXAuaW5zdGFsbChwa2cpO1xuICAgIH0pLnJlZHVjZSgoY3VyLCBuZXh0KSA9PiBjdXIudGhlbihuZXh0KSwgUHJvbWlzZS5yZXNvbHZlKCkpO1xuICAgIGF3YWl0IG1pY3JvcGlwLmRlc3Ryb3koKTtcblxuICAgIC8vIERvd25sb2FkIGFuZCBpbnN0YWxsIHJlc291cmNlc1xuICAgIGF3YWl0IGZpbGVzLm1hcCgoZmlsZSkgPT4gYXN5bmMgKCkgPT4ge1xuICAgICAgY29uc3QgbmFtZSA9IGZpbGUuc3Vic3RyaW5nKGZpbGUubGFzdEluZGV4T2YoJy8nKSArIDEpO1xuICAgICAgc3RhdHVzVGV4dC50ZXh0Q29udGVudCA9IGBEb3dubG9hZGluZyByZXNvdXJjZTogJHtuYW1lfWA7XG4gICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKGZpbGUpO1xuICAgICAgaWYgKCFyZXNwb25zZS5vaykge1xuICAgICAgICB0aHJvdyBuZXcgRXJyb3IoYENhbid0IGRvd25sb2FkIFxcYCR7ZmlsZX1cXGAuIEVycm9yICR7cmVzcG9uc2Uuc3RhdHVzfTogXCIke3Jlc3BvbnNlLnN0YXR1c1RleHR9XCIuYCk7XG4gICAgICB9XG4gICAgICBjb25zdCBkYXRhID0gYXdhaXQgcmVzcG9uc2UuYXJyYXlCdWZmZXIoKTtcblxuICAgICAgLy8gU3RvcmUgVVJMcyBpbiB0aGUgY3dkIHdpdGhvdXQgYW55IHN1YmRpcmVjdG9yeSBzdHJ1Y3R1cmVcbiAgICAgIGlmIChmaWxlLmluY2x1ZGVzKFwiOi8vXCIpKSB7XG4gICAgICAgIGZpbGUgPSBuYW1lO1xuICAgICAgfVxuXG4gICAgICAvLyBDb2xsYXBzZSBoaWdoZXIgZGlyZWN0b3J5IHN0cnVjdHVyZVxuICAgICAgZmlsZSA9IGNvbGxhcHNlUGF0aChmaWxlKTtcblxuICAgICAgLy8gQ3JlYXRlIGRpcmVjdG9yeSB0cmVlLCBpZ25vcmluZyBcImRpcmVjdG9yeSBleGlzdHNcIiBWRlMgZXJyb3JzXG4gICAgICBjb25zdCBwYXJ0cyA9IGZpbGUuc3BsaXQoJy8nKS5zbGljZSgwLCAtMSk7XG4gICAgICBsZXQgcGF0aCA9ICcnO1xuICAgICAgd2hpbGUgKHBhcnRzLmxlbmd0aCA+IDApIHtcbiAgICAgICAgcGF0aCArPSBwYXJ0cy5zaGlmdCgpICsgJy8nO1xuICAgICAgICB0cnkge1xuICAgICAgICAgIGF3YWl0IHB5b2RpZGUuRlMubWtkaXIocGF0aCk7XG4gICAgICAgIH0gY2F0Y2ggKGUpIHtcbiAgICAgICAgICBpZiAoZS5uYW1lICE9PSBcIkVycm5vRXJyb3JcIikgdGhyb3cgZTtcbiAgICAgICAgICBpZiAoZS5lcnJubyAhPT0gMjApIHtcbiAgICAgICAgICAgIGNvbnN0IGVycm9yVGV4dFB0ciA9IGF3YWl0IHB5b2RpZGUuX21vZHVsZS5fc3RyZXJyb3IoZS5lcnJubyk7XG4gICAgICAgICAgICBjb25zdCBlcnJvclRleHQgPSBhd2FpdCBweW9kaWRlLl9tb2R1bGUuVVRGOFRvU3RyaW5nKGVycm9yVGV4dFB0cik7XG4gICAgICAgICAgICB0aHJvdyBuZXcgRXJyb3IoYEZpbGVzeXN0ZW0gRXJyb3IgJHtlLmVycm5vfSBcIiR7ZXJyb3JUZXh0fVwiLmApO1xuICAgICAgICAgIH1cbiAgICAgICAgfVxuICAgICAgfVxuXG4gICAgICAvLyBXcml0ZSB0aGlzIGZpbGUgdG8gdGhlIFZGU1xuICAgICAgdHJ5IHtcbiAgICAgICAgcmV0dXJuIGF3YWl0IHB5b2RpZGUuRlMud3JpdGVGaWxlKGZpbGUsIG5ldyBVaW50OEFycmF5KGRhdGEpKTtcbiAgICAgIH0gY2F0Y2ggKGUpIHtcbiAgICAgICAgaWYgKGUubmFtZSAhPT0gXCJFcnJub0Vycm9yXCIpIHRocm93IGU7XG4gICAgICAgIGNvbnN0IGVycm9yVGV4dFB0ciA9IGF3YWl0IHB5b2RpZGUuX21vZHVsZS5fc3RyZXJyb3IoZS5lcnJubyk7XG4gICAgICAgIGNvbnN0IGVycm9yVGV4dCA9IGF3YWl0IHB5b2RpZGUuX21vZHVsZS5VVEY4VG9TdHJpbmcoZXJyb3JUZXh0UHRyKTtcbiAgICAgICAgdGhyb3cgbmV3IEVycm9yKGBGaWxlc3lzdGVtIEVycm9yICR7ZS5lcnJub30gXCIke2Vycm9yVGV4dH1cIi5gKTtcbiAgICAgIH1cbiAgICB9KS5yZWR1Y2UoKGN1ciwgbmV4dCkgPT4gY3VyLnRoZW4obmV4dCksIFByb21pc2UucmVzb2x2ZSgpKTtcblxuICAgIHN0YXR1c1RleHQudGV4dENvbnRlbnQgPSBgUHlvZGlkZSBlbnZpcm9ubWVudCBzZXR1cGA7XG4gICAgYXdhaXQgc2V0dXBQeXRob24ocHlvZGlkZSk7XG5cbiAgICBzdGF0dXNUZXh0LnJlbW92ZSgpO1xuICAgIGlmIChzdGF0dXNDb250YWluZXIuY2hpbGRyZW4ubGVuZ3RoID09IDApIHtcbiAgICAgIHN0YXR1c0NvbnRhaW5lci5wYXJlbnROb2RlLnJlbW92ZSgpO1xuICAgIH1cbiAgICByZXR1cm4gcHlvZGlkZTtcbiAgfSkoKS5jYXRjaCgoZXJyKSA9PiB7XG4gICAgc3RhdHVzVGV4dC5zdHlsZS5jb2xvciA9IFwidmFyKC0tZXhlcmNpc2UtZWRpdG9yLWhsLWVyLCAjQUQwMDAwKVwiO1xuICAgIHN0YXR1c1RleHQudGV4dENvbnRlbnQgPSBlcnIubWVzc2FnZTtcbiAgICAvL2luZGljYXRvckNvbnRhaW5lci5xdWVyeVNlbGVjdG9yKFwiLnNwaW5uZXItZ3Jvd1wiKS5jbGFzc0xpc3QuYWRkKFwiZC1ub25lXCIpO1xuICAgIHRocm93IGVycjtcbiAgfSk7XG5cbiAgLy8gS2VlcCB0cmFjayBvZiBpbml0aWFsIE9KUyBibG9jayByZW5kZXJcbiAgY29uc3QgcmVuZGVyZWRPanMgPSB7fTtcblxuICBjb25zdCBwcm9jZXNzID0gYXN5bmMgKGNvbnRleHQsIGlucHV0cykgPT4ge1xuICAgIGNvbnN0IHB5b2RpZGUgPSBhd2FpdCBweW9kaWRlUHJvbWlzZTtcbiAgICBjb25zdCBldmFsdWF0b3IgPSBuZXcgUHlvZGlkZUV2YWx1YXRvcihweW9kaWRlLCBjb250ZXh0KTtcbiAgICBhd2FpdCBldmFsdWF0b3IucHJvY2VzcyhpbnB1dHMpO1xuICAgIHJldHVybiBldmFsdWF0b3IuY29udGFpbmVyO1xuICB9XG5cbiAgcmV0dXJuIHtcbiAgICBweW9kaWRlUHJvbWlzZSxcbiAgICByZW5kZXJlZE9qcyxcbiAgICBwcm9jZXNzLFxuICB9O1xufVxuIn1dfQ==
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+WyJfdG91ci9zb3VuZGluZ3MucHkiLCJfdG91ci9zcGVjdHJhLnB5Il0=
+</script>
+</section>
+
+</main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../modelling-tour";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+    const viewSource = window.document.getElementById('quarto-view-source') ||
+                       window.document.getElementById('quarto-code-tools-source');
+    if (viewSource) {
+      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
+      viewSource.addEventListener("click", function(e) {
+        if (sourceUrl) {
+          // rstudio viewer pane
+          if (/\bcapabilities=\b/.test(window.location)) {
+            window.open(sourceUrl);
+          } else {
+            window.location.href = sourceUrl;
+          }
+        } else {
+          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
+          modal.show();
+        }
+        return false;
+      });
+    }
+    function toggleCodeHandler(show) {
+      return function(e) {
+        const cellDetails = window.document.querySelectorAll(".cell details.code-fold");
+        for (let i=0; i<cellDetails.length; i++) {
+          const details = cellDetails[i];
+          if (show) {
+            details.open = true;
+          } else {
+            details.removeAttribute("open");
+          }
+        }
+        const cellCodeDivs = window.document.querySelectorAll(".cell div.sourceCode.cell-code");
+        const fromCls = show ? "hidden" : "unhidden";
+        const toCls = show ? "unhidden" : "hidden";
+        for (let i=0; i<cellCodeDivs.length; i++) {
+          const codeDiv = cellCodeDivs[i];
+          if (codeDiv.classList.contains(fromCls)) {
+            codeDiv.classList.remove(fromCls);
+            codeDiv.classList.add(toCls);
+          } 
+        }
+        return false;
+      }
+    }
+    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
+    if (hideAllCode) {
+      hideAllCode.addEventListener("click", toggleCodeHandler(false));
+    }
+    const showAllCode = window.document.getElementById("quarto-show-all-code");
+    if (showAllCode) {
+      showAllCode.addEventListener("click", toggleCodeHandler(true));
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Water vapour, and the limit"</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span><span class="co"> live-html</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="an">engine:</span><span class="co"> jupyter</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="an">pyodide:</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">  packages:</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co">    # Installed by micropip at document setup, before any cell runs; pinned to</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co">    # the released version this page was written against.</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="co">    - "climt==0.31.0"</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="co">    # A transitive dependency of climt, named explicitly because these pages</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co">    # rely on it — see page 4's craft callout for why unyt and not numpy.</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co">    - "unyt"</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="co">  resources:</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="co">    # Fetched into the Pyodide filesystem at document setup. The same files</span></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="co">    # tests/test_modelling_tour.py imports natively — see page 1 for the</span></span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="co">    # mechanism and docs/_quarto.yml `project: resources:` for why they ship.</span></span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="co">    - _tour/soundings.py</span></span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="co">    - _tour/spectra.py</span></span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>{{&lt; include ../_includes/climt-live-boot.qmd &gt;}}</span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>::: {.callout-tip}</span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a><span class="fu">## Where this fits</span></span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>Chapter 4 lists the feedbacks that turn a forcing into a temperature change, and</span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>puts water vapour at the top: warm the air and it holds more of the strongest</span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>greenhouse gas there is, which warms it further. The notes name the mechanism</span>
+<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a>and give it a sign. They cannot give it a number, because the number is an</span>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a>integral over a spectrum.</span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>Page 5 measured the forcing. This page measures the feedback, by the only method</span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>available to you: compute the OLR twice, once letting the moisture respond and</span>
+<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a>once forbidding it, and look at the gap.</span>
+<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a>Then it keeps going. Follow the same feedback past the temperatures Earth</span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a>actually reaches and it stops behaving like a feedback at all — the OLR simply</span>
+<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a>refuses to rise. That ceiling is the **Simpson–Nakajima limit**, and it is the</span>
+<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a>reason Venus has no oceans.</span>
+<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a><span class="fu">## Two curves, one column</span></span>
+<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a>The column is the one pages 1 to 3 and 5 used: a 6.5 K km⁻¹ troposphere under an</span>
+<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a>isothermal 200 K stratosphere. The surface temperature is the knob, and it is</span>
+<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a>turned twice.</span>
+<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a>On the **fixed relative humidity** run, <span class="in">`lapse_rate_sounding`</span> recomputes the</span>
+<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a>humidity at each surface temperature, so a warmer column is a moister one — that</span>
+<span id="cb2-50"><a href="#cb2-50" aria-hidden="true" tabindex="-1"></a>is Clausius–Clapeyron doing its work. On the **fixed specific humidity** run the</span>
+<span id="cb2-51"><a href="#cb2-51" aria-hidden="true" tabindex="-1"></a>moisture is pinned to the 288 K profile and never allowed to respond. Nothing</span>
+<span id="cb2-52"><a href="#cb2-52" aria-hidden="true" tabindex="-1"></a>else differs between the two.</span>
+<span id="cb2-53"><a href="#cb2-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-56"><a href="#cb2-56" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-57"><a href="#cb2-57" aria-hidden="true" tabindex="-1"></a><span class="co">#| autorun: true</span></span>
+<span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sys</span>
+<span id="cb2-59"><a href="#cb2-59" aria-hidden="true" tabindex="-1"></a>sys.path.insert(<span class="dv">0</span>, <span class="st">"_tour"</span>)   <span class="co"># helper modules, served alongside this page</span></span>
+<span id="cb2-60"><a href="#cb2-60" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-61"><a href="#cb2-61" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb2-62"><a href="#cb2-62" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb2-63"><a href="#cb2-63" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sympl, climt</span>
+<span id="cb2-64"><a href="#cb2-64" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> climt <span class="im">import</span> (CorkLongwaveRadiation, CorkShortwaveRadiation,</span>
+<span id="cb2-65"><a href="#cb2-65" aria-hidden="true" tabindex="-1"></a>                   get_default_state, get_grid)</span>
+<span id="cb2-66"><a href="#cb2-66" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-67"><a href="#cb2-67" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> soundings <span class="im">import</span> lapse_rate_sounding, apply_sounding</span>
+<span id="cb2-68"><a href="#cb2-68" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> spectra <span class="im">import</span> (band_centres, band_limits_of, brightness_temperature,</span>
+<span id="cb2-69"><a href="#cb2-69" aria-hidden="true" tabindex="-1"></a>                     spectral_olr)</span>
+<span id="cb2-70"><a href="#cb2-70" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-71"><a href="#cb2-71" aria-hidden="true" tabindex="-1"></a>sympl.set_backend(climt.UnytBackend())</span>
+<span id="cb2-72"><a href="#cb2-72" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-73"><a href="#cb2-73" aria-hidden="true" tabindex="-1"></a>lw <span class="op">=</span> CorkLongwaveRadiation(optics<span class="op">=</span><span class="st">"correlated_k"</span>, table<span class="op">=</span><span class="st">"earth_low_res_lw"</span>)</span>
+<span id="cb2-74"><a href="#cb2-74" aria-hidden="true" tabindex="-1"></a>sw <span class="op">=</span> CorkShortwaveRadiation(optics<span class="op">=</span><span class="st">"correlated_k"</span>, table<span class="op">=</span><span class="st">"earth_low_res_sw"</span>)</span>
+<span id="cb2-75"><a href="#cb2-75" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> get_default_state([lw, sw], grid_state<span class="op">=</span>get_grid(nx<span class="op">=</span><span class="dv">1</span>, ny<span class="op">=</span><span class="dv">1</span>, nz<span class="op">=</span><span class="dv">40</span>))</span>
+<span id="cb2-76"><a href="#cb2-76" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-77"><a href="#cb2-77" aria-hidden="true" tabindex="-1"></a>p <span class="op">=</span> state[<span class="st">"air_pressure"</span>].values[:, <span class="dv">0</span>, <span class="dv">0</span>]</span>
+<span id="cb2-78"><a href="#cb2-78" aria-hidden="true" tabindex="-1"></a>ps <span class="op">=</span> <span class="bu">float</span>(state[<span class="st">"surface_air_pressure"</span>].values.ravel()[<span class="dv">0</span>])</span>
+<span id="cb2-79"><a href="#cb2-79" aria-hidden="true" tabindex="-1"></a>limits <span class="op">=</span> band_limits_of(lw)</span>
+<span id="cb2-80"><a href="#cb2-80" aria-hidden="true" tabindex="-1"></a>nu <span class="op">=</span> band_centres(limits)</span>
+<span id="cb2-81"><a href="#cb2-81" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-82"><a href="#cb2-82" aria-hidden="true" tabindex="-1"></a><span class="co"># The reference moisture the "fixed q" branch is frozen at.</span></span>
+<span id="cb2-83"><a href="#cb2-83" aria-hidden="true" tabindex="-1"></a>_, Q_REF <span class="op">=</span> lapse_rate_sounding(p, ps, T_surf<span class="op">=</span><span class="fl">288.0</span>, rh<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb2-84"><a href="#cb2-84" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-85"><a href="#cb2-85" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-86"><a href="#cb2-86" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> olr_at(T_surf, rh<span class="op">=</span><span class="fl">0.8</span>, humidity<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb2-87"><a href="#cb2-87" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""OLR in W/m2 for this column at a prescribed surface temperature.</span></span>
+<span id="cb2-88"><a href="#cb2-88" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-89"><a href="#cb2-89" aria-hidden="true" tabindex="-1"></a><span class="co">    Pass humidity=Q_REF to hold the moisture fixed while the column warms.</span></span>
+<span id="cb2-90"><a href="#cb2-90" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
+<span id="cb2-91"><a href="#cb2-91" aria-hidden="true" tabindex="-1"></a>    T, q <span class="op">=</span> lapse_rate_sounding(p, ps, T_surf<span class="op">=</span>T_surf, rh<span class="op">=</span>rh)</span>
+<span id="cb2-92"><a href="#cb2-92" aria-hidden="true" tabindex="-1"></a>    apply_sounding(state, T, q <span class="cf">if</span> humidity <span class="kw">is</span> <span class="va">None</span> <span class="cf">else</span> humidity, T_surf<span class="op">=</span>T_surf)</span>
+<span id="cb2-93"><a href="#cb2-93" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">float</span>(lw(state)[<span class="dv">1</span>][<span class="st">"upwelling_longwave_flux_in_air"</span>].values[<span class="op">-</span><span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">0</span>])</span>
+<span id="cb2-94"><a href="#cb2-94" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-95"><a href="#cb2-95" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-96"><a href="#cb2-96" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span><span class="bu">len</span>(p)<span class="sc">}</span><span class="ss"> levels, </span><span class="sc">{</span>ps<span class="op">/</span><span class="dv">100</span><span class="sc">:.0f}</span><span class="ss"> hPa surface"</span>)</span>
+<span id="cb2-97"><a href="#cb2-97" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"OLR at 288 K, RH = 80%: </span><span class="sc">{</span>olr_at(<span class="fl">288.0</span>)<span class="sc">:.2f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-98"><a href="#cb2-98" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-99"><a href="#cb2-99" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-102"><a href="#cb2-102" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-103"><a href="#cb2-103" aria-hidden="true" tabindex="-1"></a>T_s <span class="op">=</span> np.linspace(<span class="fl">280.0</span>, <span class="fl">310.0</span>, <span class="dv">8</span>)</span>
+<span id="cb2-104"><a href="#cb2-104" aria-hidden="true" tabindex="-1"></a>olr_rh <span class="op">=</span> np.array([olr_at(t) <span class="cf">for</span> t <span class="kw">in</span> T_s])                   <span class="co"># moisture responds</span></span>
+<span id="cb2-105"><a href="#cb2-105" aria-hidden="true" tabindex="-1"></a>olr_q <span class="op">=</span> np.array([olr_at(t, humidity<span class="op">=</span>Q_REF) <span class="cf">for</span> t <span class="kw">in</span> T_s])    <span class="co"># moisture frozen</span></span>
+<span id="cb2-106"><a href="#cb2-106" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-107"><a href="#cb2-107" aria-hidden="true" tabindex="-1"></a>slope_rh <span class="op">=</span> np.polyfit(T_s, olr_rh, <span class="dv">1</span>)[<span class="dv">0</span>]</span>
+<span id="cb2-108"><a href="#cb2-108" aria-hidden="true" tabindex="-1"></a>slope_q <span class="op">=</span> np.polyfit(T_s, olr_q, <span class="dv">1</span>)[<span class="dv">0</span>]</span>
+<span id="cb2-109"><a href="#cb2-109" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-110"><a href="#cb2-110" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">5</span>))</span>
+<span id="cb2-111"><a href="#cb2-111" aria-hidden="true" tabindex="-1"></a>ax.fill_between(T_s, olr_rh, olr_q, where<span class="op">=</span>olr_q <span class="op">&gt;=</span> olr_rh,</span>
+<span id="cb2-112"><a href="#cb2-112" aria-hidden="true" tabindex="-1"></a>                color<span class="op">=</span><span class="st">"#4dabf7"</span>, alpha<span class="op">=</span><span class="fl">0.25</span>, label<span class="op">=</span><span class="st">"the water vapour feedback"</span>)</span>
+<span id="cb2-113"><a href="#cb2-113" aria-hidden="true" tabindex="-1"></a>ax.plot(T_s, olr_q, <span class="st">"o-"</span>, color<span class="op">=</span><span class="st">"#343a40"</span>, lw<span class="op">=</span><span class="dv">2</span>, ms<span class="op">=</span><span class="dv">5</span>,</span>
+<span id="cb2-114"><a href="#cb2-114" aria-hidden="true" tabindex="-1"></a>        label<span class="op">=</span><span class="ss">f"fixed $q$   </span><span class="sc">{</span>slope_q<span class="sc">:.2f}</span><span class="ss"> W m$^</span><span class="ch">{{</span><span class="ss">-2</span><span class="ch">}}</span><span class="ss">$ K$^</span><span class="ch">{{</span><span class="ss">-1</span><span class="ch">}}</span><span class="ss">$"</span>)</span>
+<span id="cb2-115"><a href="#cb2-115" aria-hidden="true" tabindex="-1"></a>ax.plot(T_s, olr_rh, <span class="st">"o-"</span>, color<span class="op">=</span><span class="st">"#1c7ed6"</span>, lw<span class="op">=</span><span class="dv">2</span>, ms<span class="op">=</span><span class="dv">5</span>,</span>
+<span id="cb2-116"><a href="#cb2-116" aria-hidden="true" tabindex="-1"></a>        label<span class="op">=</span><span class="ss">f"fixed RH  </span><span class="sc">{</span>slope_rh<span class="sc">:.2f}</span><span class="ss"> W m$^</span><span class="ch">{{</span><span class="ss">-2</span><span class="ch">}}</span><span class="ss">$ K$^</span><span class="ch">{{</span><span class="ss">-1</span><span class="ch">}}</span><span class="ss">$"</span>)</span>
+<span id="cb2-117"><a href="#cb2-117" aria-hidden="true" tabindex="-1"></a>ax.<span class="bu">set</span>(xlabel<span class="op">=</span><span class="st">"surface temperature (K)"</span>, ylabel<span class="op">=</span><span class="st">"OLR (W m$^{-2}$)"</span>)</span>
+<span id="cb2-118"><a href="#cb2-118" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"The same warming, with and without a moisture response"</span>)</span>
+<span id="cb2-119"><a href="#cb2-119" aria-hidden="true" tabindex="-1"></a>ax.grid(alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
+<span id="cb2-120"><a href="#cb2-120" aria-hidden="true" tabindex="-1"></a>ax.legend(fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb2-121"><a href="#cb2-121" aria-hidden="true" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb2-122"><a href="#cb2-122" aria-hidden="true" tabindex="-1"></a>plt.show()</span>
+<span id="cb2-123"><a href="#cb2-123" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-124"><a href="#cb2-124" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"dOLR/dTs, moisture frozen    : </span><span class="sc">{</span>slope_q<span class="sc">:.3f}</span><span class="ss"> W/m2/K"</span>)</span>
+<span id="cb2-125"><a href="#cb2-125" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"dOLR/dTs, moisture responding: </span><span class="sc">{</span>slope_rh<span class="sc">:.3f}</span><span class="ss"> W/m2/K"</span>)</span>
+<span id="cb2-126"><a href="#cb2-126" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"water vapour feedback        : </span><span class="sc">{</span>slope_q <span class="op">-</span> slope_rh<span class="sc">:.3f}</span><span class="ss"> W/m2/K"</span>)</span>
+<span id="cb2-127"><a href="#cb2-127" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"gap at 310 K                 : </span><span class="sc">{</span>olr_q[<span class="op">-</span><span class="dv">1</span>] <span class="op">-</span> olr_rh[<span class="op">-</span><span class="dv">1</span>]<span class="sc">:.2f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-128"><a href="#cb2-128" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-129"><a href="#cb2-129" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-130"><a href="#cb2-130" aria-hidden="true" tabindex="-1"></a>::: {.callout-note collapse="true"}</span>
+<span id="cb2-131"><a href="#cb2-131" aria-hidden="true" tabindex="-1"></a><span class="fu">## If the live cell did not run</span></span>
+<span id="cb2-132"><a href="#cb2-132" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-133"><a href="#cb2-133" aria-hidden="true" tabindex="-1"></a>![OLR against surface temperature with the moisture frozen and with it</span>
+<span id="cb2-134"><a href="#cb2-134" aria-hidden="true" tabindex="-1"></a>responding: the gap between them is the water vapour</span>
+<span id="cb2-135"><a href="#cb2-135" aria-hidden="true" tabindex="-1"></a>feedback.](_artifacts/06-feedback.png)</span>
+<span id="cb2-136"><a href="#cb2-136" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-137"><a href="#cb2-137" aria-hidden="true" tabindex="-1"></a>This is the figure the cell above produces. Live cells need WebAssembly; if your</span>
+<span id="cb2-138"><a href="#cb2-138" aria-hidden="true" tabindex="-1"></a>browser blocks it, the static version is here.</span>
+<span id="cb2-139"><a href="#cb2-139" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-140"><a href="#cb2-140" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-141"><a href="#cb2-141" aria-hidden="true" tabindex="-1"></a><span class="fu">## Reading the gap</span></span>
+<span id="cb2-142"><a href="#cb2-142" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-143"><a href="#cb2-143" aria-hidden="true" tabindex="-1"></a>The frozen-moisture curve climbs at **3.52 W m⁻² K⁻¹**. That is the quantity the</span>
+<span id="cb2-144"><a href="#cb2-144" aria-hidden="true" tabindex="-1"></a>notes quote as <span class="in">`λ ≈ −3.3 W m⁻² K⁻¹`</span>, and you have now computed it rather than</span>
+<span id="cb2-145"><a href="#cb2-145" aria-hidden="true" tabindex="-1"></a>been told it. (It is well below the bare-surface <span class="in">`4σT³ = 5.42`</span> because the</span>
+<span id="cb2-146"><a href="#cb2-146" aria-hidden="true" tabindex="-1"></a>atmosphere warms along with the surface, so the greenhouse effect strengthens</span>
+<span id="cb2-147"><a href="#cb2-147" aria-hidden="true" tabindex="-1"></a>even with the moisture held still.)</span>
+<span id="cb2-148"><a href="#cb2-148" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-149"><a href="#cb2-149" aria-hidden="true" tabindex="-1"></a>Calling it "the Planck response" is a small abuse worth naming, because it is the</span>
+<span id="cb2-150"><a href="#cb2-150" aria-hidden="true" tabindex="-1"></a>same abuse the notes make. A pure Planck response warms every level by the same</span>
+<span id="cb2-151"><a href="#cb2-151" aria-hidden="true" tabindex="-1"></a>amount. This sounding does not: <span class="in">`lapse_rate_sounding`</span> builds</span>
+<span id="cb2-152"><a href="#cb2-152" aria-hidden="true" tabindex="-1"></a><span class="in">`T(p) = T_surf (p/p_s)^(R Γ/g)`</span>, so a 1 K surface warming reaches the upper</span>
+<span id="cb2-153"><a href="#cb2-153" aria-hidden="true" tabindex="-1"></a>troposphere as only <span class="in">`(p/p_s)^0.19`</span> of a kelvin — and not at all in the</span>
+<span id="cb2-154"><a href="#cb2-154" aria-hidden="true" tabindex="-1"></a>stratosphere, which is pinned at <span class="in">`T_strat`</span>. What you have measured is therefore</span>
+<span id="cb2-155"><a href="#cb2-155" aria-hidden="true" tabindex="-1"></a>the Planck response *plus* an implicit lapse-rate feedback. That is why one</span>
+<span id="cb2-156"><a href="#cb2-156" aria-hidden="true" tabindex="-1"></a>number can stand in for both in the notes' energy balance; it is also why you</span>
+<span id="cb2-157"><a href="#cb2-157" aria-hidden="true" tabindex="-1"></a>should know which one you are holding when you use it.</span>
+<span id="cb2-158"><a href="#cb2-158" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-159"><a href="#cb2-159" aria-hidden="true" tabindex="-1"></a>Let the moisture respond and the same warming yields only **1.30 W m⁻² K⁻¹**.</span>
+<span id="cb2-160"><a href="#cb2-160" aria-hidden="true" tabindex="-1"></a>The difference, **2.22 W m⁻² K⁻¹**, is the water vapour feedback. It is a</span>
+<span id="cb2-161"><a href="#cb2-161" aria-hidden="true" tabindex="-1"></a>positive feedback in the precise sense that matters: it *subtracts* from the</span>
+<span id="cb2-162"><a href="#cb2-162" aria-hidden="true" tabindex="-1"></a>rate at which the planet can shed heat, so a given forcing must be paid for with</span>
+<span id="cb2-163"><a href="#cb2-163" aria-hidden="true" tabindex="-1"></a>more warming.</span>
+<span id="cb2-164"><a href="#cb2-164" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-165"><a href="#cb2-165" aria-hidden="true" tabindex="-1"></a>Notice where the two curves cross — at 288 K, and by construction, because</span>
+<span id="cb2-166"><a href="#cb2-166" aria-hidden="true" tabindex="-1"></a>that is the temperature the frozen profile was frozen at. Below it the "fixed</span>
+<span id="cb2-167"><a href="#cb2-167" aria-hidden="true" tabindex="-1"></a>q" column is the *moister* of the two and radiates less. The feedback is not</span>
+<span id="cb2-168"><a href="#cb2-168" aria-hidden="true" tabindex="-1"></a>the gap at any one temperature; it is the difference in slope. The shading is a</span>
+<span id="cb2-169"><a href="#cb2-169" aria-hidden="true" tabindex="-1"></a>picture of an integral, not of a quantity.</span>
+<span id="cb2-170"><a href="#cb2-170" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-171"><a href="#cb2-171" aria-hidden="true" tabindex="-1"></a>Now carry the number into page 5's arithmetic. Chapter 4 divides a forcing by a</span>
+<span id="cb2-172"><a href="#cb2-172" aria-hidden="true" tabindex="-1"></a>feedback parameter, and page 5 measured the forcing for a CO₂ doubling as</span>
+<span id="cb2-173"><a href="#cb2-173" aria-hidden="true" tabindex="-1"></a>3.58 W m⁻²:</span>
+<span id="cb2-174"><a href="#cb2-174" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-175"><a href="#cb2-175" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="pp">|</span> λ (W m⁻² K⁻¹) <span class="pp">|</span> ΔT per doubling <span class="pp">|</span></span>
+<span id="cb2-176"><a href="#cb2-176" aria-hidden="true" tabindex="-1"></a><span class="pp">|---|---|---|</span></span>
+<span id="cb2-177"><a href="#cb2-177" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Planck response only (page 5's answer) <span class="pp">|</span> 3.52 <span class="pp">|</span> 1.02 K <span class="pp">|</span></span>
+<span id="cb2-178"><a href="#cb2-178" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Planck + water vapour <span class="pp">|</span> 1.30 <span class="pp">|</span> **2.76 K** <span class="pp">|</span></span>
+<span id="cb2-179"><a href="#cb2-179" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-180"><a href="#cb2-180" aria-hidden="true" tabindex="-1"></a>Page 5 ended on 1.0 K and the observation that the real answer is nearer 3 K.</span>
+<span id="cb2-181"><a href="#cb2-181" aria-hidden="true" tabindex="-1"></a>One feedback, computed on one column with no clouds and no ice, closes most of</span>
+<span id="cb2-182"><a href="#cb2-182" aria-hidden="true" tabindex="-1"></a>that gap. This is the single largest reason climate sensitivity is not a</span>
+<span id="cb2-183"><a href="#cb2-183" aria-hidden="true" tabindex="-1"></a>textbook exercise in blackbody radiation.</span>
+<span id="cb2-184"><a href="#cb2-184" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-185"><a href="#cb2-185" aria-hidden="true" tabindex="-1"></a>Two honest caveats, both of which matter. The lapse rate is held at 6.5 K km⁻¹</span>
+<span id="cb2-186"><a href="#cb2-186" aria-hidden="true" tabindex="-1"></a>throughout, so this is a *fixed-lapse-rate* water vapour feedback; letting the</span>
+<span id="cb2-187"><a href="#cb2-187" aria-hidden="true" tabindex="-1"></a>troposphere warm more aloft than at the surface would claw back roughly a third</span>
+<span id="cb2-188"><a href="#cb2-188" aria-hidden="true" tabindex="-1"></a>of it. And there are no clouds anywhere on this page.</span>
+<span id="cb2-189"><a href="#cb2-189" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-190"><a href="#cb2-190" aria-hidden="true" tabindex="-1"></a><span class="fu">## Why the curve is so nearly straight — and where it stops being</span></span>
+<span id="cb2-191"><a href="#cb2-191" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-192"><a href="#cb2-192" aria-hidden="true" tabindex="-1"></a>Over 280–310 K the fixed-RH OLR looks close to linear, and that near-linearity</span>
+<span id="cb2-193"><a href="#cb2-193" aria-hidden="true" tabindex="-1"></a>is what makes a single feedback parameter a sensible thing to quote at all. It</span>
+<span id="cb2-194"><a href="#cb2-194" aria-hidden="true" tabindex="-1"></a>survives because of the window. Pages 1 and 2 showed 800–1180 cm⁻¹ radiating</span>
+<span id="cb2-195"><a href="#cb2-195" aria-hidden="true" tabindex="-1"></a>from within a few kilometres of the ground; while it stays open it tracks the</span>
+<span id="cb2-196"><a href="#cb2-196" aria-hidden="true" tabindex="-1"></a>surface temperature faithfully, holding the whole curve up even as the rest of</span>
+<span id="cb2-197"><a href="#cb2-197" aria-hidden="true" tabindex="-1"></a>the spectrum saturates.</span>
+<span id="cb2-198"><a href="#cb2-198" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-199"><a href="#cb2-199" aria-hidden="true" tabindex="-1"></a>So push until the window shuts. Take the column to 100% relative humidity — the</span>
+<span id="cb2-200"><a href="#cb2-200" aria-hidden="true" tabindex="-1"></a>most feedback-prone case there is — and run it from 280 K to 350 K.</span>
+<span id="cb2-201"><a href="#cb2-201" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-204"><a href="#cb2-204" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-205"><a href="#cb2-205" aria-hidden="true" tabindex="-1"></a>T_hot <span class="op">=</span> np.arange(<span class="fl">280.0</span>, <span class="fl">351.0</span>, <span class="fl">5.0</span>)</span>
+<span id="cb2-206"><a href="#cb2-206" aria-hidden="true" tabindex="-1"></a>olr_hot, band_hot, tau_hot <span class="op">=</span> [], [], []</span>
+<span id="cb2-207"><a href="#cb2-207" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-208"><a href="#cb2-208" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> T_hot:</span>
+<span id="cb2-209"><a href="#cb2-209" aria-hidden="true" tabindex="-1"></a>    T, q <span class="op">=</span> lapse_rate_sounding(p, ps, T_surf<span class="op">=</span>t, rh<span class="op">=</span><span class="fl">1.0</span>)</span>
+<span id="cb2-210"><a href="#cb2-210" aria-hidden="true" tabindex="-1"></a>    apply_sounding(state, T, q, T_surf<span class="op">=</span>t)</span>
+<span id="cb2-211"><a href="#cb2-211" aria-hidden="true" tabindex="-1"></a>    _, d <span class="op">=</span> lw(state)</span>
+<span id="cb2-212"><a href="#cb2-212" aria-hidden="true" tabindex="-1"></a>    olr_hot.append(<span class="bu">float</span>(d[<span class="st">"upwelling_longwave_flux_in_air"</span>].values[<span class="op">-</span><span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">0</span>]))</span>
+<span id="cb2-213"><a href="#cb2-213" aria-hidden="true" tabindex="-1"></a>    ob, fd <span class="op">=</span> spectral_olr(d, limits)</span>
+<span id="cb2-214"><a href="#cb2-214" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Both of these allocate: brightness_temperature builds a new array, and</span></span>
+<span id="cb2-215"><a href="#cb2-215" aria-hidden="true" tabindex="-1"></a>    <span class="co"># .sum(axis=0) does too. Page 5's craft callout explains why that matters --</span></span>
+<span id="cb2-216"><a href="#cb2-216" aria-hidden="true" tabindex="-1"></a>    <span class="co"># stashing `d` itself would give you the last iteration's numbers fifteen</span></span>
+<span id="cb2-217"><a href="#cb2-217" aria-hidden="true" tabindex="-1"></a>    <span class="co"># times over, because the arrays inside it are the component's own buffers.</span></span>
+<span id="cb2-218"><a href="#cb2-218" aria-hidden="true" tabindex="-1"></a>    band_hot.append(brightness_temperature(fd, nu))</span>
+<span id="cb2-219"><a href="#cb2-219" aria-hidden="true" tabindex="-1"></a>    tau_hot.append(d[<span class="st">"longwave_optical_depth_per_band"</span>].values[:, <span class="dv">0</span>, <span class="dv">0</span>, :]</span>
+<span id="cb2-220"><a href="#cb2-220" aria-hidden="true" tabindex="-1"></a>                   .<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">0</span>))</span>
+<span id="cb2-221"><a href="#cb2-221" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-222"><a href="#cb2-222" aria-hidden="true" tabindex="-1"></a>olr_hot <span class="op">=</span> np.array(olr_hot)</span>
+<span id="cb2-223"><a href="#cb2-223" aria-hidden="true" tabindex="-1"></a>band_hot <span class="op">=</span> np.array(band_hot)</span>
+<span id="cb2-224"><a href="#cb2-224" aria-hidden="true" tabindex="-1"></a>tau_hot <span class="op">=</span> np.array(tau_hot)</span>
+<span id="cb2-225"><a href="#cb2-225" aria-hidden="true" tabindex="-1"></a>sigma <span class="op">=</span> <span class="fl">5.670374419e-8</span></span>
+<span id="cb2-226"><a href="#cb2-226" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-227"><a href="#cb2-227" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">5</span>))</span>
+<span id="cb2-228"><a href="#cb2-228" aria-hidden="true" tabindex="-1"></a>ax.plot(T_hot, sigma <span class="op">*</span> T_hot <span class="op">**</span> <span class="dv">4</span>, <span class="st">"--"</span>, color<span class="op">=</span><span class="st">"0.6"</span>, lw<span class="op">=</span><span class="fl">1.5</span>,</span>
+<span id="cb2-229"><a href="#cb2-229" aria-hidden="true" tabindex="-1"></a>        label<span class="op">=</span><span class="st">"$</span><span class="ch">\\</span><span class="st">sigma T_s^4$ — no atmosphere"</span>)</span>
+<span id="cb2-230"><a href="#cb2-230" aria-hidden="true" tabindex="-1"></a>ax.plot(T_hot, olr_hot, <span class="st">"o-"</span>, color<span class="op">=</span><span class="st">"#c92a2a"</span>, lw<span class="op">=</span><span class="fl">2.2</span>, ms<span class="op">=</span><span class="dv">5</span>,</span>
+<span id="cb2-231"><a href="#cb2-231" aria-hidden="true" tabindex="-1"></a>        label<span class="op">=</span><span class="st">"OLR, saturated column"</span>)</span>
+<span id="cb2-232"><a href="#cb2-232" aria-hidden="true" tabindex="-1"></a>ax.axhline(olr_hot.<span class="bu">max</span>(), color<span class="op">=</span><span class="st">"#c92a2a"</span>, ls<span class="op">=</span><span class="st">":"</span>, lw<span class="op">=</span><span class="fl">1.2</span>)</span>
+<span id="cb2-233"><a href="#cb2-233" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="ss">f"the ceiling: </span><span class="sc">{</span>olr_hot<span class="sc">.</span><span class="bu">max</span>()<span class="sc">:.0f}</span><span class="ss"> W m$^</span><span class="ch">{{</span><span class="ss">-2</span><span class="ch">}}</span><span class="ss">$"</span>,</span>
+<span id="cb2-234"><a href="#cb2-234" aria-hidden="true" tabindex="-1"></a>            xy<span class="op">=</span>(<span class="fl">0.05</span>, <span class="fl">0.145</span>), xycoords<span class="op">=</span><span class="st">"axes fraction"</span>,</span>
+<span id="cb2-235"><a href="#cb2-235" aria-hidden="true" tabindex="-1"></a>            fontsize<span class="op">=</span><span class="dv">9</span>, color<span class="op">=</span><span class="st">"#c92a2a"</span>)</span>
+<span id="cb2-236"><a href="#cb2-236" aria-hidden="true" tabindex="-1"></a>ax.<span class="bu">set</span>(xlabel<span class="op">=</span><span class="st">"surface temperature (K)"</span>, ylabel<span class="op">=</span><span class="st">"OLR (W m$^{-2}$)"</span>)</span>
+<span id="cb2-237"><a href="#cb2-237" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"A planet trying, and failing, to radiate its way out"</span>)</span>
+<span id="cb2-238"><a href="#cb2-238" aria-hidden="true" tabindex="-1"></a>ax.grid(alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
+<span id="cb2-239"><a href="#cb2-239" aria-hidden="true" tabindex="-1"></a>ax.legend(fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb2-240"><a href="#cb2-240" aria-hidden="true" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb2-241"><a href="#cb2-241" aria-hidden="true" tabindex="-1"></a>plt.show()</span>
+<span id="cb2-242"><a href="#cb2-242" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-243"><a href="#cb2-243" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"      Ts     OLR    dOLR/dTs   sigma*Ts^4"</span>)</span>
+<span id="cb2-244"><a href="#cb2-244" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i, t <span class="kw">in</span> <span class="bu">enumerate</span>(T_hot):</span>
+<span id="cb2-245"><a href="#cb2-245" aria-hidden="true" tabindex="-1"></a>    d_olr <span class="op">=</span> <span class="st">""</span> <span class="cf">if</span> i <span class="op">==</span> <span class="dv">0</span> <span class="cf">else</span> <span class="ss">f"</span><span class="sc">{</span>(olr_hot[i] <span class="op">-</span> olr_hot[i<span class="op">-</span><span class="dv">1</span>]) <span class="op">/</span> <span class="dv">5</span><span class="sc">:8.3f}</span><span class="ss">"</span></span>
+<span id="cb2-246"><a href="#cb2-246" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"  </span><span class="sc">{</span>t<span class="sc">:6.0f}</span><span class="ss">  </span><span class="sc">{</span>olr_hot[i]<span class="sc">:7.2f}</span><span class="ss">  </span><span class="sc">{</span>d_olr<span class="sc">:&gt;8}</span><span class="ss">    </span><span class="sc">{</span>sigma <span class="op">*</span> t<span class="op">**</span><span class="dv">4</span><span class="sc">:7.1f}</span><span class="ss">"</span>)</span>
+<span id="cb2-247"><a href="#cb2-247" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-248"><a href="#cb2-248" aria-hidden="true" tabindex="-1"></a>hot <span class="op">=</span> T_hot <span class="op">&gt;=</span> <span class="fl">310.0</span></span>
+<span id="cb2-249"><a href="#cb2-249" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="ch">\n</span><span class="ss">total rise, 280 -&gt; 350 K : </span><span class="sc">{</span>olr_hot[<span class="op">-</span><span class="dv">1</span>] <span class="op">-</span> olr_hot[<span class="dv">0</span>]<span class="sc">:.2f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-250"><a href="#cb2-250" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"  a bare surface would gain </span><span class="sc">{</span>sigma <span class="op">*</span> (<span class="dv">350</span><span class="op">**</span><span class="dv">4</span> <span class="op">-</span> <span class="dv">280</span><span class="op">**</span><span class="dv">4</span>)<span class="sc">:.0f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-251"><a href="#cb2-251" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"mean dOLR/dTs over 310-350 K: "</span></span>
+<span id="cb2-252"><a href="#cb2-252" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f"</span><span class="sc">{</span>(olr_hot[<span class="op">-</span><span class="dv">1</span>] <span class="op">-</span> olr_hot[hot][<span class="dv">0</span>]) <span class="op">/</span> (T_hot[<span class="op">-</span><span class="dv">1</span>] <span class="op">-</span> T_hot[hot][<span class="dv">0</span>])<span class="sc">:.3f}</span><span class="ss"> W/m2/K"</span>)</span>
+<span id="cb2-253"><a href="#cb2-253" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"  a blackbody at 330 K would manage </span><span class="sc">{</span><span class="dv">4</span> <span class="op">*</span> sigma <span class="op">*</span> <span class="dv">330</span><span class="op">**</span><span class="dv">3</span><span class="sc">:.2f}</span><span class="ss">"</span>)</span>
+<span id="cb2-254"><a href="#cb2-254" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-255"><a href="#cb2-255" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-256"><a href="#cb2-256" aria-hidden="true" tabindex="-1"></a>::: {.callout-note collapse="true"}</span>
+<span id="cb2-257"><a href="#cb2-257" aria-hidden="true" tabindex="-1"></a><span class="fu">## If the live cell did not run</span></span>
+<span id="cb2-258"><a href="#cb2-258" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-259"><a href="#cb2-259" aria-hidden="true" tabindex="-1"></a>![OLR against surface temperature from 280 to 350 K for a saturated column,</span>
+<span id="cb2-260"><a href="#cb2-260" aria-hidden="true" tabindex="-1"></a>flattening towards a ceiling far below σT⁴.](_artifacts/06-runaway.png)</span>
+<span id="cb2-261"><a href="#cb2-261" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-262"><a href="#cb2-262" aria-hidden="true" tabindex="-1"></a>This is the figure the cell above produces. Live cells need WebAssembly; if your</span>
+<span id="cb2-263"><a href="#cb2-263" aria-hidden="true" tabindex="-1"></a>browser blocks it, the static version is here.</span>
+<span id="cb2-264"><a href="#cb2-264" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-265"><a href="#cb2-265" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-266"><a href="#cb2-266" aria-hidden="true" tabindex="-1"></a>Seventy kelvin of surface warming buys **48 W m⁻² of extra outgoing radiation**.</span>
+<span id="cb2-267"><a href="#cb2-267" aria-hidden="true" tabindex="-1"></a>A bare rock over the same range would have gained 502. Above 310 K the curve</span>
+<span id="cb2-268"><a href="#cb2-268" aria-hidden="true" tabindex="-1"></a>straightens out at **0.385 W m⁻² K⁻¹** — four tenths of a watt per kelvin,</span>
+<span id="cb2-269"><a href="#cb2-269" aria-hidden="true" tabindex="-1"></a>against the 8.15 W m⁻² K⁻¹ a blackbody at those temperatures would manage. (The</span>
+<span id="cb2-270"><a href="#cb2-270" aria-hidden="true" tabindex="-1"></a>point-to-point slopes printed above scatter by about ±0.06 around that figure;</span>
+<span id="cb2-271"><a href="#cb2-271" aria-hidden="true" tabindex="-1"></a>that is the k-table's interpolation between H₂O nodes showing through, not</span>
+<span id="cb2-272"><a href="#cb2-272" aria-hidden="true" tabindex="-1"></a>physics.) The atmosphere is roughly twenty times stiffer than the surface</span>
+<span id="cb2-273"><a href="#cb2-273" aria-hidden="true" tabindex="-1"></a>underneath it, and it stays that way no matter how hot the surface gets.</span>
+<span id="cb2-274"><a href="#cb2-274" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-275"><a href="#cb2-275" aria-hidden="true" tabindex="-1"></a><span class="fu">## The window, closing</span></span>
+<span id="cb2-276"><a href="#cb2-276" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-277"><a href="#cb2-277" aria-hidden="true" tabindex="-1"></a>Here is where the honest diagnostic matters. Look at the window band's outgoing</span>
+<span id="cb2-278"><a href="#cb2-278" aria-hidden="true" tabindex="-1"></a>flux alone and you would conclude nothing is happening — 980–1080 cm⁻¹ emits</span>
+<span id="cb2-279"><a href="#cb2-279" aria-hidden="true" tabindex="-1"></a>24.8 W m⁻² at 300 K and 26.1 W m⁻² at 350 K, essentially unchanged. That</span>
+<span id="cb2-280"><a href="#cb2-280" aria-hidden="true" tabindex="-1"></a>flatness *is* the phenomenon, but you cannot see why from the flux. Put the</span>
+<span id="cb2-281"><a href="#cb2-281" aria-hidden="true" tabindex="-1"></a>band's optical depth next to its brightness temperature and the mechanism is</span>
+<span id="cb2-282"><a href="#cb2-282" aria-hidden="true" tabindex="-1"></a>unmistakable.</span>
+<span id="cb2-283"><a href="#cb2-283" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-286"><a href="#cb2-286" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-287"><a href="#cb2-287" aria-hidden="true" tabindex="-1"></a>window <span class="op">=</span> <span class="bu">int</span>(np.flatnonzero((nu <span class="op">&gt;</span> <span class="dv">980</span>) <span class="op">&amp;</span> (nu <span class="op">&lt;</span> <span class="dv">1080</span>))[<span class="dv">0</span>])</span>
+<span id="cb2-288"><a href="#cb2-288" aria-hidden="true" tabindex="-1"></a>co2_core <span class="op">=</span> <span class="bu">int</span>(np.flatnonzero((nu <span class="op">&gt;</span> <span class="dv">630</span>) <span class="op">&amp;</span> (nu <span class="op">&lt;</span> <span class="dv">700</span>))[<span class="dv">0</span>])</span>
+<span id="cb2-289"><a href="#cb2-289" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-290"><a href="#cb2-290" aria-hidden="true" tabindex="-1"></a>fig, (ax1, ax2) <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">11</span>, <span class="fl">4.4</span>))</span>
+<span id="cb2-291"><a href="#cb2-291" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-292"><a href="#cb2-292" aria-hidden="true" tabindex="-1"></a>ax1.semilogy(T_hot, tau_hot[:, window], <span class="st">"o-"</span>, color<span class="op">=</span><span class="st">"#1c7ed6"</span>, lw<span class="op">=</span><span class="dv">2</span>, ms<span class="op">=</span><span class="dv">4</span>,</span>
+<span id="cb2-293"><a href="#cb2-293" aria-hidden="true" tabindex="-1"></a>             label<span class="op">=</span><span class="st">"980–1080 cm$^{-1}$ (window)"</span>)</span>
+<span id="cb2-294"><a href="#cb2-294" aria-hidden="true" tabindex="-1"></a>ax1.semilogy(T_hot, tau_hot[:, co2_core], <span class="st">"o-"</span>, color<span class="op">=</span><span class="st">"#c92a2a"</span>, lw<span class="op">=</span><span class="dv">2</span>, ms<span class="op">=</span><span class="dv">4</span>,</span>
+<span id="cb2-295"><a href="#cb2-295" aria-hidden="true" tabindex="-1"></a>             label<span class="op">=</span><span class="st">"630–700 cm$^{-1}$ (CO$_2$ core)"</span>)</span>
+<span id="cb2-296"><a href="#cb2-296" aria-hidden="true" tabindex="-1"></a>ax1.axhline(<span class="fl">1.0</span>, color<span class="op">=</span><span class="st">"0.4"</span>, lw<span class="op">=</span><span class="fl">0.9</span>)</span>
+<span id="cb2-297"><a href="#cb2-297" aria-hidden="true" tabindex="-1"></a>ax1.text(<span class="dv">281</span>, <span class="fl">1.7</span>, <span class="vs">r"</span><span class="dv">$</span><span class="ch">\t</span><span class="vs">au = 1</span><span class="dv">$</span><span class="vs">: the window shuts here"</span>, fontsize<span class="op">=</span><span class="dv">8</span>, color<span class="op">=</span><span class="st">"0.3"</span>)</span>
+<span id="cb2-298"><a href="#cb2-298" aria-hidden="true" tabindex="-1"></a>ax1.<span class="bu">set</span>(xlabel<span class="op">=</span><span class="st">"surface temperature (K)"</span>, ylabel<span class="op">=</span><span class="st">"column optical depth"</span>)</span>
+<span id="cb2-299"><a href="#cb2-299" aria-hidden="true" tabindex="-1"></a>ax1.set_title(<span class="st">"What the water vapour does"</span>)</span>
+<span id="cb2-300"><a href="#cb2-300" aria-hidden="true" tabindex="-1"></a>ax1.grid(alpha<span class="op">=</span><span class="fl">0.3</span>, which<span class="op">=</span><span class="st">"both"</span>)</span>
+<span id="cb2-301"><a href="#cb2-301" aria-hidden="true" tabindex="-1"></a>ax1.legend(fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb2-302"><a href="#cb2-302" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-303"><a href="#cb2-303" aria-hidden="true" tabindex="-1"></a>ax2.plot(T_hot, T_hot, <span class="st">"--"</span>, color<span class="op">=</span><span class="st">"0.6"</span>, lw<span class="op">=</span><span class="fl">1.5</span>, label<span class="op">=</span><span class="st">"surface temperature"</span>)</span>
+<span id="cb2-304"><a href="#cb2-304" aria-hidden="true" tabindex="-1"></a>ax2.plot(T_hot, band_hot[:, window], <span class="st">"o-"</span>, color<span class="op">=</span><span class="st">"#1c7ed6"</span>, lw<span class="op">=</span><span class="dv">2</span>, ms<span class="op">=</span><span class="dv">4</span>,</span>
+<span id="cb2-305"><a href="#cb2-305" aria-hidden="true" tabindex="-1"></a>         label<span class="op">=</span><span class="st">"980–1080 cm$^{-1}$ (window)"</span>)</span>
+<span id="cb2-306"><a href="#cb2-306" aria-hidden="true" tabindex="-1"></a>ax2.plot(T_hot, band_hot[:, co2_core], <span class="st">"o-"</span>, color<span class="op">=</span><span class="st">"#c92a2a"</span>, lw<span class="op">=</span><span class="dv">2</span>, ms<span class="op">=</span><span class="dv">4</span>,</span>
+<span id="cb2-307"><a href="#cb2-307" aria-hidden="true" tabindex="-1"></a>         label<span class="op">=</span><span class="st">"630–700 cm$^{-1}$ (CO$_2$ core)"</span>)</span>
+<span id="cb2-308"><a href="#cb2-308" aria-hidden="true" tabindex="-1"></a>ax2.<span class="bu">set</span>(xlabel<span class="op">=</span><span class="st">"surface temperature (K)"</span>, ylabel<span class="op">=</span><span class="st">"brightness temperature (K)"</span>)</span>
+<span id="cb2-309"><a href="#cb2-309" aria-hidden="true" tabindex="-1"></a>ax2.set_title(<span class="st">"What space sees"</span>)</span>
+<span id="cb2-310"><a href="#cb2-310" aria-hidden="true" tabindex="-1"></a>ax2.grid(alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
+<span id="cb2-311"><a href="#cb2-311" aria-hidden="true" tabindex="-1"></a>ax2.legend(fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb2-312"><a href="#cb2-312" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-313"><a href="#cb2-313" aria-hidden="true" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb2-314"><a href="#cb2-314" aria-hidden="true" tabindex="-1"></a>plt.show()</span>
+<span id="cb2-315"><a href="#cb2-315" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-316"><a href="#cb2-316" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i, t <span class="kw">in</span> <span class="bu">enumerate</span>(T_hot[::<span class="dv">2</span>]):</span>
+<span id="cb2-317"><a href="#cb2-317" aria-hidden="true" tabindex="-1"></a>    j <span class="op">=</span> <span class="dv">2</span> <span class="op">*</span> i</span>
+<span id="cb2-318"><a href="#cb2-318" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"  Ts=</span><span class="sc">{</span>t<span class="sc">:5.0f}</span><span class="ss">   tau(window) = </span><span class="sc">{</span>tau_hot[j, window]<span class="sc">:8.2f}</span><span class="ss">"</span></span>
+<span id="cb2-319"><a href="#cb2-319" aria-hidden="true" tabindex="-1"></a>          <span class="ss">f"   Tb(window) = </span><span class="sc">{</span>band_hot[j, window]<span class="sc">:6.2f}</span><span class="ss"> K"</span>)</span>
+<span id="cb2-320"><a href="#cb2-320" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-321"><a href="#cb2-321" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-322"><a href="#cb2-322" aria-hidden="true" tabindex="-1"></a>The window's column optical depth goes from **0.15 at 280 K to 94 at 350 K** — a</span>
+<span id="cb2-323"><a href="#cb2-323" aria-hidden="true" tabindex="-1"></a>factor of six hundred — and crosses 1 at about 300 K. That crossing is the whole</span>
+<span id="cb2-324"><a href="#cb2-324" aria-hidden="true" tabindex="-1"></a>story. Below it the band really is a window and really does watch the ground.</span>
+<span id="cb2-325"><a href="#cb2-325" aria-hidden="true" tabindex="-1"></a>Above it the band has an emission level of its own, up in the atmosphere, and</span>
+<span id="cb2-326"><a href="#cb2-326" aria-hidden="true" tabindex="-1"></a>page 3's argument takes over: what escapes is set by the temperature *there*,</span>
+<span id="cb2-327"><a href="#cb2-327" aria-hidden="true" tabindex="-1"></a>not at the surface.</span>
+<span id="cb2-328"><a href="#cb2-328" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-329"><a href="#cb2-329" aria-hidden="true" tabindex="-1"></a>And that temperature barely moves. The window's brightness temperature climbs</span>
+<span id="cb2-330"><a href="#cb2-330" aria-hidden="true" tabindex="-1"></a>from 277 K to 290 K while the surface warms from 280 to 300 — then gains just</span>
+<span id="cb2-331"><a href="#cb2-331" aria-hidden="true" tabindex="-1"></a>**2.8 K over the next fifty**. The dashed line in the right-hand panel is the</span>
+<span id="cb2-332"><a href="#cb2-332" aria-hidden="true" tabindex="-1"></a>surface temperature; watch the window peel away from it and flatten.</span>
+<span id="cb2-333"><a href="#cb2-333" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-334"><a href="#cb2-334" aria-hidden="true" tabindex="-1"></a>This is Clausius–Clapeyron closing a loop on itself. The absorber is not an</span>
+<span id="cb2-335"><a href="#cb2-335" aria-hidden="true" tabindex="-1"></a>independent variable you get to set, the way CO₂ was on page 5 — it is a</span>
+<span id="cb2-336"><a href="#cb2-336" aria-hidden="true" tabindex="-1"></a>function of temperature, and an exponential one. Warm the column and it</span>
+<span id="cb2-337"><a href="#cb2-337" aria-hidden="true" tabindex="-1"></a>manufactures more of its own opacity, which lifts the emission level, which is</span>
+<span id="cb2-338"><a href="#cb2-338" aria-hidden="true" tabindex="-1"></a>colder, which cancels most of the warming you were trying to radiate away. Every</span>
+<span id="cb2-339"><a href="#cb2-339" aria-hidden="true" tabindex="-1"></a>extra kelvin at the surface pays for its own blanket.</span>
+<span id="cb2-340"><a href="#cb2-340" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-341"><a href="#cb2-341" aria-hidden="true" tabindex="-1"></a>::: {.callout-important}</span>
+<span id="cb2-342"><a href="#cb2-342" aria-hidden="true" tabindex="-1"></a><span class="fu">## How far to trust this</span></span>
+<span id="cb2-343"><a href="#cb2-343" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-344"><a href="#cb2-344" aria-hidden="true" tabindex="-1"></a>The model is being run past the range it was built for, and the page would be</span>
+<span id="cb2-345"><a href="#cb2-345" aria-hidden="true" tabindex="-1"></a>dishonest not to say where.</span>
+<span id="cb2-346"><a href="#cb2-346" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-347"><a href="#cb2-347" aria-hidden="true" tabindex="-1"></a><span class="in">`saturation_vapour_pressure`</span> is Bolton's 1980 fit, calibrated for terrestrial</span>
+<span id="cb2-348"><a href="#cb2-348" aria-hidden="true" tabindex="-1"></a>temperatures — a few tens of degrees around freezing. At 350 K it is an</span>
+<span id="cb2-349"><a href="#cb2-349" aria-hidden="true" tabindex="-1"></a>extrapolation. The specific humidity it returns reaches 0.44 kg/kg there, an H₂O</span>
+<span id="cb2-350"><a href="#cb2-350" aria-hidden="true" tabindex="-1"></a>mole fraction of 0.56, which is inside <span class="in">`earth_low_res_lw`</span>'s H₂O axis (it tops out</span>
+<span id="cb2-351"><a href="#cb2-351" aria-hidden="true" tabindex="-1"></a>at 1.0) but at its far end, where the table has one node per decade. Beyond about</span>
+<span id="cb2-352"><a href="#cb2-352" aria-hidden="true" tabindex="-1"></a>355 K the formula returns <span class="in">`q &gt; 1`</span> and the sounding becomes meaningless.</span>
+<span id="cb2-353"><a href="#cb2-353" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-354"><a href="#cb2-354" aria-hidden="true" tabindex="-1"></a>The lapse rate is held at 6.5 K km⁻¹ throughout. A genuinely saturated column</span>
+<span id="cb2-355"><a href="#cb2-355" aria-hidden="true" tabindex="-1"></a>follows a moist adiabat, which at these temperatures is far shallower — closer to</span>
+<span id="cb2-356"><a href="#cb2-356" aria-hidden="true" tabindex="-1"></a>2 K km⁻¹ — and that difference is not a detail: the real Simpson–Nakajima limit</span>
+<span id="cb2-357"><a href="#cb2-357" aria-hidden="true" tabindex="-1"></a>is a statement about the moist adiabat specifically. Surface pressure is likewise</span>
+<span id="cb2-358"><a href="#cb2-358" aria-hidden="true" tabindex="-1"></a>pinned at 1000 hPa, though an atmosphere holding this much vapour would weigh</span>
+<span id="cb2-359"><a href="#cb2-359" aria-hidden="true" tabindex="-1"></a>substantially more.</span>
+<span id="cb2-360"><a href="#cb2-360" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-361"><a href="#cb2-361" aria-hidden="true" tabindex="-1"></a>None of that undoes the mechanism. The ceiling is real, and it is real for the</span>
+<span id="cb2-362"><a href="#cb2-362" aria-hidden="true" tabindex="-1"></a>reason the figures show. But the number below is this column's ceiling, not</span>
+<span id="cb2-363"><a href="#cb2-363" aria-hidden="true" tabindex="-1"></a>Earth's, and published estimates (≈ 282 W m⁻², Goldblatt et al. 2013) come from</span>
+<span id="cb2-364"><a href="#cb2-364" aria-hidden="true" tabindex="-1"></a>calculations that fix all three of these things.</span>
+<span id="cb2-365"><a href="#cb2-365" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-366"><a href="#cb2-366" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-367"><a href="#cb2-367" aria-hidden="true" tabindex="-1"></a><span class="fu">## Both sides of the budget</span></span>
+<span id="cb2-368"><a href="#cb2-368" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-369"><a href="#cb2-369" aria-hidden="true" tabindex="-1"></a>Everything so far has been longwave. A ceiling on the OLR only matters if there</span>
+<span id="cb2-370"><a href="#cb2-370" aria-hidden="true" tabindex="-1"></a>is something on the other side of the ledger for it to fail to balance, so bring</span>
+<span id="cb2-371"><a href="#cb2-371" aria-hidden="true" tabindex="-1"></a>in the shortwave.</span>
+<span id="cb2-372"><a href="#cb2-372" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-373"><a href="#cb2-373" aria-hidden="true" tabindex="-1"></a><span class="in">`CorkShortwaveRadiation`</span> needs two things the longwave did not: a solar zenith</span>
+<span id="cb2-374"><a href="#cb2-374" aria-hidden="true" tabindex="-1"></a>angle and a surface albedo. Setting the zenith to 60° and halving the</span>
+<span id="cb2-375"><a href="#cb2-375" aria-hidden="true" tabindex="-1"></a>Earth–Sun flux adjustment puts <span class="in">`S/4 = 340 W m⁻²`</span> at the top of the atmosphere</span>
+<span id="cb2-376"><a href="#cb2-376" aria-hidden="true" tabindex="-1"></a>with a realistic slant path — the standard global-mean single-column</span>
+<span id="cb2-377"><a href="#cb2-377" aria-hidden="true" tabindex="-1"></a>compromise.</span>
+<span id="cb2-378"><a href="#cb2-378" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-381"><a href="#cb2-381" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-382"><a href="#cb2-382" aria-hidden="true" tabindex="-1"></a>state[<span class="st">"zenith_angle"</span>].values[:] <span class="op">=</span> np.deg2rad(<span class="fl">60.0</span>)          <span class="co"># cos(z) = 1/2</span></span>
+<span id="cb2-383"><a href="#cb2-383" aria-hidden="true" tabindex="-1"></a>state[<span class="st">"flux_adjustment_for_earth_sun_distance"</span>].values[...] <span class="op">=</span> <span class="fl">0.5</span></span>
+<span id="cb2-384"><a href="#cb2-384" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-385"><a href="#cb2-385" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-386"><a href="#cb2-386" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> asr_curve(surface_albedo):</span>
+<span id="cb2-387"><a href="#cb2-387" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Absorbed shortwave at each T_hot, on the same saturated soundings."""</span></span>
+<span id="cb2-388"><a href="#cb2-388" aria-hidden="true" tabindex="-1"></a>    state[<span class="st">"surface_albedo_for_direct_shortwave"</span>].values[:] <span class="op">=</span> surface_albedo</span>
+<span id="cb2-389"><a href="#cb2-389" aria-hidden="true" tabindex="-1"></a>    out <span class="op">=</span> []</span>
+<span id="cb2-390"><a href="#cb2-390" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> t <span class="kw">in</span> T_hot:</span>
+<span id="cb2-391"><a href="#cb2-391" aria-hidden="true" tabindex="-1"></a>        T, q <span class="op">=</span> lapse_rate_sounding(p, ps, T_surf<span class="op">=</span>t, rh<span class="op">=</span><span class="fl">1.0</span>)</span>
+<span id="cb2-392"><a href="#cb2-392" aria-hidden="true" tabindex="-1"></a>        apply_sounding(state, T, q, T_surf<span class="op">=</span>t)</span>
+<span id="cb2-393"><a href="#cb2-393" aria-hidden="true" tabindex="-1"></a>        _, d <span class="op">=</span> sw(state)</span>
+<span id="cb2-394"><a href="#cb2-394" aria-hidden="true" tabindex="-1"></a>        out.append(<span class="bu">float</span>(d[<span class="st">"downwelling_shortwave_flux_in_air"</span>].values[<span class="op">-</span><span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">0</span>]</span>
+<span id="cb2-395"><a href="#cb2-395" aria-hidden="true" tabindex="-1"></a>                         <span class="op">-</span> d[<span class="st">"upwelling_shortwave_flux_in_air"</span>].values[<span class="op">-</span><span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">0</span>]))</span>
+<span id="cb2-396"><a href="#cb2-396" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.array(out)</span>
+<span id="cb2-397"><a href="#cb2-397" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-398"><a href="#cb2-398" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-399"><a href="#cb2-399" aria-hidden="true" tabindex="-1"></a>asr_bare <span class="op">=</span> asr_curve(<span class="fl">0.06</span>)      <span class="co"># bare ocean, no clouds</span></span>
+<span id="cb2-400"><a href="#cb2-400" aria-hidden="true" tabindex="-1"></a>asr_cloudy <span class="op">=</span> asr_curve(<span class="fl">0.30</span>)    <span class="co"># albedo raised to stand in for cloud</span></span>
+<span id="cb2-401"><a href="#cb2-401" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-402"><a href="#cb2-402" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"TOA insolation: "</span></span>
+<span id="cb2-403"><a href="#cb2-403" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f"</span><span class="sc">{</span><span class="bu">float</span>(state[<span class="st">'flux_adjustment_for_earth_sun_distance'</span>].values) <span class="op">*</span> <span class="dv">1361</span> <span class="op">*</span> <span class="fl">0.5</span><span class="sc">:.1f}</span><span class="ss">"</span></span>
+<span id="cb2-404"><a href="#cb2-404" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f" W/m2"</span>)</span>
+<span id="cb2-405"><a href="#cb2-405" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"at Ts = </span><span class="sc">{</span>T_hot[<span class="dv">1</span>]<span class="sc">:.0f}</span><span class="ss"> K:"</span>)</span>
+<span id="cb2-406"><a href="#cb2-406" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"  bare ocean   ASR = </span><span class="sc">{</span>asr_bare[<span class="dv">1</span>]<span class="sc">:6.2f}</span><span class="ss">  planetary albedo "</span></span>
+<span id="cb2-407"><a href="#cb2-407" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f"</span><span class="sc">{</span><span class="dv">1</span> <span class="op">-</span> asr_bare[<span class="dv">1</span>] <span class="op">/</span> <span class="fl">340.25</span><span class="sc">:.3f}</span><span class="ss">"</span>)</span>
+<span id="cb2-408"><a href="#cb2-408" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"  albedo 0.30  ASR = </span><span class="sc">{</span>asr_cloudy[<span class="dv">1</span>]<span class="sc">:6.2f}</span><span class="ss">  planetary albedo "</span></span>
+<span id="cb2-409"><a href="#cb2-409" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f"</span><span class="sc">{</span><span class="dv">1</span> <span class="op">-</span> asr_cloudy[<span class="dv">1</span>] <span class="op">/</span> <span class="fl">340.25</span><span class="sc">:.3f}</span><span class="ss">"</span>)</span>
+<span id="cb2-410"><a href="#cb2-410" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-411"><a href="#cb2-411" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-412"><a href="#cb2-412" aria-hidden="true" tabindex="-1"></a>A cloud-free ocean reflects almost nothing: Rayleigh scattering and a 6%</span>
+<span id="cb2-413"><a href="#cb2-413" aria-hidden="true" tabindex="-1"></a>sea-surface albedo together return only 12% of the incoming sunlight, so the</span>
+<span id="cb2-414"><a href="#cb2-414" aria-hidden="true" tabindex="-1"></a>planet absorbs about 299 W m⁻². Earth's actual planetary albedo is 0.29, and</span>
+<span id="cb2-415"><a href="#cb2-415" aria-hidden="true" tabindex="-1"></a>most of the difference is cloud, which this model has none of. Raising the</span>
+<span id="cb2-416"><a href="#cb2-416" aria-hidden="true" tabindex="-1"></a>surface albedo to 0.30 is a crude stand-in — it puts the reflected fraction in</span>
+<span id="cb2-417"><a href="#cb2-417" aria-hidden="true" tabindex="-1"></a>the right place while leaving the physics honest about what it is representing.</span>
+<span id="cb2-418"><a href="#cb2-418" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-419"><a href="#cb2-419" aria-hidden="true" tabindex="-1"></a>Now put the two curves on one axis.</span>
+<span id="cb2-420"><a href="#cb2-420" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-423"><a href="#cb2-423" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-424"><a href="#cb2-424" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> equilibrium(asr):</span>
+<span id="cb2-425"><a href="#cb2-425" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Where the OLR curve crosses from below — the stable balance point."""</span></span>
+<span id="cb2-426"><a href="#cb2-426" aria-hidden="true" tabindex="-1"></a>    net <span class="op">=</span> asr <span class="op">-</span> olr_hot</span>
+<span id="cb2-427"><a href="#cb2-427" aria-hidden="true" tabindex="-1"></a>    down <span class="op">=</span> np.flatnonzero(np.diff(np.sign(net)) <span class="op">&lt;</span> <span class="dv">0</span>)</span>
+<span id="cb2-428"><a href="#cb2-428" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> down.size <span class="op">==</span> <span class="dv">0</span>:</span>
+<span id="cb2-429"><a href="#cb2-429" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="va">None</span></span>
+<span id="cb2-430"><a href="#cb2-430" aria-hidden="true" tabindex="-1"></a>    i <span class="op">=</span> down[<span class="dv">0</span>]</span>
+<span id="cb2-431"><a href="#cb2-431" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Linear interpolation across the bracketing pair. Take the step from T_hot</span></span>
+<span id="cb2-432"><a href="#cb2-432" aria-hidden="true" tabindex="-1"></a>    <span class="co"># itself rather than writing 5.0: exercise 1 asks you to refine the grid,</span></span>
+<span id="cb2-433"><a href="#cb2-433" aria-hidden="true" tabindex="-1"></a>    <span class="co"># and a hard-coded step would silently misplace every crossing if you did.</span></span>
+<span id="cb2-434"><a href="#cb2-434" aria-hidden="true" tabindex="-1"></a>    step <span class="op">=</span> T_hot[i <span class="op">+</span> <span class="dv">1</span>] <span class="op">-</span> T_hot[i]</span>
+<span id="cb2-435"><a href="#cb2-435" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> T_hot[i] <span class="op">+</span> step <span class="op">*</span> net[i] <span class="op">/</span> (net[i] <span class="op">-</span> net[i <span class="op">+</span> <span class="dv">1</span>])</span>
+<span id="cb2-436"><a href="#cb2-436" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-437"><a href="#cb2-437" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-438"><a href="#cb2-438" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">7.5</span>, <span class="dv">5</span>))</span>
+<span id="cb2-439"><a href="#cb2-439" aria-hidden="true" tabindex="-1"></a>ax.plot(T_hot, olr_hot, <span class="st">"o-"</span>, color<span class="op">=</span><span class="st">"#c92a2a"</span>, lw<span class="op">=</span><span class="fl">2.4</span>, ms<span class="op">=</span><span class="dv">5</span>,</span>
+<span id="cb2-440"><a href="#cb2-440" aria-hidden="true" tabindex="-1"></a>        label<span class="op">=</span><span class="st">"OLR (what the planet emits)"</span>)</span>
+<span id="cb2-441"><a href="#cb2-441" aria-hidden="true" tabindex="-1"></a>ax.plot(T_hot, asr_cloudy, <span class="st">"s-"</span>, color<span class="op">=</span><span class="st">"#1c7ed6"</span>, lw<span class="op">=</span><span class="dv">2</span>, ms<span class="op">=</span><span class="dv">4</span>,</span>
+<span id="cb2-442"><a href="#cb2-442" aria-hidden="true" tabindex="-1"></a>        label<span class="op">=</span><span class="st">"absorbed solar, albedo 0.30"</span>)</span>
+<span id="cb2-443"><a href="#cb2-443" aria-hidden="true" tabindex="-1"></a>ax.plot(T_hot, asr_bare, <span class="st">"s-"</span>, color<span class="op">=</span><span class="st">"#f08c00"</span>, lw<span class="op">=</span><span class="dv">2</span>, ms<span class="op">=</span><span class="dv">4</span>,</span>
+<span id="cb2-444"><a href="#cb2-444" aria-hidden="true" tabindex="-1"></a>        label<span class="op">=</span><span class="st">"absorbed solar, bare ocean"</span>)</span>
+<span id="cb2-445"><a href="#cb2-445" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-446"><a href="#cb2-446" aria-hidden="true" tabindex="-1"></a>T_eq <span class="op">=</span> equilibrium(asr_cloudy)</span>
+<span id="cb2-447"><a href="#cb2-447" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> T_eq <span class="kw">is</span> <span class="kw">not</span> <span class="va">None</span>:</span>
+<span id="cb2-448"><a href="#cb2-448" aria-hidden="true" tabindex="-1"></a>    ax.plot([T_eq], [np.interp(T_eq, T_hot, olr_hot)], <span class="st">"*"</span>, color<span class="op">=</span><span class="st">"k"</span>, ms<span class="op">=</span><span class="dv">16</span>,</span>
+<span id="cb2-449"><a href="#cb2-449" aria-hidden="true" tabindex="-1"></a>            zorder<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb2-450"><a href="#cb2-450" aria-hidden="true" tabindex="-1"></a>    ax.annotate(<span class="ss">f"equilibrium</span><span class="ch">\n</span><span class="sc">{</span>T_eq<span class="sc">:.1f}</span><span class="ss"> K"</span>, xy<span class="op">=</span>(T_eq, np.interp(T_eq, T_hot, olr_hot)),</span>
+<span id="cb2-451"><a href="#cb2-451" aria-hidden="true" tabindex="-1"></a>                xytext<span class="op">=</span>(<span class="fl">0.30</span>, <span class="fl">0.18</span>), textcoords<span class="op">=</span><span class="st">"axes fraction"</span>, fontsize<span class="op">=</span><span class="dv">9</span>,</span>
+<span id="cb2-452"><a href="#cb2-452" aria-hidden="true" tabindex="-1"></a>                arrowprops<span class="op">=</span><span class="bu">dict</span>(arrowstyle<span class="op">=</span><span class="st">"-&gt;"</span>, color<span class="op">=</span><span class="st">"0.3"</span>))</span>
+<span id="cb2-453"><a href="#cb2-453" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"no crossing anywhere:</span><span class="ch">\n</span><span class="st">absorbed sunlight always wins"</span>,</span>
+<span id="cb2-454"><a href="#cb2-454" aria-hidden="true" tabindex="-1"></a>            xy<span class="op">=</span>(T_hot[<span class="op">-</span><span class="dv">5</span>], asr_bare[<span class="op">-</span><span class="dv">5</span>]), xytext<span class="op">=</span>(<span class="fl">0.40</span>, <span class="fl">0.60</span>),</span>
+<span id="cb2-455"><a href="#cb2-455" aria-hidden="true" tabindex="-1"></a>            textcoords<span class="op">=</span><span class="st">"axes fraction"</span>, fontsize<span class="op">=</span><span class="dv">9</span>, color<span class="op">=</span><span class="st">"#b35c00"</span>,</span>
+<span id="cb2-456"><a href="#cb2-456" aria-hidden="true" tabindex="-1"></a>            ha<span class="op">=</span><span class="st">"center"</span>, arrowprops<span class="op">=</span><span class="bu">dict</span>(arrowstyle<span class="op">=</span><span class="st">"-&gt;"</span>, color<span class="op">=</span><span class="st">"#b35c00"</span>))</span>
+<span id="cb2-457"><a href="#cb2-457" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-458"><a href="#cb2-458" aria-hidden="true" tabindex="-1"></a>ax.<span class="bu">set</span>(xlabel<span class="op">=</span><span class="st">"surface temperature (K)"</span>, ylabel<span class="op">=</span><span class="st">"flux (W m$^{-2}$)"</span>)</span>
+<span id="cb2-459"><a href="#cb2-459" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Where the two sides of the budget meet — and where they do not"</span>)</span>
+<span id="cb2-460"><a href="#cb2-460" aria-hidden="true" tabindex="-1"></a>ax.grid(alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
+<span id="cb2-461"><a href="#cb2-461" aria-hidden="true" tabindex="-1"></a>ax.legend(fontsize<span class="op">=</span><span class="dv">9</span>, loc<span class="op">=</span><span class="st">"lower right"</span>)</span>
+<span id="cb2-462"><a href="#cb2-462" aria-hidden="true" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb2-463"><a href="#cb2-463" aria-hidden="true" tabindex="-1"></a>plt.show()</span>
+<span id="cb2-464"><a href="#cb2-464" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-465"><a href="#cb2-465" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"albedo 0.30 : equilibrium at </span><span class="sc">{</span>equilibrium(asr_cloudy)<span class="sc">:.2f}</span><span class="ss"> K"</span>)</span>
+<span id="cb2-466"><a href="#cb2-466" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"bare ocean  : </span><span class="sc">{</span>equilibrium(asr_bare)<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb2-467"><a href="#cb2-467" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"OLR ceiling on this branch: </span><span class="sc">{</span>olr_hot<span class="sc">.</span><span class="bu">max</span>()<span class="sc">:.2f}</span><span class="ss"> W/m2"</span>)</span>
+<span id="cb2-468"><a href="#cb2-468" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-469"><a href="#cb2-469" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-470"><a href="#cb2-470" aria-hidden="true" tabindex="-1"></a>The blue curve crosses the red one at **294.5 K**, from above, and that crossing</span>
+<span id="cb2-471"><a href="#cb2-471" aria-hidden="true" tabindex="-1"></a>is a stable equilibrium in the ordinary way: below it the planet absorbs more</span>
+<span id="cb2-472"><a href="#cb2-472" aria-hidden="true" tabindex="-1"></a>than it emits and warms, above it the reverse. It is a few kelvin warmer than the</span>
+<span id="cb2-473"><a href="#cb2-473" aria-hidden="true" tabindex="-1"></a>real Earth because a saturated column is moister than the real one.</span>
+<span id="cb2-474"><a href="#cb2-474" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-475"><a href="#cb2-475" aria-hidden="true" tabindex="-1"></a>The orange curve never crosses. There is no surface temperature at which this</span>
+<span id="cb2-476"><a href="#cb2-476" aria-hidden="true" tabindex="-1"></a>planet can get rid of 299 W m⁻². Not at 300 K, not at 350 K, not — since the OLR</span>
+<span id="cb2-477"><a href="#cb2-477" aria-hidden="true" tabindex="-1"></a>is climbing at four tenths of a watt per kelvin — at any temperature you could</span>
+<span id="cb2-478"><a href="#cb2-478" aria-hidden="true" tabindex="-1"></a>reach before the oceans were gone. That is the runaway greenhouse, and the only</span>
+<span id="cb2-479"><a href="#cb2-479" aria-hidden="true" tabindex="-1"></a>thing separating the two curves is a change in albedo.</span>
+<span id="cb2-480"><a href="#cb2-480" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-481"><a href="#cb2-481" aria-hidden="true" tabindex="-1"></a><span class="fu">## How close is close</span></span>
+<span id="cb2-482"><a href="#cb2-482" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-483"><a href="#cb2-483" aria-hidden="true" tabindex="-1"></a>The margin is easier to feel if you turn the one knob nobody on Earth controls.</span>
+<span id="cb2-484"><a href="#cb2-484" aria-hidden="true" tabindex="-1"></a>Absorbed sunlight is exactly proportional to the incoming flux, so a brighter sun</span>
+<span id="cb2-485"><a href="#cb2-485" aria-hidden="true" tabindex="-1"></a>costs no extra radiative-transfer calls at all — the same <span class="in">`asr_cloudy`</span> array,</span>
+<span id="cb2-486"><a href="#cb2-486" aria-hidden="true" tabindex="-1"></a>scaled.</span>
+<span id="cb2-487"><a href="#cb2-487" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-490"><a href="#cb2-490" aria-hidden="true" tabindex="-1"></a><span class="in">```{pyodide}</span></span>
+<span id="cb2-491"><a href="#cb2-491" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">" solar   TOA flux   equilibrium"</span>)</span>
+<span id="cb2-492"><a href="#cb2-492" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> mult <span class="kw">in</span> (<span class="fl">1.00</span>, <span class="fl">1.01</span>, <span class="fl">1.02</span>, <span class="fl">1.03</span>, <span class="fl">1.04</span>, <span class="fl">1.05</span>, <span class="fl">1.10</span>):</span>
+<span id="cb2-493"><a href="#cb2-493" aria-hidden="true" tabindex="-1"></a>    T_eq <span class="op">=</span> equilibrium(mult <span class="op">*</span> asr_cloudy)</span>
+<span id="cb2-494"><a href="#cb2-494" aria-hidden="true" tabindex="-1"></a>    verdict <span class="op">=</span> <span class="st">"none — runaway"</span> <span class="cf">if</span> T_eq <span class="kw">is</span> <span class="va">None</span> <span class="cf">else</span> <span class="ss">f"</span><span class="sc">{</span>T_eq<span class="sc">:8.2f}</span><span class="ss"> K"</span></span>
+<span id="cb2-495"><a href="#cb2-495" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"  </span><span class="sc">{</span>mult<span class="sc">:4.2f}</span><span class="ss">x  </span><span class="sc">{</span><span class="fl">340.25</span> <span class="op">*</span> mult<span class="sc">:7.1f}</span><span class="ss">    </span><span class="sc">{</span>verdict<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb2-496"><a href="#cb2-496" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-497"><a href="#cb2-497" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-498"><a href="#cb2-498" aria-hidden="true" tabindex="-1"></a>One per cent more sunlight moves the equilibrium 3.7 K. The fourth per cent moves</span>
+<span id="cb2-499"><a href="#cb2-499" aria-hidden="true" tabindex="-1"></a>it 10.4 K. The fifth moves it to nowhere at all: the ASR curve lifts clear of the</span>
+<span id="cb2-500"><a href="#cb2-500" aria-hidden="true" tabindex="-1"></a>OLR ceiling and the crossing does not move — it *ceases to exist*.</span>
+<span id="cb2-501"><a href="#cb2-501" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-502"><a href="#cb2-502" aria-hidden="true" tabindex="-1"></a>That is the shape of the thing worth taking away. The runaway is not a gradual</span>
+<span id="cb2-503"><a href="#cb2-503" aria-hidden="true" tabindex="-1"></a>steepening you could watch coming. It is two curves losing contact, and the last</span>
+<span id="cb2-504"><a href="#cb2-504" aria-hidden="true" tabindex="-1"></a>stable state before they part is nowhere near hot enough to look alarming — 319 K</span>
+<span id="cb2-505"><a href="#cb2-505" aria-hidden="true" tabindex="-1"></a>in the table above, warm but not obviously terminal. Systems with a ceiling on</span>
+<span id="cb2-506"><a href="#cb2-506" aria-hidden="true" tabindex="-1"></a>their negative feedback fail this way: fine, fine, fine, gone.</span>
+<span id="cb2-507"><a href="#cb2-507" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-508"><a href="#cb2-508" aria-hidden="true" tabindex="-1"></a>Venus receives about 1.9 times Earth's insolation, which is not marginal at all.</span>
+<span id="cb2-509"><a href="#cb2-509" aria-hidden="true" tabindex="-1"></a>The Sun was 30% fainter when the Earth formed and has been brightening since; it</span>
+<span id="cb2-510"><a href="#cb2-510" aria-hidden="true" tabindex="-1"></a>will pass this column's threshold in roughly a billion years, whatever anyone</span>
+<span id="cb2-511"><a href="#cb2-511" aria-hidden="true" tabindex="-1"></a>does about CO₂. And notice that CO₂ *cannot* do this, however much of it you add</span>
+<span id="cb2-512"><a href="#cb2-512" aria-hidden="true" tabindex="-1"></a>— page 5 showed why. Its optical depth is something you impose from outside, and</span>
+<span id="cb2-513"><a href="#cb2-513" aria-hidden="true" tabindex="-1"></a>its bands saturate against a fixed lapse rate. Water vapour's optical depth is a</span>
+<span id="cb2-514"><a href="#cb2-514" aria-hidden="true" tabindex="-1"></a>function of the temperature it is trying to control. Only a feedback that</span>
+<span id="cb2-515"><a href="#cb2-515" aria-hidden="true" tabindex="-1"></a>supplies its own absorber can run away.</span>
+<span id="cb2-516"><a href="#cb2-516" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-517"><a href="#cb2-517" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
+<span id="cb2-518"><a href="#cb2-518" aria-hidden="true" tabindex="-1"></a><span class="fu">## climt craft: two components on one state</span></span>
+<span id="cb2-519"><a href="#cb2-519" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-520"><a href="#cb2-520" aria-hidden="true" tabindex="-1"></a>Every previous page ran one component. This one runs two, and the pattern is</span>
+<span id="cb2-521"><a href="#cb2-521" aria-hidden="true" tabindex="-1"></a>worth stating because it is the pattern every model in climt is built from.</span>
+<span id="cb2-522"><a href="#cb2-522" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-523"><a href="#cb2-523" aria-hidden="true" tabindex="-1"></a><span class="in">```python</span></span>
+<span id="cb2-524"><a href="#cb2-524" aria-hidden="true" tabindex="-1"></a>lw <span class="op">=</span> CorkLongwaveRadiation(optics<span class="op">=</span><span class="st">"correlated_k"</span>, table<span class="op">=</span><span class="st">"earth_low_res_lw"</span>)</span>
+<span id="cb2-525"><a href="#cb2-525" aria-hidden="true" tabindex="-1"></a>sw <span class="op">=</span> CorkShortwaveRadiation(optics<span class="op">=</span><span class="st">"correlated_k"</span>, table<span class="op">=</span><span class="st">"earth_low_res_sw"</span>)</span>
+<span id="cb2-526"><a href="#cb2-526" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> get_default_state([lw, sw], grid_state<span class="op">=</span>get_grid(nx<span class="op">=</span><span class="dv">1</span>, ny<span class="op">=</span><span class="dv">1</span>, nz<span class="op">=</span><span class="dv">40</span>))</span>
+<span id="cb2-527"><a href="#cb2-527" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-528"><a href="#cb2-528" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-529"><a href="#cb2-529" aria-hidden="true" tabindex="-1"></a>**Pass the whole list to `get_default_state`.** It reads each component's</span>
+<span id="cb2-530"><a href="#cb2-530" aria-hidden="true" tabindex="-1"></a><span class="in">`input_properties`</span> and builds one state satisfying the union of them. Build the</span>
+<span id="cb2-531"><a href="#cb2-531" aria-hidden="true" tabindex="-1"></a>state from <span class="in">`[lw]`</span> alone and the shortwave call fails on a missing</span>
+<span id="cb2-532"><a href="#cb2-532" aria-hidden="true" tabindex="-1"></a><span class="in">`zenith_angle`</span>; build it twice and you have two states that will silently drift</span>
+<span id="cb2-533"><a href="#cb2-533" aria-hidden="true" tabindex="-1"></a>apart. The list is how components declare what they need, and the state is the</span>
+<span id="cb2-534"><a href="#cb2-534" aria-hidden="true" tabindex="-1"></a>single place those needs are met.</span>
+<span id="cb2-535"><a href="#cb2-535" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-536"><a href="#cb2-536" aria-hidden="true" tabindex="-1"></a>**Each component owns its own tables.** <span class="in">`lw`</span> and <span class="in">`sw`</span> load different files —</span>
+<span id="cb2-537"><a href="#cb2-537" aria-hidden="true" tabindex="-1"></a><span class="in">`earth_low_res_lw`</span> covers 10–3250 cm⁻¹ in 14 bands, <span class="in">`earth_low_res_sw`</span> covers</span>
+<span id="cb2-538"><a href="#cb2-538" aria-hidden="true" tabindex="-1"></a>3250–30 000 cm⁻¹ in 3. Neither knows the other exists. <span class="in">`sw.num_shortwave_bands`</span></span>
+<span id="cb2-539"><a href="#cb2-539" aria-hidden="true" tabindex="-1"></a>is 3 and <span class="in">`lw.num_longwave_bands`</span> is 14, and the <span class="in">`_per_band`</span> diagnostics are</span>
+<span id="cb2-540"><a href="#cb2-540" aria-hidden="true" tabindex="-1"></a>indexed on each component's own band axis — which is why <span class="in">`band_limits_of(lw)`</span></span>
+<span id="cb2-541"><a href="#cb2-541" aria-hidden="true" tabindex="-1"></a>takes the component as its argument rather than being a module constant. Never</span>
+<span id="cb2-542"><a href="#cb2-542" aria-hidden="true" tabindex="-1"></a>index a shortwave diagnostic with longwave band limits; the shapes happen not to</span>
+<span id="cb2-543"><a href="#cb2-543" aria-hidden="true" tabindex="-1"></a>match here, which is luck, not protection.</span>
+<span id="cb2-544"><a href="#cb2-544" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-545"><a href="#cb2-545" aria-hidden="true" tabindex="-1"></a>**Two calls, two dictionaries.** <span class="in">`lw(state)`</span> and <span class="in">`sw(state)`</span> each return their</span>
+<span id="cb2-546"><a href="#cb2-546" aria-hidden="true" tabindex="-1"></a>own <span class="in">`(tendencies, diagnostics)`</span>. Nothing merges them for you. This page never</span>
+<span id="cb2-547"><a href="#cb2-547" aria-hidden="true" tabindex="-1"></a>needs to, because it only reads fluxes — but if you wanted the column's total</span>
+<span id="cb2-548"><a href="#cb2-548" aria-hidden="true" tabindex="-1"></a>heating you would add <span class="in">`lw(state)[0]["air_temperature"]`</span> to</span>
+<span id="cb2-549"><a href="#cb2-549" aria-hidden="true" tabindex="-1"></a><span class="in">`sw(state)[0]["air_temperature"]`</span> yourself. That addition is the entire content</span>
+<span id="cb2-550"><a href="#cb2-550" aria-hidden="true" tabindex="-1"></a>of what a time integrator does, repeated: sum the tendencies, take a step, call</span>
+<span id="cb2-551"><a href="#cb2-551" aria-hidden="true" tabindex="-1"></a>everything again. <span class="in">`sympl.AdamsBashforth`</span> does exactly that, and the next tranche</span>
+<span id="cb2-552"><a href="#cb2-552" aria-hidden="true" tabindex="-1"></a>begins by handing it this list.</span>
+<span id="cb2-553"><a href="#cb2-553" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-554"><a href="#cb2-554" aria-hidden="true" tabindex="-1"></a>**Know which call you are paying for.** In the browser the longwave costs about</span>
+<span id="cb2-555"><a href="#cb2-555" aria-hidden="true" tabindex="-1"></a>70 ms and the shortwave about 6 — a factor of eleven, because the longwave table</span>
+<span id="cb2-556"><a href="#cb2-556" aria-hidden="true" tabindex="-1"></a>has 14 bands × 8 g-points against the shortwave's 3 × 2, and because the longwave</span>
+<span id="cb2-557"><a href="#cb2-557" aria-hidden="true" tabindex="-1"></a>kernel sweeps up and down while the two-stream shortwave does not. The solar</span>
+<span id="cb2-558"><a href="#cb2-558" aria-hidden="true" tabindex="-1"></a>ladder above exploits the other half of this: absorbed shortwave is linear in the</span>
+<span id="cb2-559"><a href="#cb2-559" aria-hidden="true" tabindex="-1"></a>incident flux with everything else fixed, so seven solar scenarios reuse one</span>
+<span id="cb2-560"><a href="#cb2-560" aria-hidden="true" tabindex="-1"></a>sweep. Before writing a nested loop, ask which axis actually requires a new call.</span>
+<span id="cb2-561"><a href="#cb2-561" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-562"><a href="#cb2-562" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-563"><a href="#cb2-563" aria-hidden="true" tabindex="-1"></a><span class="fu">## Exercises</span></span>
+<span id="cb2-564"><a href="#cb2-564" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-565"><a href="#cb2-565" aria-hidden="true" tabindex="-1"></a><span class="fu">### Physics</span></span>
+<span id="cb2-566"><a href="#cb2-566" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-567"><a href="#cb2-567" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>**Find the limit properly.** The runaway threshold is the maximum of the OLR</span>
+<span id="cb2-568"><a href="#cb2-568" aria-hidden="true" tabindex="-1"></a>   curve, and this page only bounded it from below — the curve was still rising</span>
+<span id="cb2-569"><a href="#cb2-569" aria-hidden="true" tabindex="-1"></a>   at 350 K, where the sounding stops being trustworthy. Extend <span class="in">`T_hot`</span> to</span>
+<span id="cb2-570"><a href="#cb2-570" aria-hidden="true" tabindex="-1"></a>   355 K, watch the surface <span class="in">`q`</span> pass 0.65 kg/kg, and decide for yourself where</span>
+<span id="cb2-571"><a href="#cb2-571" aria-hidden="true" tabindex="-1"></a>   the calculation stops meaning anything. Then look up the Komabayashi–Ingersoll</span>
+<span id="cb2-572"><a href="#cb2-572" aria-hidden="true" tabindex="-1"></a>   limit and explain why a genuine asymptote requires the *stratospheric*</span>
+<span id="cb2-573"><a href="#cb2-573" aria-hidden="true" tabindex="-1"></a>   temperature to be pinned, not the tropospheric one.</span>
+<span id="cb2-574"><a href="#cb2-574" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-575"><a href="#cb2-575" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>**Why CO₂ cannot do this.** Repeat the crossing plot with the CO₂ raised to</span>
+<span id="cb2-576"><a href="#cb2-576" aria-hidden="true" tabindex="-1"></a>   10 000 ppm at fixed 80% relative humidity, and confirm the crossing moves but</span>
+<span id="cb2-577"><a href="#cb2-577" aria-hidden="true" tabindex="-1"></a>   never disappears. State the difference between the two gases in one sentence</span>
+<span id="cb2-578"><a href="#cb2-578" aria-hidden="true" tabindex="-1"></a>   that mentions Clausius–Clapeyron, and check it against page 5's finding that</span>
+<span id="cb2-579"><a href="#cb2-579" aria-hidden="true" tabindex="-1"></a>   the core had "run out of lapse rate" rather than out of absorber.</span>
+<span id="cb2-580"><a href="#cb2-580" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-581"><a href="#cb2-581" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>**The window sets the ceiling.** The OLR ceiling in this column is</span>
+<span id="cb2-582"><a href="#cb2-582" aria-hidden="true" tabindex="-1"></a>   275 W m⁻², of which the four window bands (800–1250 cm⁻¹) supply 112 — two</span>
+<span id="cb2-583"><a href="#cb2-583" aria-hidden="true" tabindex="-1"></a>   fifths of it, from a sixth of the spectral range.</span>
+<span id="cb2-584"><a href="#cb2-584" aria-hidden="true" tabindex="-1"></a>   Argue from the τ panel what the ceiling would be on a planet whose atmosphere</span>
+<span id="cb2-585"><a href="#cb2-585" aria-hidden="true" tabindex="-1"></a>   had no window at all, and relate that to why the Simpson–Nakajima limit is</span>
+<span id="cb2-586"><a href="#cb2-586" aria-hidden="true" tabindex="-1"></a>   sometimes quoted as roughly <span class="in">`σT⁴`</span> evaluated at the tropopause.</span>
+<span id="cb2-587"><a href="#cb2-587" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-588"><a href="#cb2-588" aria-hidden="true" tabindex="-1"></a><span class="fu">### Code</span></span>
+<span id="cb2-589"><a href="#cb2-589" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-590"><a href="#cb2-590" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>**Solve for the equilibrium instead of reading it off.** Write</span>
+<span id="cb2-591"><a href="#cb2-591" aria-hidden="true" tabindex="-1"></a>   <span class="in">`equilibrium_temperature(asr, lo=270.0, hi=350.0, tol=0.01)`</span> that bisects on</span>
+<span id="cb2-592"><a href="#cb2-592" aria-hidden="true" tabindex="-1"></a>   <span class="in">`olr_saturated(T_s) − asr`</span>, calling the radiation code inside the loop rather</span>
+<span id="cb2-593"><a href="#cb2-593" aria-hidden="true" tabindex="-1"></a>   than interpolating a precomputed curve. Check it against the 294.5 K above,</span>
+<span id="cb2-594"><a href="#cb2-594" aria-hidden="true" tabindex="-1"></a>   count the calls it costs, then hand it <span class="in">`asr = 300.0`</span> and watch it converge</span>
+<span id="cb2-595"><a href="#cb2-595" aria-hidden="true" tabindex="-1"></a>   confidently on <span class="in">`hi`</span> — a bisection cannot fail, it can only lie. Add the guard</span>
+<span id="cb2-596"><a href="#cb2-596" aria-hidden="true" tabindex="-1"></a>   that makes it report "no equilibrium in range" honestly.</span>
+<span id="cb2-597"><a href="#cb2-597" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-598"><a href="#cb2-598" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>**Separate the two feedbacks.** The 2.22 W m⁻² K⁻¹ measured above mixes the</span>
+<span id="cb2-599"><a href="#cb2-599" aria-hidden="true" tabindex="-1"></a>   response of the whole moisture profile. Split it: recompute the fixed-RH curve</span>
+<span id="cb2-600"><a href="#cb2-600" aria-hidden="true" tabindex="-1"></a>   letting the humidity respond only *below* 500 hPa, then only above. Which half</span>
+<span id="cb2-601"><a href="#cb2-601" aria-hidden="true" tabindex="-1"></a>   of the atmosphere carries the feedback, and does that match what page 3's</span>
+<span id="cb2-602"><a href="#cb2-602" aria-hidden="true" tabindex="-1"></a>   weighting function would have predicted?</span>
+<span id="cb2-603"><a href="#cb2-603" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-604"><a href="#cb2-604" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>**Put the surface budget back in.** This page balanced the *top* of the</span>
+<span id="cb2-605"><a href="#cb2-605" aria-hidden="true" tabindex="-1"></a>   atmosphere. Plot the surface energy budget instead — downwelling longwave plus</span>
+<span id="cb2-606"><a href="#cb2-606" aria-hidden="true" tabindex="-1"></a>   downwelling shortwave minus <span class="in">`σT_s⁴`</span> — over the same 280–350 K sweep, and note</span>
+<span id="cb2-607"><a href="#cb2-607" aria-hidden="true" tabindex="-1"></a>   that it does not vanish at 294.5 K. Explain what is missing, and why every</span>
+<span id="cb2-608"><a href="#cb2-608" aria-hidden="true" tabindex="-1"></a>   model that runs to equilibrium in time needs the turbulent fluxes the next</span>
+<span id="cb2-609"><a href="#cb2-609" aria-hidden="true" tabindex="-1"></a>   tranche introduces.</span>
+<span id="cb2-610"><a href="#cb2-610" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-611"><a href="#cb2-611" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
+<span id="cb2-612"><a href="#cb2-612" aria-hidden="true" tabindex="-1"></a><span class="fu">## Where next</span></span>
+<span id="cb2-613"><a href="#cb2-613" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-614"><a href="#cb2-614" aria-hidden="true" tabindex="-1"></a>That is the radiation tranche. Six pages, and not one of them integrated</span>
+<span id="cb2-615"><a href="#cb2-615" aria-hidden="true" tabindex="-1"></a>anything in time: every figure came from prescribing a state and asking a</span>
+<span id="cb2-616"><a href="#cb2-616" aria-hidden="true" tabindex="-1"></a>component what it made of it. That was deliberate. Radiative transfer is a</span>
+<span id="cb2-617"><a href="#cb2-617" aria-hidden="true" tabindex="-1"></a>mapping from a profile to a set of fluxes, and it is far easier to understand</span>
+<span id="cb2-618"><a href="#cb2-618" aria-hidden="true" tabindex="-1"></a>when nothing is moving.</span>
+<span id="cb2-619"><a href="#cb2-619" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-620"><a href="#cb2-620" aria-hidden="true" tabindex="-1"></a>But exercise 3 above has the last word. The surface budget does not close, and it</span>
+<span id="cb2-621"><a href="#cb2-621" aria-hidden="true" tabindex="-1"></a>cannot, because radiation alone does not carry heat away from a surface —</span>
+<span id="cb2-622"><a href="#cb2-622" aria-hidden="true" tabindex="-1"></a>convection and turbulence do. Chapters 10 to 12 of the notes take that up:</span>
+<span id="cb2-623"><a href="#cb2-623" aria-hidden="true" tabindex="-1"></a>turbulent heat exchange, dry convection, and radiative–convective equilibrium.</span>
+<span id="cb2-624"><a href="#cb2-624" aria-hidden="true" tabindex="-1"></a>Those need a state that evolves, which means <span class="in">`AdamsBashforth`</span>, a timestep, and a</span>
+<span id="cb2-625"><a href="#cb2-625" aria-hidden="true" tabindex="-1"></a>loop — and a whole new set of ways to be wrong.</span>
+<span id="cb2-626"><a href="#cb2-626" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-627"><a href="#cb2-627" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-628"><a href="#cb2-628" aria-hidden="true" tabindex="-1"></a><span class="fu">## Going deeper</span></span>
+<span id="cb2-629"><a href="#cb2-629" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-630"><a href="#cb2-630" aria-hidden="true" tabindex="-1"></a>The runaway greenhouse is a question about a planet, not about Earth, and the</span>
+<span id="cb2-631"><a href="#cb2-631" aria-hidden="true" tabindex="-1"></a>same components run on other planets with other tables.</span>
+<span id="cb2-632"><a href="#cb2-632" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Multi-planet radiation</span><span class="co">](../radiative-transfer/08-multiplanet.qmd)</span> puts Mars,</span>
+<span id="cb2-633"><a href="#cb2-633" aria-hidden="true" tabindex="-1"></a>Venus and Titan through the machinery this page has been using, with the</span>
+<span id="cb2-634"><a href="#cb2-634" aria-hidden="true" tabindex="-1"></a>opacity tables each one needs — including a Venus table that has already been</span>
+<span id="cb2-635"><a href="#cb2-635" aria-hidden="true" tabindex="-1"></a>through the door this page has only opened.</span>
+</code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+</div></div></div></div></div>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
